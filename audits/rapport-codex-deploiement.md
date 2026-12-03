@@ -25,7 +25,7 @@ La dénomination EURL Harmonie Taxi figure dans les mentions légales et le four
 - Transmove privilégie un contact immédiat et une présentation humaine. LYNEA structure les trajets par besoin et par destination. ISM met en avant une présentation courte. EleganceDrive organise des parcours régionaux par ville, et Harmonie Taxi sert ici de référence séparée pour la navigation par établissement. Taxi Hichem et Taxi VSL Toulouse 31 (La Bascule) ont également été repérés. Les modifications retiennent la lisibilité de l’appel et les repères concrets de trajet. Les classements, volumes, backlinks et promesses commerciales des concurrents n’ont pas été utilisés comme preuves. [Transmove](https://transmove-vsl.fr/) · [LYNEA](https://taxivsltoulouse.fr/) · [ISM](https://ism-taxi-vsl-occitan.fr/) · [EleganceDrive](https://www.elegancedrive.com/taxi-vsl-toulouse/) · [Harmonie Taxi](https://harmonie-taxi.fr/)
 - La différenciation éditoriale réduit la répétition et rend chaque site plus pratique pour le patient. La politique de Google sur les pages satellites et les conditions d’éligibilité des fiches s’appliquent indépendamment de la palette ou du domaine choisi. Les cinq fiches sont accessibles au compte et le connecteur ne signale aucun doublon. Une fiche accessible ne prouve pas l’éligibilité de cinq implantations. Google limite en principe une activité de zone de service à une fiche, avec exception pour des emplacements distincts, du personnel distinct et des zones de service distinctes. Les sites ne revendiquent aucune adresse d’exploitation dans les hôpitaux. [Règles des fiches](https://support.google.com/business/answer/3038177) · [Règles antispam](https://developers.google.com/search/docs/essentials/spam-policies#doorway-abuse)
 
-## Configuration Pages et OVH préparée
+## Configuration Pages initialement étudiée et inventaire OVH
 
 | Projet proposé | Répertoire racine | Répertoire de sortie |
 |---|---|---|
@@ -56,5 +56,22 @@ OVH affiche DNSSEC activé pour Oncopole et désactivé pour les quatre autres. 
 - Vérification Chromium à 390 et 1440 pixels sur les cinq pages. Contrôles de l’appel visible en bas de page, de la taille de cible, de l’absence de débordement horizontal et du chargement des images locales.
 - Contrôles du seul numéro téléphonique par site, des correspondances Maps et JSON-LD, des H1, des identifiants HTML, des canoniques, des sitemaps et des directives noindex. Aucun résultat Lighthouse ou Core Web Vitals terrain disponible à ce stade.
 - Aperçu temporaire authentifié dans l’environnement Codex. L’accueil et les cinq routes ont répondu 200. Les chemins /audits/ et /commun/ ont répondu 404. Le lien est transmis au propriétaire dans la conversation et dépend de la disponibilité de l’environnement.
-- La session OVHcloud a permis l’inventaire des zones. Cloudflare demande encore une connexion. Aucun projet Pages, aperçu Cloudflare ni enregistrement DNS n’a été créé ou modifié. Aucun abonnement n’a été souscrit. Aucune modification des fiches Google, de la téléphonie ou de la messagerie.
-- Après authentification, consulter l’état réel dans les comptes, créer et vérifier les aperçus privés, puis préparer les zones DNS. Avant publication, valider l’exploitant et les mentions légales complètes, le conventionnement et les trajets effectivement acceptés, notamment Carcassonne et les longues distances nationales. Les anciens sites renseignés sur les fiches ne doivent être changés qu’après accord final.
+- La session OVHcloud a permis l’inventaire des zones. L’authentification interactive Cloudflare a bloqué la création initialement prévue de projets Pages. Le déploiement a ensuite repris avec Workers, décrit ci-dessous. Aucun enregistrement DNS n’a été ajouté ou modifié. Aucun abonnement n’a été souscrit. Aucune modification des fiches Google, de la téléphonie ou de la messagerie.
+- Avant publication, valider l’exploitant et les mentions légales complètes, le conventionnement et les trajets effectivement acceptés, notamment Carcassonne et les longues distances nationales. Les anciens sites renseignés sur les fiches ne doivent être changés qu’après accord final.
+- Les tests Chromium indiqués ci-dessus concernent le code statique avant déploiement distant.
+
+## Aperçus privés sur Cloudflare Workers
+
+| Site | Hôte d’aperçu HTTPS |
+|---|---|
+| Oncopole | taxi-oncopole.harmonie-taxi31.workers.dev |
+| Purpan | taxi-purpan.harmonie-taxi31.workers.dev |
+| Rangueil | taxi-rangueil.harmonie-taxi31.workers.dev |
+| Clinique de l’Union | taxi-clinique-union.harmonie-taxi31.workers.dev |
+| Carcassonne–Toulouse | taxi-carcassonne-toulouse.harmonie-taxi31.workers.dev |
+
+Les cinq Workers ont été créés vides et sans URL publique. Après accord pour une protection par mot de passe, les hôtes d’aperçu ont d’abord été activés avec un Worker d’authentification seul. L’accès sans identifiants ou avec de mauvais identifiants a été refusé avec HTTP 401 sur chaque hôte. L’accès authentifié au Worker vide a répondu HTTP 204. Le contenu de refonte a ensuite été chargé avec Wrangler, avec passage obligatoire par le Worker d’authentification pour chaque fichier.
+
+Les contrôles après déploiement ont confirmé, sur les cinq hôtes, le refus des visites anonymes et des mauvais identifiants, la disponibilité des pages et ressources autorisées après authentification, les en-têtes noindex et no-store, et l’absence des audits, du référentiel commun, du code du Worker et des fichiers internes parmi les ressources servies. Chaque Worker d’aperçu contient sept fichiers statiques. Le mot de passe est transmis via le portail Codex avec authentification du propriétaire. La remise des identifiants dépend de la disponibilité de ce portail.
+
+Ces aperçus correspondent à un instantané de la branche refonte. Les mises à jour automatiques depuis GitHub restent à configurer. Les domaines définitifs ne sont associés à aucun Worker. Le DNS OVH, les e-mails et la téléphonie restent inchangés.
