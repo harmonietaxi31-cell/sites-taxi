@@ -1,0 +1,4 @@
+# Benchmark ISM Taxi VSL Occitan
+3 décembre 2026
+Sources : https://ism-taxi-vsl-occitan.fr/ ; https://ism-taxi-vsl-occitan.fr/taxi-toulouse ; https://www.pappers.fr/entreprise/ism-taxi-vsl-occitan-988418224 ; https://taxi.enterprises/f/ism-taxi-vsl-occitan-13803783/
+Concurrent Toulouse 31200, créé en 2025. Annuaire : 5/5, 20 avis (à recontrôler). Site : transport CPAM, dialyse, chimiothérapie, radiothérapie, gare/aéroport, devis et témoignages. Accueil peu détaillé par établissement. Axes pour nos sites : contenu patient spécifique, informations d’accès sourcées, réservation mobile, explication exacte du remboursement et distinction taxi/VSL. Claude : intégrer ce concurrent au prochain audit comparatif. Positions Google, backlinks, vitesse et volumes non mesurés. Ne pas copier les textes ni promettre une prise en charge automatique.
