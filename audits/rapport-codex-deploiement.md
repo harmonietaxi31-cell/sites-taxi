@@ -1,0 +1,47 @@
+# Rapport Codex — cinq sites taxi
+
+3 décembre 2026 · harmonietaxi31-cell/sites-taxi · branche refonte
+
+## Code préparé
+
+Les 26 fichiers de l’arborescence initiale ont été récupérés pour la revue, dont les dix fichiers du dossier audits. Les cinq sites statiques et leurs guides par destination ont été conservés. Les travaux portent sur les cinq nouvelles destinations. Le site et la fiche Harmonie Taxi sont distincts et n’ont fait l’objet d’aucune modification.
+
+| Dossier | Domaine prévu | Fixe de la fiche Google | Avis Google au 3 décembre |
+|---|---|---|---:|
+| oncopole | taxi-oncopole.top | 05 82 95 18 57 | 13 |
+| purpan | taxi-purpan.top | 05 82 95 18 86 | 3 |
+| rangueil | taxi-rangueil.top | 05 82 95 18 85 | 3 |
+| clinique-union | taxi-clinique-union.top | 05 82 95 18 72 | 1 |
+| carcassonne | taxi-carcassonne-toulouse.top | 04 48 23 03 67 | 0 |
+
+Les cinq fiches ont été lues via Google Business Profile. Chaque site affiche un seul fixe et renvoie vers sa fiche Maps. La barre d’appel est visible en défilement sur ordinateur et smartphone. L’encart d’avis est un relevé Google daté et renvoie aux avis actuels de la même fiche. L’intégration dynamique du texte des avis reste à évaluer avec une source autorisée, les attributions et les contraintes de gratuité. Les étoiles d’avis ne sont pas déclarées dans les données structurées.
+
+Chaque destination dispose d’une palette et d’une composition propres, d’un logo rond SVG et d’une photo locale en WebP. Les auteurs, les sources et la licence CC BY-SA 4.0 sont indiqués sous chaque photo. La photo de Carcassonne est une vue aérienne. Les pages 404, métadonnées Open Graph, canoniques, sitemaps XML, fichiers robots.txt et en-têtes Pages sont individuels. Le blocage d’indexation est présent dans le HTML et dans X-Robots-Tag. Les cartes régionales restent indicatives et le corridor Castres–Toulouse n’est pas présenté comme une A69 ouverte. La documentation du concessionnaire consultée a fourni des informations de calendrier et de travaux, sans preuve suffisante de mise en service pour l’affirmer ici. [Atosca](https://www.atosca.fr/documentation/)
+
+La dénomination EURL Harmonie Taxi figure dans les mentions légales et le fournisseur Schema.org. Les champs légaux non vérifiés restent identifiés dans les brouillons. Les destinations et zones de service observées dans les fiches aident à hiérarchiser les contenus. Les itinéraires et départs supplémentaires restent conditionnels tant que la desserte réelle, le conventionnement et les modalités de prise en charge restent à confirmer. Les références à l’ALD, à la prescription, au remboursement et à l’accord préalable renvoient à l’Assurance Maladie. [Frais de transport](https://www.ameli.fr/assure/remboursements/rembourse/frais-transport) · [Transport lié à une ALD](https://www.ameli.fr/assure/droits-demarches/maladie-accident-hospitalisation/affection-longue-duree-ald/transports-maladie-chronique)
+
+## Enseignements des audits et du benchmark
+
+- Transmove privilégie un contact immédiat et une présentation humaine. LYNEA structure les trajets par besoin et par destination. ISM met en avant une présentation courte. EleganceDrive organise des parcours régionaux par ville, et Harmonie Taxi sert ici de référence séparée pour la navigation par établissement. Taxi Hichem et Taxi VSL Toulouse 31 (La Bascule) ont également été repérés. Les modifications retiennent la lisibilité de l’appel et les repères concrets de trajet. Les classements, volumes, backlinks et promesses commerciales des concurrents n’ont pas été utilisés comme preuves. [Transmove](https://transmove-vsl.fr/) · [LYNEA](https://taxivsltoulouse.fr/) · [ISM](https://ism-taxi-vsl-occitan.fr/) · [EleganceDrive](https://www.elegancedrive.com/taxi-vsl-toulouse/) · [Harmonie Taxi](https://harmonie-taxi.fr/)
+- La différenciation éditoriale réduit la répétition et rend chaque site plus pratique pour le patient. La politique de Google sur les pages satellites et les conditions d’éligibilité des fiches s’appliquent indépendamment de la palette ou du domaine choisi. Les cinq fiches sont accessibles au compte et le connecteur ne signale aucun doublon. Une fiche accessible ne prouve pas l’éligibilité de cinq implantations. Google limite en principe une activité de zone de service à une fiche, avec exception pour des emplacements distincts, du personnel distinct et des zones de service distinctes. Les sites ne revendiquent aucune adresse d’exploitation dans les hôpitaux. [Règles des fiches](https://support.google.com/business/answer/3038177) · [Règles antispam](https://developers.google.com/search/docs/essentials/spam-policies#doorway-abuse)
+
+## Configuration Pages et OVH préparée
+
+| Projet proposé | Répertoire racine | Répertoire de sortie |
+|---|---|---|
+| taxi-oncopole | oncopole | . |
+| taxi-purpan | purpan | . |
+| taxi-rangueil | rangueil | . |
+| taxi-clinique-union | clinique-union | . |
+| taxi-carcassonne-toulouse | carcassonne | . |
+
+Utiliser l’intégration GitHub Pages existante, le préréglage statique sans commande de compilation et un filtre de chemins par dossier. Créer les projets avec la production automatique désactivée. Limiter les builds d’aperçu à refonte et configurer Access avant le premier build de contenu. Vérifier l’alias de branche, les URL de build et l’absence de contenu au domaine pages.dev de production. Vérifier aussi que /audits/ et /commun/ renvoient 404. La protection des URL d’aperçu via Access ne couvre pas à elle seule l’URL pages.dev de production. [Monorepos](https://developers.cloudflare.com/pages/configuration/monorepos/) · [Aperçus](https://developers.cloudflare.com/pages/configuration/preview-deployments/) · [Contrôles des branches](https://developers.cloudflare.com/pages/configuration/branch-build-controls/)
+
+Les cinq domaines racine exigent une zone Cloudflare et une délégation de serveurs de noms depuis OVH pour Pages. Préparer les zones à partir de l’inventaire réel et comparer les enregistrements avant toute bascule. Conserver intégralement les enregistrements de messagerie et téléphonie, notamment MX, SPF, DKIM, DMARC, SRV et leurs entrées associées, puis vérifier DNSSEC et les enregistrements DS. Les serveurs Cloudflare seront ceux assignés à chaque zone. Attendre la validation finale pour la délégation et l’association des domaines. [Domaines Pages](https://developers.cloudflare.com/pages/configuration/custom-domains/)
+
+## Tests et état de déploiement
+
+- Vérification Chromium à 390 et 1440 pixels sur les cinq pages. Contrôles de l’appel visible en bas de page, de la taille de cible, de l’absence de débordement horizontal et du chargement des images locales.
+- Contrôles du seul numéro téléphonique par site, des correspondances Maps et JSON-LD, des H1, des identifiants HTML, des canoniques, des sitemaps et des directives noindex. Aucun résultat Lighthouse ou Core Web Vitals terrain disponible à ce stade.
+- Cloudflare et OVH ont affiché leurs écrans de connexion. Aucun projet Pages, aperçu Cloudflare ni enregistrement DNS n’a été créé ou modifié. Aucun abonnement n’a été souscrit. Aucune modification des fiches Google, de la téléphonie ou de la messagerie.
+- Après authentification, consulter l’état réel dans les comptes, créer et vérifier les aperçus privés, puis préparer les zones DNS. Avant publication, valider l’exploitant et les mentions légales complètes, le conventionnement et les trajets effectivement acceptés, notamment Carcassonne et les longues distances nationales. Les anciens sites renseignés sur les fiches ne doivent être changés qu’après accord final.
