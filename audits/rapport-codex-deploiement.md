@@ -39,10 +39,22 @@ Utiliser l’intégration GitHub Pages existante, le préréglage statique sans 
 
 Les cinq domaines racine exigent une zone Cloudflare et une délégation de serveurs de noms depuis OVH pour Pages. Préparer les zones à partir de l’inventaire réel et comparer les enregistrements avant toute bascule. Conserver intégralement les enregistrements de messagerie et téléphonie, notamment MX, SPF, DKIM, DMARC, SRV et leurs entrées associées, puis vérifier DNSSEC et les enregistrements DS. Les serveurs Cloudflare seront ceux assignés à chaque zone. Attendre la validation finale pour la délégation et l’association des domaines. [Domaines Pages](https://developers.cloudflare.com/pages/configuration/custom-domains/)
 
+Contrôle dans le Manager OVHcloud après authentification. Les deux pages de chacune des cinq zones ont été consultées. Les cinq présentent les mêmes 11 enregistrements, avec les noms propres à chaque domaine.
+
+| Usage | Enregistrements constatés |
+|---|---|
+| Délégation actuelle | NS dns17.ovh.net. et ns17.ovh.net. |
+| Web actuel | A à la racine et sous www vers 213.186.33.5, TXT de redirection et d’accueil OVH |
+| FTP | CNAME ftp vers le domaine racine |
+| Messagerie OVH | MX de priorités 1, 5 et 100 vers mx1.mail.ovh.net., mx2.mail.ovh.net. et mx3.mail.ovh.net. |
+| SPF | Entrée de type SPF à la racine avec `v=spf1 include:mx.ovh.com -all` |
+
+OVH affiche DNSSEC activé pour Oncopole et désactivé pour les quatre autres. Avant toute future délégation, vérifier le DS au registre pour Oncopole et coordonner le renouvellement de la chaîne DNSSEC avec Cloudflare. Confirmer aussi la publication de la politique SPF sous forme TXT sur la zone cible, les clients SPF interrogeant le type TXT. Aucune intervention sur les services de messagerie ou de téléphonie n’a été effectuée.
+
 ## Tests et état de déploiement
 
 - Vérification Chromium à 390 et 1440 pixels sur les cinq pages. Contrôles de l’appel visible en bas de page, de la taille de cible, de l’absence de débordement horizontal et du chargement des images locales.
 - Contrôles du seul numéro téléphonique par site, des correspondances Maps et JSON-LD, des H1, des identifiants HTML, des canoniques, des sitemaps et des directives noindex. Aucun résultat Lighthouse ou Core Web Vitals terrain disponible à ce stade.
 - Aperçu temporaire authentifié dans l’environnement Codex. L’accueil et les cinq routes ont répondu 200. Les chemins /audits/ et /commun/ ont répondu 404. Le lien est transmis au propriétaire dans la conversation et dépend de la disponibilité de l’environnement.
-- Cloudflare et OVH ont affiché leurs écrans de connexion. Aucun projet Pages, aperçu Cloudflare ni enregistrement DNS n’a été créé ou modifié. Aucun abonnement n’a été souscrit. Aucune modification des fiches Google, de la téléphonie ou de la messagerie.
+- La session OVHcloud a permis l’inventaire des zones. Cloudflare demande encore une connexion. Aucun projet Pages, aperçu Cloudflare ni enregistrement DNS n’a été créé ou modifié. Aucun abonnement n’a été souscrit. Aucune modification des fiches Google, de la téléphonie ou de la messagerie.
 - Après authentification, consulter l’état réel dans les comptes, créer et vérifier les aperçus privés, puis préparer les zones DNS. Avant publication, valider l’exploitant et les mentions légales complètes, le conventionnement et les trajets effectivement acceptés, notamment Carcassonne et les longues distances nationales. Les anciens sites renseignés sur les fiches ne doivent être changés qu’après accord final.
