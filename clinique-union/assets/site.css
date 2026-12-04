@@ -38,3 +38,78 @@ main>section{max-width:52rem;margin-inline:auto}
 @media(max-width:640px){.callbar{position:fixed;inset:auto 0 0;padding-bottom:calc(.5rem + env(safe-area-inset-bottom))}.callbar a{width:100%}body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}:root{scroll-padding-top:1rem}}
 .destination{margin:0;grid-column:1/-1}.destination img{display:block;width:100%;height:auto;max-height:28rem;object-fit:cover;border-radius:.9rem}.destination figcaption{margin-top:.45rem}.intro .destination{margin-top:1rem}
 .intro .destination{max-width:48rem;margin-inline:auto}
+
+/* The five destinations share readable controls and use their own page compositions. */
+.site-header { padding-block: 1.4rem; }
+.site-header img { width: 58px; height: 58px; }
+.site-header span { display: block; font-size: .88rem; }
+.callbar { justify-content: flex-end; background: var(--paper); }
+.callbar a, .intro a[href^="tel:"] { min-height: 48px; }
+.intro { position: relative; overflow: clip; }
+.intro h1 { font-weight: 780; letter-spacing: -.055em; }
+.hero-copy { align-self: center; }
+.hero-copy > p:first-child { font-size: .9rem; font-weight: 750; margin-top: 0; }
+.hero-copy a { margin-top: .75rem; }
+.intro .hero-copy a[href^="tel:"] { background: var(--accent); color: var(--ink); }
+.intro .destination { margin: 0; max-width: none; }
+.intro .destination img { aspect-ratio: 4 / 3; object-fit: cover; max-height: none; }
+.intro .destination figcaption, .photo-grid figcaption { font-size: .8rem; line-height: 1.45; }
+.quick-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: .6rem; }
+.quick-nav a { background: white; border: 1px solid color-mix(in srgb, var(--ink) 18%, white); border-radius: .7rem; padding: .5rem .85rem; text-decoration: none; }
+.quick-nav a:hover, .quick-nav a:focus-visible { background: var(--accent); }
+.patient-tools { background: var(--accent); color: var(--ink); }
+.patient-tools h2, .photo-guide h2 { margin-top: 0; }
+.patient-tools details { background: white; border-radius: .65rem; margin-top: .55rem; padding-inline: .85rem; }
+.patient-tools details[open] { padding-bottom: .85rem; }
+.patient-tools summary { padding-block: .6rem; }
+.patient-tools p { margin-block: .35rem 0; }
+.patient-tools input { width: 1.2rem; height: 1.2rem; accent-color: var(--ink); }
+.checklist { list-style: none; padding: 0; }
+.checklist label { display: flex; align-items: center; min-height: 44px; gap: .55rem; }
+.route-line { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.route-line li { background: white; border-radius: 2rem; padding: .35rem .8rem; font-weight: 700; }
+.route-line li:not(:last-child)::after { content: " →"; }
+.photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.photo-grid figure { margin: 0; }
+.photo-grid img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .7rem; }
+.photo-grid figcaption { margin-top: .5rem; }
+.photo-grid a { text-decoration-thickness: .08em; }
+.reviews p { margin-bottom: .4rem; }
+.reviews a { display: inline-flex; min-height: 44px; align-items: center; font-weight: 700; }
+.theme-oncopole .intro { grid-template-columns: 1fr 1.05fr; }
+.theme-oncopole .intro .destination { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+.theme-oncopole .intro .destination img { aspect-ratio: 1.65 / 1; object-position: center 78%; }
+.theme-oncopole .intro aside { grid-column: 1; background: #e8c980; }
+.theme-oncopole h1 { font-family: Georgia, serif; font-weight: 600; }
+.theme-purpan .intro { display: grid; grid-template-columns: 1.1fr 1fr; border-width: 1px; }
+.theme-purpan .intro .destination { grid-column: 2; grid-row: 1; align-self: center; }
+.theme-purpan .intro aside { grid-column: 1 / -1; }
+.theme-purpan .intro .destination img { object-position: center 38%; }
+.theme-rangueil .intro { grid-template-columns: 1fr .85fr; }
+.theme-rangueil .intro .destination { grid-column: 1; grid-row: 1; }
+.theme-rangueil .intro .hero-copy { grid-column: 2; }
+.theme-rangueil .intro aside { grid-column: 1 / -1; grid-row: 2; }
+.theme-union .intro { display: grid; grid-template-columns: 1.1fr 1fr; text-align: left; }
+.theme-union .intro aside { grid-column: 2; grid-row: 2; margin: 0; }
+.theme-union .intro .destination { grid-column: 1 / -1; grid-row: 1; }
+.theme-union .intro .destination img { aspect-ratio: 2.4 / 1; object-position: center 54%; }
+.theme-union h1 { font-family: Georgia, serif; font-weight: 600; }
+.theme-carcassonne .intro { grid-template-columns: 1.2fr .8fr; }
+.theme-carcassonne .intro .destination { grid-column: 1 / -1; }
+.theme-carcassonne .intro .destination img { aspect-ratio: 2.25 / 1; }
+.theme-carcassonne .intro .hero-copy a[href^="tel:"] { background: var(--ink); color: white; }
+@media (max-width: 760px) {
+  .site-header { padding-block: .85rem; }
+  .intro[class] { display: flex; flex-direction: column; gap: 1rem; }
+  .intro aside, .theme-union .intro aside { order: 2; margin: 0; }
+  .intro .destination { order: 1; width: 100%; }
+  .intro .destination img { max-height: 20rem; }
+  .theme-union .intro .destination img, .theme-carcassonne .intro .destination img { aspect-ratio: 16 / 10; }
+}
+@media (max-width: 640px) {
+  .hero-copy a[href^="tel:"] { display: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .quick-nav a { transition: background-color .18s ease, transform .18s ease; }
+  .quick-nav a:hover { transform: translateY(-2px); }
+}

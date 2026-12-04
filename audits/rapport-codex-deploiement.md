@@ -75,3 +75,11 @@ Les cinq Workers ont été créés vides et sans URL publique. Après accord pou
 Les contrôles après déploiement ont confirmé, sur les cinq hôtes, le refus des visites anonymes et des mauvais identifiants, la disponibilité des pages et ressources autorisées après authentification, les en-têtes noindex et no-store, et l’absence des audits, du référentiel commun, du code du Worker et des fichiers internes parmi les ressources servies. Chaque Worker d’aperçu contient sept fichiers statiques. Le mot de passe est transmis via le portail Codex avec authentification du propriétaire. La remise des identifiants dépend de la disponibilité de ce portail.
 
 Ces aperçus correspondent à un instantané de la branche refonte. Les mises à jour automatiques depuis GitHub restent à configurer. Les domaines définitifs ne sont associés à aucun Worker. Le DNS OVH, les e-mails et la téléphonie restent inchangés.
+
+## Refonte visuelle du 4 décembre 2026
+
+Les cinq sites ont reçu un titre de page, une introduction, une composition d’accueil et des repères éditoriaux par destination. Purpan propose un guide de dépose par bâtiment, Oncopole un guide pour les séries de soins, Rangueil un guide de reprise, L’Union une checklist de sortie à cocher et Carcassonne un repère de trajet Aude–Toulouse. Ces fonctions utilisent les contrôles natifs du navigateur.
+
+Les galeries ajoutent sept photos WebP, créditées sur les pages, et la photo principale de Rangueil est remplacée. Les photos principales de Purpan et de la clinique de l’Union ont été conservées. Les métadonnées des cinq sites ont été différenciées et les directives noindex maintenues.
+
+Les cinq pages ont été testées à 390 et 1440 pixels dans Chromium, notamment le défilement, l’appel, le chargement des photos, les volets interactifs, la checklist et les correspondances avec les fiches Google. Les URL restent des aperçus.
