@@ -107,7 +107,6 @@ figcaption,footer{font-size:.92rem}
 }
 @media (prefers-reduced-motion: no-preference) {
   .quick-nav a { transition: background-color .18s ease, transform .18s ease; }
-  .quick-nav a:hover { transform: translateY(-2px); }
 }
 
 .photo-credits { border-top: 1px solid currentColor; margin-top: 1rem; }
@@ -129,8 +128,6 @@ figcaption,footer{font-size:.92rem}
 .checklist label:has(input:checked) { font-weight: 720; }
 @media (prefers-reduced-motion: no-preference) {
   .hero-copy { animation: intro-in .38s ease-out both; }
-  .photo-expand img { transition: transform .24s ease; }
-  .photo-expand:hover img { transform: scale(1.035); }
   .photo-viewer[open] { animation: photo-in .18s ease-out; }
   @keyframes intro-in { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
   @keyframes photo-in { from { opacity: 0; transform: scale(.98); } to { opacity: 1; transform: none; } }
@@ -193,6 +190,11 @@ figcaption,footer{font-size:.92rem}
 .building-tiles p { margin: 0; padding: .75rem; }
 .switch button { color: var(--ink); background: white; cursor: pointer; }
 .switch button[aria-pressed="true"] { box-shadow: inset 0 -4px var(--accent); }
+.switch button:focus-visible, .refined-home .checklist input:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+.intro .switch button:focus-visible { outline-color: white; }
 .switch-copy { margin-block: .6rem; }
 .journey { --track: .9rem; list-style: none; position: relative; padding-inline-start: 2.55rem; }
 .journey::before { content: ""; position: absolute; inset: .6rem auto 1.9rem var(--track); border-left: 2px solid currentColor; transform-origin: top; }
