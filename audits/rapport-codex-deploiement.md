@@ -403,3 +403,18 @@ L’accord préalable de longue distance concerne un trajet de plus de 150 km à
 - Le journal de l’IUCT de novembre 2024 confirme le nombre de trois TEP et formule lui-même l’appréciation sur le niveau d’équipement. Cette appréciation reste datée et attribuable à l’Institut. Le guide de cancérologie de l’IUCT confirme aussi la chimiothérapie à la clinique de l’Union. [Journal IUCT](https://iuct-oncopole.fr/documents/2110567/0/Journal-Oncopole-novembre-2024-digital.pdf/3df3ca51-eff4-4ed9-b610-a96688eb8e5b) · [Établissements de cancérologie](https://www.iuct-oncopole.fr/documents/10181/71705/Haute-Garonne.pdf/30290d97-50d9-4d84-a36e-55825a4170e9)
 
 Les remarques ci-dessus sont consignées pour vérification. Les textes, données structurées, titres, descriptions et feuilles de style ont été conservés. Les contrôles portent sur les 123 pages HTML et les cinq sitemaps. Ils ont confirmé un H1 par page, le noindex, la présence des ressources et le fonctionnement des chemins internes. Aucun déploiement n’a été lancé.
+
+## 2026-12-04 — Contrôle des pages « Devenir taxi » et de la convention CPAM
+
+Vérifié contre service-public.fr (F1347, F21907), ameli.fr (frais de transport) et la démarche nationale « Taxis - demande de conventionnement 2025-2029 ».
+
+Corrigé sur `purpan/`, `rangueil/` et `clinique-union/devenir-taxi/` (source : `build/taxi_variants.py`) :
+- Convention-cadre 2025-2029 : « en vigueur depuis le 9 août 2025 » remplacé par « publiée au JO du 8 août 2025 » + « nouvelle tarification depuis le 1er novembre 2025 » (forfait de prise en charge puis tarif kilométrique départemental).
+- Nouveau conventionnement : ajout de la condition affichée par la démarche en ligne, au moins 3 ans d'exploitation effective et continue de la licence (au lieu de « renseignez-vous sur l'ancienneté »). Liste des pièces complétée (aptitude médicale, assurance professionnelle).
+- Examen : épreuves écrites complétées (gestion et comptabilité, réglementation, infractions sexistes et sexuelles et discriminations, sécurité routière, français et anglais) ; épreuve pratique = parcours de 20 minutes.
+- Licence : ADS depuis octobre 2014 valables 5 ans, renouvelables, exploitées personnellement, incessibles ; revente d'une ancienne licence après 15 ans (gratuite d'avant 2014) ou 5 ans (achetée) ; location-gérance réservée aux licences d'avant octobre 2014, contrat d'au moins 1 an, inscription au répertoire des métiers.
+- Formation de mobilité : durée de 14 heures précisée.
+
+Confirmé exact, inchangé : fourchette de prix 30 000–300 000 €, liste d'attente à renouveler chaque année, carte valable 5 ans et formation continue de 14 h, taux 55 % / 100 %, accord préalable (> 150 km aller, ou série d'au moins 4 trajets > 50 km en 2 mois, hors séries ALD), accord réputé acquis après 15 jours, transport partagé sauf contre-indication médicale, lien de la démarche de conventionnement.
+
+Autres corrections : élisions « à les / à le / de les » → « aux / au / des » sur 6 pages locales (générateur `local_pages.py` corrigé aussi).
