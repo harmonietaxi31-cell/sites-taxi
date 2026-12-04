@@ -232,3 +232,15 @@ Inspiré de la page d'Elegance Drive (quartiers, codes postaux, établissements 
 - Nouveau bloc local sur chaque accueil : phrase d'introduction avec les mots-clés principaux, adresse officielle de l'établissement (déjà sourcée dans les guides), quartiers de Toulouse par code postal et communes desservies, d'après les zones déclarées sur la fiche Google.
 - Une question par site sur la différence entre taxi conventionné et VSL : le mot n'apparaît que dans cette explication, jamais pour désigner le service.
 - FAQ visibles et `FAQPage` synchronisées (8 questions par site).
+
+## Pages par commune — 4 décembre 2026
+
+Dix-huit pages « Taxi conventionné [commune] → [établissement] », choisies dans les zones déclarées sur la fiche Google de chaque site :
+
+- Oncopole : Montauban, Saint-Gaudens, Tarbes, Albi.
+- Purpan : Borderouge et Croix-Daurade, L’Union, Toulouse Est (31500).
+- Rangueil : Balma, Launaguet et Aucamville, Castres, Montauban.
+- Clinique de l’Union : L’Union et Saint-Jean, Montrabé, Balma, Castelmaurou et Rouffiac.
+- Carcassonne : vers l’Oncopole, vers Purpan, vers Rangueil et Larrey.
+
+Chaque page traite le trajet (axe routier, distance approximative), la prise en charge au départ, l’arrivée dans l’établissement, la règle CPAM qui s’applique selon la distance (proximité, seuil des 50 km pour les séries, seuil des 150 km pour Tarbes) et deux questions propres. Les passages réglementaires sont rédigés en plusieurs variantes ; la similarité maximale mesurée entre deux pages est de 59 %, menu exclu. Données structurées : `TaxiService` avec la zone desservie, `FAQPage`, `BreadcrumbList`. Un bloc « Votre trajet depuis votre commune » relie ces pages depuis chaque accueil. Distances indicatives à vérifier par l’exploitant.

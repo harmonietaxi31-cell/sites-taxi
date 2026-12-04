@@ -602,3 +602,4 @@ footer > a { display: inline-flex; min-height: 44px; align-items: center; }
 .cp-list li { padding: .7rem 1rem; border-radius: var(--radius-sm); background: var(--accent-soft); color: #23303b; }
 .cp-list strong { color: var(--ink); margin-right: .4rem; }
 @media (min-width: 760px) { .cp-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.commune-links a::after { content: "→" !important; }
