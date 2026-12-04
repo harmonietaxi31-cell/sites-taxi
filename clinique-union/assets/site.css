@@ -603,3 +603,40 @@ footer > a { display: inline-flex; min-height: 44px; align-items: center; }
 .cp-list strong { color: var(--ink); margin-right: .4rem; }
 @media (min-width: 760px) { .cp-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .commune-links a::after { content: "→" !important; }
+
+/* Longue distance */
+.long-distance {
+  max-width: calc(var(--wrap) - 2 * var(--gutter));
+  margin-left: max(var(--gutter), calc((100% - var(--wrap)) / 2 + var(--gutter)));
+  margin-right: max(var(--gutter), calc((100% - var(--wrap)) / 2 + var(--gutter)));
+  padding: clamp(1.6rem, 5vw, 3rem); border-radius: calc(var(--radius) + 6px);
+  background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow);
+  border-top: 8px solid var(--accent);
+}
+.long-distance h2 { font-size: clamp(1.7rem, 4.4vw, 2.6rem); max-width: 44rem; }
+.ld-intro { font-size: 1.1rem; color: #2c3843; max-width: 44rem; }
+.ld-grid { display: grid; gap: 1.6rem; margin-top: 1.4rem; align-items: start; }
+.ld-map { margin: 0; padding: .6rem; border-radius: var(--radius); background: var(--accent-soft); }
+.ld-map svg { width: 100%; height: auto; font-family: var(--body-font); }
+.ld-map .ring { fill: none; stroke: var(--ink); stroke-opacity: .25; stroke-dasharray: 4 5; }
+.ld-map .roads line { stroke: var(--ink-2); stroke-width: 3; stroke-linecap: round; opacity: .55; }
+.ld-map .ax { font-size: 10px; font-weight: 700; fill: var(--ink-2); }
+.ld-map .rl { font-size: 11px; font-weight: 700; fill: var(--ink); opacity: .7; text-anchor: middle; }
+.ld-map .cities circle { fill: var(--accent); stroke: #fff; stroke-width: 1.5; }
+.ld-map .cities text { font-size: 13px; font-weight: 700; fill: #1b2229; paint-order: stroke; stroke: var(--accent-soft); stroke-width: 4px; stroke-linejoin: round; }
+.ld-map .tls { fill: var(--ink); stroke: #fff; stroke-width: 3; }
+.ld-map .tl { font-size: 15px; font-weight: 800; fill: var(--ink); paint-order: stroke; stroke: var(--accent-soft); stroke-width: 4px; }
+.ld-map .note { font-size: 9px; fill: var(--muted); }
+.ld-band h3 { margin: .2rem 0 .6rem; color: var(--ink-2); font-family: var(--body-font); font-size: .95rem; text-transform: none; }
+.ld-band ul { list-style: none; padding: 0; margin: 0 0 1.2rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.2rem, 1fr)); gap: .5rem; }
+.ld-band a {
+  display: flex; flex-direction: column; justify-content: center; min-height: 58px; padding: .55rem .85rem;
+  border-radius: var(--radius-sm); background: var(--ink); color: #fff; text-decoration: none;
+}
+.ld-band a strong { font-size: 1.05rem; }
+.ld-band a span { font-size: .8rem; opacity: .85; }
+.ld-band a:hover { background: var(--ink-2); }
+.ld-rules { margin-top: .6rem; padding: 1.1rem 1.2rem; border-radius: var(--radius-sm); background: var(--accent-soft); }
+.ld-rules p { color: #23303b; }
+.ld-rules .reservation-link { margin-top: .2rem; white-space: nowrap; padding: 0 1.2rem; }
+@media (min-width: 900px) { .ld-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); } }

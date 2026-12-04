@@ -256,3 +256,11 @@ Consigne du propriétaire : viser les secteurs situés à l’opposé de chaque 
 - Carcassonne : toute l’Aude vers tous les hôpitaux toulousains.
 
 Dix-sept pages par secteur ajoutées (35 au total), blocs « quartiers » des accueils réordonnés et zones des données structurées alignées. Similarité maximale entre deux pages locales : 62 %, menu exclu. À reporter dans les zones desservies des fiches Google par le propriétaire.
+
+## Longue distance (1 h à 2 h de Toulouse) — 4 décembre 2026
+
+Demande du propriétaire : mettre en avant les longs trajets vers les grands établissements.
+
+- Section « Longue distance » placée juste sous le premier bloc des accueils Oncopole, Purpan et Rangueil : schéma indicatif des autoroutes (A20, A62, N124, A64, A66, A61, A68, N126) avec cercles « ≈ 1 h » et « ≈ 2 h », villes classées par temps de trajet, rappel des règles (accord préalable au-delà de 150 km ou pour une série au-delà de 50 km, prise en charge à 100 % des transports liés à une ALD selon la prescription) et bouton d’appel.
+- Pages par ville : Montauban, Pamiers, Albi, Castres, Auch, Foix, Saint-Gaudens, Agen, Cahors, Tarbes, Rodez, Lourdes, Pau pour l’Oncopole et Purpan ; huit villes pour Rangueil. 28 pages créées, chacune avec une description propre de l’itinéraire, une section sur les soins dans l’établissement, la règle CPAM selon la distance et deux questions.
+- Distances et durées indicatives, à vérifier par l’exploitant. Similarité médiane entre pages longue distance : 62 %, maximum 86 %.
