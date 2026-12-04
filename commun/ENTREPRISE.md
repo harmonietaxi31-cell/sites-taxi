@@ -6,7 +6,8 @@ Zone de service : Toulouse 31200, sous réserve de validation des conditions de 
 Téléphones fixes : vérifier le numéro et l’URL de chaque fiche Google éligible avant intégration.
 Siège social : [À CONFIRMER]. Bureaux annexes déclarés par le propriétaire dans chaque établissement, aux adresses des fiches Google. Dénomination affichée sur les sites : EURL HT (choix du propriétaire).
 SIREN, SIRET, capital, RCS, TVA, directeur de publication, contact professionnel, ADS, autorité, caisse de conventionnement, horaires, véhicule : [À CONFIRMER].
-Hébergeur et coordonnées légales : [À CONFIRMER].
+Hébergeur indiqué : Cloudflare, Inc. (aperçus et hébergement prévu sur Workers), à confirmer au moment de la mise en ligne.
+SIRET affiché : 840 098 487 00027, repris des mentions légales de harmonie-taxi.fr avec l’accord du propriétaire (4 décembre 2026). Contact affiché : numéro de chaque site.
 Propriété de taxi-toulouse.fr et taxi-toulouse31.fr : confirmée par le propriétaire le 3 décembre 2026. Liens contextuels pour les trajets classiques vers la gare Matabiau et l’aéroport Toulouse-Blagnac.
 Carcassonne : confirmation écrite CPAM et conditions de desserte [À CONFIRMER] avant publication.
 Domaines commandés chez OVH : taxi-oncopole.top, taxi-purpan.top, taxi-rangueil.top, taxi-clinique-union.top, taxi-carcassonne-toulouse.top.
