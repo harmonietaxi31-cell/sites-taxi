@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88"><circle cx="44" cy="44" r="44" fill="#773923"/><path d="M22 56h44M25 47l8-10 8 10 8-10 8 10 8-10" fill="none" stroke="#f7d8bd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" role="img">
+  <title>Taxi Carcassonne Toulouse</title>
+  <circle cx="44" cy="44" r="44" fill="#6e2d16"/>
+  <circle cx="44" cy="44" r="37" fill="none" stroke="#f5bd88" stroke-width="1.25"/>
+  <g fill="none" stroke="#f5bd88" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M23 56V37h11v7h6v-8h8v8h6v-7h11v19M23 56h42M27 32v5m34-5v5M36 64h16m-11 0h6M44 56v-7"/></g>
+</svg>

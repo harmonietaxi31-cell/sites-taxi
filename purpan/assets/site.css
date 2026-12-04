@@ -640,3 +640,53 @@ footer > a { display: inline-flex; min-height: 44px; align-items: center; }
 .ld-rules p { color: #23303b; }
 .ld-rules .reservation-link { margin-top: .2rem; white-space: nowrap; padding: 0 1.2rem; }
 @media (min-width: 900px) { .ld-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); } }
+
+.site-header img { width: clamp(50px, 8vw, 64px); height: auto; aspect-ratio: 1; }
+.site-header strong { font-size: clamp(.98rem, 3.5vw, 1.2rem); }
+.photo-strip {
+  background: var(--accent-soft);
+  border: 1px solid var(--line);
+  padding: clamp(1.05rem, 4vw, 2rem);
+  border-radius: var(--radius);
+}
+.gallery-heading { display: flex; justify-content: space-between; gap: .75rem; align-items: flex-start; }
+.gallery-heading h2 { margin-top: 0; }
+.gallery-heading p { max-width: 62ch; }
+.gallery-controls { display: flex; gap: .35rem; }
+.gallery-controls[hidden] { display: none; }
+.gallery-controls button {
+  min-width: 44px;
+  min-height: 44px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 750;
+  border-radius: .55rem;
+  cursor: pointer;
+}
+.photo-strip .photo-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: min(85%, 28rem);
+  grid-template-columns: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: .8rem;
+  padding: .3rem .25rem .55rem;
+}
+.photo-strip figure { scroll-snap-align: start; scroll-margin-left: .25rem; }
+.photo-strip .photo-grid:focus-visible, .gallery-controls button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.regional-reference { border-inline-start: 3px solid var(--accent); }
+.theme-oncopole .services { background: #e8eee8; }
+.theme-purpan .services { background: #e4effa; }
+.theme-rangueil .services { background: #e4f2f1; }
+.theme-union .services { background: #f4e7ef; }
+.theme-carcassonne .services { background: #f5e6d9; }
+@media (max-width: 540px) {
+  .gallery-heading { display: block; }
+  .gallery-controls { justify-content: end; }
+}
