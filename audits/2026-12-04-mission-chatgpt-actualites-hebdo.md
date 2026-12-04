@@ -29,13 +29,17 @@ Le script `build/news.py` du dépôt de Claude fait ces quatre étapes ; ChatGPT
 
 ## Signature
 
-Chaque article commence, juste au-dessus de la date, par la ligne :
+Chaque article commence, juste au-dessus de la date, par la signature du site :
 
-```html
-<p class="news-kicker">Le meilleur taxi de Toulouse (de l’avis de son chauffeur) vous informe.</p>
-```
+| Site | Signature |
+|---|---|
+| Oncopole | `<p class="news-kicker">Votre taxi conventionné de l’Oncopole vous informe</p>` |
+| Purpan | `<p class="news-kicker">Votre taxi conventionné de Purpan vous informe</p>` |
+| Rangueil | `<p class="news-kicker">Votre taxi conventionné de Rangueil et Larrey vous informe</p>` |
+| Clinique de l’Union | `<p class="news-kicker">Votre taxi conventionné de la clinique de l’Union vous informe</p>` |
+| Carcassonne | `<p class="news-kicker">Votre taxi conventionné Carcassonne → Toulouse vous informe</p>` |
 
-Garder la parenthèse : elle fait de la phrase une plaisanterie assumée et non une affirmation publicitaire. Ne pas la répéter ailleurs dans l’article.
+Pas de « meilleur taxi » ni de plaisanterie dans la signature.
 
 ## Règles obligatoires
 
