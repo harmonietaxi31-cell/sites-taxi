@@ -14,3 +14,5 @@ Domaines commandés chez OVH : taxi-oncopole.top, taxi-purpan.top, taxi-rangueil
 Ne déposer aucun document privé dans ce dépôt public. Ne pas publier ni retirer noindex.
 
 Modèle (4 décembre 2026) : EURL HT (Web Marketing) conçoit et édite les 5 sites ; les trajets sont assurés par des taxis conventionnés partenaires, entreprises indépendantes qui s'échangent les courses. Harmonie Taxi est cité comme confrère.
+
+Horaires : réservation par téléphone 24 h/24, 7 j/7 sur les 5 sites (confirmé par le propriétaire le 4 décembre 2026 : « 24/24 partout »). Fiche Carcassonne encore à 9 h–17 h : à aligner dans Google Business Profile (hors périmètre de Claude).

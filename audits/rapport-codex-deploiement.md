@@ -503,3 +503,7 @@ Demande de l'exploitant, sur la base du commit Codex cd5146e : la question est g
 - `build/garde_fous.py` : échoue si un terme d'humour sort des billets ; signale pour relecture tout « VSL » dans un billet.
 - Règle ajoutée aux missions ChatGPT : un « VSL » dans une blague reste dans le billet et ne laisse jamais croire que nous proposons ce service.
 - Aucune modification de main, des fiches Google ni du site Harmonie Taxi ; noindex conservé.
+
+## 2026-12-04 — 24 h/24 partout
+
+Demande de l'exploitant : « 24/24 partout ». Pied de page de toutes les pages (« Réservation par téléphone 24 h/24, 7 j/7 »), appel final des 5 accueils, et `openingHoursSpecification` 00:00–23:59 tous les jours dans le JSON-LD LocalBusiness des 5 accueils. Fiche Google Carcassonne (9 h–17 h) à aligner par l'exploitant ou Codex.
