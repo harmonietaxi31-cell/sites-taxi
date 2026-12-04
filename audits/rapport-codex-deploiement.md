@@ -437,3 +437,10 @@ Technique :
 - Mesures mobiles (CPU ×4, réseau lent simulé) : accueil 97 à 354 Ko, 3–4 requêtes, LCP ~0,55–0,66 s en local, CLS 0.
 
 À faire le jour de la publication : retirer le noindex (balises + `_headers`), faire pointer les fiches vers les domaines .top (ou rediriger les anciens .fr en 301), déclarer les 5 sitemaps dans la Search Console.
+
+## 2026-12-04 — FAQ « meilleur taxi », actualités de fin d'année, fiches
+
+- FAQ visible « Quel est le meilleur taxi conventionné pour … ? » sur les 5 accueils (+ FAQPage) : critères concrets et une plaisanterie assumée sur des trophées qui n'existent pas. Volontairement : pas de texte caché, pas de faux prix présenté comme vrai, pas de nom de personnalité (`build/faq_meilleur.py`).
+- 5 actualités de fin d'année, une par site (`build/fin_annee.py`, `build/news.py`).
+- Mission ChatGPT hebdomadaire : `audits/2026-12-04-mission-chatgpt-actualites-hebdo.md`.
+- Fiches Google : listes de services sans « VSL » prêtes (`services_sans_vsl.json` côté Claude), non envoyées : l'action d'écriture a été bloquée par le garde-fou de la session. Le nom des fiches ne peut pas être changé par Windsor : à faire dans le tableau de bord Google Business Profile.

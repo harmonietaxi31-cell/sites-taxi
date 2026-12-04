@@ -1,0 +1,54 @@
+# Mission ChatGPT : actualités chaque semaine
+
+Dépôt `harmonietaxi31-cell/sites-taxi`, branche `refonte` uniquement. Ne jamais toucher à `main`, ne rien publier en ligne.
+
+## Le rythme
+
+Chaque semaine, ajouter **un article par site** (5 articles), chacun sur un sujet propre à son site :
+
+| Site | Dossier | Sujets possibles |
+|---|---|---|
+| Oncopole | `oncopole/actualites/` | IUCT-Oncopole : accès, travaux, séances, journées patients, rappels CPAM pour les séries |
+| Purpan | `purpan/actualites/` | CHU Purpan : bâtiments, sorties d’hospitalisation, Hôpital des Enfants, Pierre-Paul Riquet |
+| Rangueil | `rangueil/actualites/` | Rangueil et Larrey : accès, travaux, consultations, rééducation |
+| Clinique de l’Union | `clinique-union/actualites/` | Clinique de l’Union, Saint-Jean, L’Union : ambulatoire, accès, quartier nord-est |
+| Carcassonne | `carcassonne/actualites/` | Aude → Toulouse : route A61, météo, aller-retour, hôpitaux toulousains |
+
+Sujets transversaux autorisés (en les adaptant à chaque site, jamais le même texte) : actualité de Toulouse qui change un trajet (travaux, tram, rocade, grève, neige), calendrier des jours fériés, rappels de l’Assurance Maladie, saison (épidémies d’hiver, canicule).
+
+## Comment faire
+
+Suivre `commun/MODELE-ACTUALITE.md` à la lettre :
+
+1. Copier un article existant dans un nouveau dossier au nom court sans accents.
+2. Changer le titre, la description, l’URL canonique, les balises `og:`, la date (`<time>` et `datePublished`), le H1, le texte et le JSON-LD.
+3. Ajouter la carte en haut de `actualites/index.html`.
+4. Ajouter l’URL dans `sitemap.xml` avec `<lastmod>`.
+
+Le script `build/news.py` du dépôt de Claude fait ces quatre étapes ; ChatGPT peut les faire à la main.
+
+## Règles obligatoires
+
+- **Uniquement des faits vérifiés.** Chaque fait daté ou chiffré a une source officielle reliée dans l’article : site de l’établissement (chu-toulouse.fr, iuct-oncopole.fr, clinique), ameli.fr, service-public.fr, mairie, Tisséo, Bison Futé, préfecture. Pas de source, pas de fait : écrire un conseil pratique à la place.
+- Jamais le mot « VSL ». Le service est un **taxi conventionné**, transport assis.
+- Pas d’avis clients recopiés, pas de note, pas de faux prix ou trophée, pas de promesse (délai, remboursement garanti, horaires non confirmés).
+- Pas de partenariat sous-entendu avec un hôpital ou avec la CPAM, et pas de logo officiel.
+- Pas d’image générée par IA. Photo seulement si elle vient de l’exploitant ou de Wikimedia Commons, avec crédit, selon `audits/2026-12-04-mission-chatgpt-photos-secteurs.md`.
+- Pas de texte caché, pas de liste de mots-clés.
+- Garder le `noindex` tant que l’exploitant n’a pas décidé la mise en ligne.
+- 250 à 450 mots, trois sections `<h2>`, une section « À lire ensuite » avec 2 ou 3 liens internes.
+- Ne pas copier un même texte sur deux sites.
+
+## Avant chaque commit
+
+- Un seul `<h1>` par page, JSON-LD valide, liens internes existants.
+- `git fetch` puis vérifier `HEAD..origin/refonte` (Claude pousse aussi sur cette branche).
+- Message de commit : `Actualités semaine AAAA-SS : <sujets>`.
+
+## Questions
+
+Si un sujet touche aux remboursements, à la convention CPAM ou à un établissement de façon sensible, demander à l’exploitant avant de l’écrire.
+
+## Windsor
+
+Pas besoin de Windsor pour écrire les actualités du site. Windsor ne sert qu’à lire ou modifier les fiches Google ; les publications sur les fiches (« posts Google ») se font seulement avec l’accord de l’exploitant, post par post.

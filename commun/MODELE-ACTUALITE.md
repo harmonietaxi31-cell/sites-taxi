@@ -15,4 +15,4 @@ Règles de contenu :
 - Citer et relier la source officielle (site de l’établissement, ameli.fr).
 - Jamais « VSL », ni avis recopiés, ni promesse non vérifiée (horaires, délais, remboursement garanti).
 - Un même texte ne doit pas être copié sur plusieurs sites.
-- Rythme conseillé : un article par mois et par site.
+- Rythme : un article par semaine et par site (voir `audits/2026-12-04-mission-chatgpt-actualites-hebdo.md`).
