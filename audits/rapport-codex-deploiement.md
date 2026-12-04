@@ -418,3 +418,8 @@ Corrigé sur `purpan/`, `rangueil/` et `clinique-union/devenir-taxi/` (source : 
 Confirmé exact, inchangé : fourchette de prix 30 000–300 000 €, liste d'attente à renouveler chaque année, carte valable 5 ans et formation continue de 14 h, taux 55 % / 100 %, accord préalable (> 150 km aller, ou série d'au moins 4 trajets > 50 km en 2 mois, hors séries ALD), accord réputé acquis après 15 jours, transport partagé sauf contre-indication médicale, lien de la démarche de conventionnement.
 
 Autres corrections : élisions « à les / à le / de les » → « aux / au / des » sur 6 pages locales (générateur `local_pages.py` corrigé aussi).
+
+## 2026-12-04 — Bandeau « À préparer pour le trajet »
+
+Ajout sur les 5 accueils (section « Prise en charge ») et les 5 pages « preparer-le-transport » d'un bandeau de 4 pictogrammes SVG dessinés pour le site : prescription de transport, carte Vitale ou attestation de droits, convocation, accord préalable (si requis). Script : `build/docs_strip.py` (idempotent), styles en fin de `site.css`.
+Choix volontaire : ni logo Assurance Maladie, ni visuel de la carte Vitale, ni macaron officiel (marques déposées, et risque de laisser croire à un partenariat avec la CPAM). Seule option envisagée pour le macaron : une photo du macaron réel collé sur le véhicule, fournie par l'exploitant.

@@ -780,3 +780,14 @@ footer > a { display: inline-flex; min-height: 44px; align-items: center; }
 .about-photos img, .page-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
 .about-photos figcaption, .page-photo figcaption { font-size: .85rem; color: var(--muted); margin-top: .4rem; }
 .destination img { object-position: center 60%; }
+
+/* Bandeau « À préparer pour le trajet » — pictogrammes maison */
+.docs-strip { margin: 0 0 1.4rem; padding: 1.1rem 1.1rem 0.4rem; background: var(--accent-soft); border-radius: var(--radius); }
+.docs-strip-title { margin: 0 0 0.8rem; font-weight: 700; color: var(--ink); }
+.docs-strip ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem; }
+.docs-strip li { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 0.9rem; margin-bottom: 0.7rem; }
+.docs-strip svg { display: block; color: var(--accent); margin-bottom: 0.45rem; }
+.docs-strip strong { display: block; color: var(--ink); line-height: 1.25; }
+.docs-strip li p { margin: 0.3rem 0 0; font-size: 0.92rem; color: var(--muted); line-height: 1.4; }
+@media (max-width: 760px) { .docs-strip ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 380px) { .docs-strip ul { grid-template-columns: 1fr; } }
