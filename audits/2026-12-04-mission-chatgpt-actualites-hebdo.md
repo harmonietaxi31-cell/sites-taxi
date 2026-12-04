@@ -52,6 +52,7 @@ En plus des actualités, un « billet d’humour » par mois au plus, sur un seu
 - Signature `Billet d’humour · …`, `"genre":"Humour"` dans le JSON-LD, carte placée **en bas** du fil d’actualité.
 - Jamais de nom de personne réelle (sportif, célébrité).
 - **Jamais sur les fiches Google** : ni post, ni description, ni service.
+- **Jamais ailleurs que dans le billet lui-même** : pas d’humour sur l’accueil, la FAQ, les pages de service ou « Devenir taxi ». Le site reste sérieux ; le billet est une petite actualité, en bas du fil.
 
 ## Règles obligatoires
 

@@ -481,3 +481,7 @@ Choix de l'exploitant : EURL HT (Web Marketing) reste l'éditeur des 5 sites ; l
 - L'UNT n'a ni antenne Haute-Garonne ni annonces de licences : présentée pour la formation et la représentation nationale.
 - Billet d'humour Oncopole : sigle « SAT » remplacé par « SADT » pour éviter toute confusion avec le vrai SAT 31.
 - Typographie : espaces insécables avant « € » et « % » (52 pages).
+
+## 2026-12-04 — Humour cantonné aux billets
+
+À la demande de l'exploitant (« on garde un site sérieux ») : la phrase sur les trophées imaginaires est retirée de la FAQ « Quel est le meilleur taxi conventionné pour … ? » des 5 accueils (texte visible et FAQPage). L'humour n'existe plus que dans les 5 billets d'actualité, placés en bas du fil. Consigne ajoutée aux missions ChatGPT.

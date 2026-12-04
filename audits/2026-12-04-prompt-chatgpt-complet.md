@@ -31,7 +31,7 @@ Sur un seul site à la fois, à tour de rôle. Déjà publiés : Lumineux d’or
 - titre commençant par « Meilleur taxi de Toulouse » ou « Meilleur taxi d’Europe » ;
 - poème de 2 strophes de 4 vers, puis « Le palmarès », puis « Avertissement au lecteur » en langage soutenu disant clairement que prix et jury n’existent pas ;
 - signature `Billet d’humour · …`, `"genre":"Humour"` dans le JSON-LD, carte placée en bas du fil d’actualité ;
-- jamais sur les fiches Google.
+- jamais sur les fiches Google, ni sur l’accueil, la FAQ ou les pages de service : l’humour reste dans ce seul billet, le reste du site est sérieux.
 
 ## Tâche 3 — Photos des 63 pages de secteur
 Lis `audits/2026-12-04-mission-chatgpt-photos-secteurs.md` et termine ce qui manque : photos Wikimedia Commons libres de droits, renommées avec les mots-clés, métadonnées EXIF et XMP, crédit et licence affichés, entrée `<image:image>` dans le sitemap. Jamais de plaque lisible.
