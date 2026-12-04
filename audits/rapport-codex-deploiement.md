@@ -274,3 +274,14 @@ Les cinq logos ronds ont été redessinés et agrandis. Les palettes de chaque s
 Le dernier des quatre guides principaux de chaque site contient un passage sur les trajets médicaux depuis Toulouse 31200 et 31500, avec un seul lien contextuel vers le site Harmonie Taxi. Les liens gare et aéroport restent dans les accueils. Les cinq questions de FAQ sur le choix du transport prescrit ont été reformulées pour respecter le vocabulaire du service, avec mise à jour des données structurées correspondantes.
 
 Les liens internes, l’absence de formulaire de réservation et le noindex ont été contrôlés sur les 106 fichiers HTML. Aucun domaine définitif n’a été déployé et les fiches Google n’ont pas été modifiées.
+
+## Finitions, photos et liens vers les sites de l’entreprise — 4 décembre 2026
+
+Travail de Claude après la reprise de ChatGPT (1239a88), dont les logos, galeries et le lien Harmonie Taxi des guides sont conservés ; son CSS est intégré au système de design commun.
+
+- **Inspiré de ProxiSoins** (accueil analysé le 4 décembre) : mot-clé surligné dans le H1, bandeau de trois chiffres vérifiables avec animation de comptage, défilement des villes et secteurs desservis, étapes numérotées 01–04, bande d’appel finale, pied de page en colonnes listant toutes les pages de départ. Aucune dépendance ajoutée ; animations coupées par `prefers-reduced-motion`, survols réservés aux pointeurs fins.
+- **Photos** : douze fichiers renommés avec le mot-clé « taxi-conventionne-… », textes alternatifs descriptifs, métadonnées EXIF et XMP (titre, description, auteur, licence, mots-clés, ville), `ImageObject` avec licence et crédit dans les données structurées, extension image des sitemaps. Plaque d’immatriculation floutée sur la photo de Rangueil.
+- **Encart discret** « Si nous ne pouvons pas vous transporter » sur chaque accueil : Harmonie Taxi pour le médical (ancre propre à chaque site), taxi-toulouse.fr et taxi-toulouse31.fr pour la gare et l’aéroport. Les trois sites sont déclarés dans les mentions légales (« Autres services de l’entreprise »).
+- Données structurées des pages par secteur et longue distance restaurées (`TaxiService`, `FAQPage`).
+
+Contrôles : 106 pages, un H1 chacune, noindex, aucun formulaire, aucun lien interne cassé, JSON-LD valide, aucune erreur JavaScript.
