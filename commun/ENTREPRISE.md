@@ -4,7 +4,7 @@ Exploitant : EURL Harmonie Taxi. Web Marketing est un alias commercial déclaré
 Site de référence proposé : https://harmonie-taxi.fr/.
 Zone de service : Toulouse 31200, sous réserve de validation des conditions de prise en charge.
 Téléphones fixes : vérifier le numéro et l’URL de chaque fiche Google éligible avant intégration.
-Siège social affiché sur chaque site : Villa Cosy, bâtiment C, 3 rue Maurice Mélat, 31200 Toulouse (indiqué par le propriétaire le 4 décembre 2026). L'adresse de chaque fiche Google est affichée comme « Adresse du service ». Capital : 10 000 €. Directeur de la publication : Holding Yadeon Studio Toulouse. RCS Toulouse 840 098 487. Dénomination affichée sur les sites : EURL HT (choix du propriétaire).
+Siège social affiché sur chaque site : Villa Cosy, bâtiment C, étage multimédia, 3 rue Maurice Mélat, 31200 Toulouse (indiqué par le propriétaire le 4 décembre 2026). L'adresse de chaque fiche Google est affichée comme « Adresse du service ». Capital : 10 000 €. Directeur de la publication : Holding Yadeon Studio Toulouse. RCS Toulouse 840 098 487. Dénomination affichée sur les sites : EURL HT (choix du propriétaire).
 SIREN, SIRET, capital, RCS, TVA, directeur de publication, contact professionnel, ADS, autorité, caisse de conventionnement, horaires, véhicule : [À CONFIRMER].
 Hébergeur indiqué : Cloudflare, Inc. (aperçus et hébergement prévu sur Workers), à confirmer au moment de la mise en ligne.
 SIRET affiché : 840 098 487 00027, repris des mentions légales de harmonie-taxi.fr avec l’accord du propriétaire (4 décembre 2026). Contact affiché : numéro de chaque site.
