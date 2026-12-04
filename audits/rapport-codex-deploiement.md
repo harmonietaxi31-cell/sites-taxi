@@ -122,3 +122,19 @@ Chaque site compte trois pages éditoriales, une page de mentions légales et un
 Le découpage en pages par usage reprend l’intérêt du parcours observé chez ProxiSoins et du maillage entre accueil et service chez ISM. Les audits de Claude sur Transmove et LYNEA ont aussi guidé l’emplacement de l’appel et les repères concrets pour préparer le trajet. Chaque guide répond à une démarche identifiable avec quatre sections et propose un lien vers la source officielle pertinente.
 
 Les quinze pages ont été contrôlées dans Chromium à 390 et 1440 pixels. Les contrôles couvrent la navigation, l’absence de débordement horizontal, les numéros d’appel, les titres, les URL canoniques et les directives noindex. Les cinq aperçus Workers ont été actualisés. Chaque nouveau guide répond avec HTTP 401 en visite anonyme et HTTP 200 après authentification, avec l’en-tête X-Robots-Tag noindex. Les audits et fichiers internes restent hors des aperçus.
+
+## Revue de design de Claude du 4 décembre 2026
+
+La revue transmise par le propriétaire est archivée dans [reponse-claude-design.md](reponse-claude-design.md). Les cinq accueils ont été réorganisés autour des informations de réservation et d’un outil propre à leur destination. Les FAQ comptent cinq questions chacune. Les informations CPAM et longue distance se déplient à la demande. Les liens gare et aéroport restent regroupés en bas du contenu. Les guides existants restent accessibles depuis le menu.
+
+- Oncopole présente une frise de séance et une vue de l’entrée de Luna Lyons, CC BY-SA 4.0, recadrée et convertie en WebP.
+- Purpan présente un sélecteur exclusif à quatre bâtiments, une photo de la façade historique par Traumrune, CC BY-SA 3.0, puis la voie intérieure par Kuremu Sakura, CC BY-SA 4.0. La photo de façade sert de repère architectural. Elle ne représente pas l’entrée de Pierre-Paul Riquet. Le fichier candidat « Toulouse - CHU de Purpan » montrait un chantier et a été écarté.
+- Rangueil propose les bascules d’hôpital et de reprise. La vue aérienne est conservée. La tour de Rangueil est remise en évidence par un recadrage depuis l’original d’Olybrius, CC BY-SA 4.0.
+- La clinique de l’Union affiche son entrée au-dessus du titre et une checklist de sortie sans stockage. La fiche de la photo d’entrée d’Abdoucondorcet indique CC0. Le crédit a été corrigé.
+- Carcassonne conserve la vue aérienne de la Cité et présente quatre vues d’établissements toulousains, une frise du trajet et deux questions sur les critères d’accord préalable.
+
+Les licences ont été vérifiées sur les fiches Wikimedia Commons avant intégration. Les crédits et les recadrages sont indiqués en pied de page. Le contrôle a porté sur les licences des photographies. La validation des mentions légales et des droits liés aux bâtiments avant publication reste à traiter. Le bloc Google renvoie à la fiche propre à chaque site, sans chiffres ni avis reproduits.
+
+Les cinq accueils ont été contrôlés dans Chromium à 390 × 844 et 1 366 × 900. Au format mobile testé, ils mesurent environ 4,4 à 4,7 hauteurs d’écran avec les volets repliés. Les tests couvrent les images, la barre d’appel, les cinq outils, le clavier et le balayage simulé dans la visionneuse. Le zoom natif reste disponible via le navigateur. Aucun iPhone physique n’a été utilisé. Les 25 pages HTML ont été contrôlées pour la directive noindex, les liens locaux, l’absence de formulaire et la cohérence des numéros d’appel.
+
+Les modifications de cette revue concernent la branche refonte. Aucun déploiement des aperçus ou des domaines définitifs n’a été déclenché.
