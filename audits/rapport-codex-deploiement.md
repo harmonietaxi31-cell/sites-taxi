@@ -89,3 +89,36 @@ Les cinq pages ont été testées à 390 et 1440 pixels dans Chromium, notamment
 L’examen de ProxiSoins a relevé un parcours en étapes, des liens vers la réservation à des emplacements clés, des questions fréquentes et une organisation géographique. Le HTML public contient également des données structurées, une URL canonique et Google Tag Manager. Les positions dans Google et la contribution de ces éléments au classement n’ont pas été mesurées. [ProxiSoins](https://www.proxisoins.fr/)
 
 Les cinq sites proposent désormais trois étapes adaptées au trajet, un lien d’appel vers le numéro propre à la destination et trois questions fréquentes ciblées. Les réponses se déplient via des contrôles HTML natifs. Les photos gardent leur visionneuse et leurs attributions regroupées en pied de page. Les aperçus restent privés et en noindex.
+
+## Trois pages éditoriales par destination
+
+La navigation relie l’accueil à deux guides propres à chaque destination. Le premier prépare le trajet et la dépose. Le second couvre les démarches et le retour selon le contexte de soins. Chaque page propose un titre et une description uniques, une URL canonique, des métadonnées Open Graph et le numéro de la fiche du site dans la barre d’appel. Les guides sont inscrits aux sitemaps de la branche et restent en noindex. Les deux liens contextuels vers taxi-toulouse.fr et taxi-toulouse31.fr sont conservés sur les cinq accueils, dans le passage sur les trajets classiques vers la gare et l’aéroport.
+
+| Site | Guide d’accès | Guide de préparation |
+|---|---|---|
+| Oncopole | Arrivée à l’IUCT et point de reprise | Calendrier de radiothérapie ou de chimiothérapie |
+| Purpan | Choix du bâtiment et de l’entrée | Admission, ambulatoire et sortie |
+| Rangueil | Distinction entre Rangueil et Larrey | Consultation, examens et reprise |
+| Clinique de l’Union | Arrivée à Saint-Jean et accès au service | Consignes de sortie et accompagnement |
+| Carcassonne–Toulouse | Trajet A61 et arrivée dans le bon hôpital | Prescription, distance et retour |
+
+Chaque site compte trois pages éditoriales, une page de mentions légales et une page 404. L’accueil compte un H1, vingt H2 et onze H3. Chaque nouveau guide compte un H1 et quatre H2.
+
+### Titres relevés dans le HTML public
+
+Échantillon du 4 décembre 2026. Le comptage porte sur les balises présentes dans chaque URL consultée, y compris les modules et éventuels titres redondants. Il ne couvre ni l’ensemble des pages de chaque concurrent, ni les positions Google. Chaque URL testée avait une balise title.
+
+| Page consultée | H1 | H2 | H3 |
+|---|---:|---:|---:|
+| [ProxiSoins – accueil](https://www.proxisoins.fr/) | 1 | 13 | 41 |
+| [ProxiSoins – régions](https://www.proxisoins.fr/regions) | 1 | 1 | 0 |
+| [Transmove – accueil](https://transmove-vsl.fr/) | 2 | 16 | 6 |
+| [LYNEA – taxi VSL Toulouse](https://taxivsltoulouse.fr/services/taxi-vsl-toulouse/) | 1 | 1 | 3 |
+| [ISM – accueil](https://ism-taxi-vsl-occitan.fr/) | 1 | 4 | 3 |
+| [ISM – taxi VSL](https://ism-taxi-vsl-occitan.fr/taxi-vsl) | 1 | 0 | 3 |
+| [Elegance Drive – taxi VSL Toulouse](https://www.elegancedrive.com/taxi-vsl-toulouse/) | 1 | 7 | 11 |
+| [Harmonie Taxi – accueil, repère éditorial](https://harmonie-taxi.fr/) | 1 | 11 | 23 |
+
+Le découpage en pages par usage reprend l’intérêt du parcours observé chez ProxiSoins et du maillage entre accueil et service chez ISM. Les audits de Claude sur Transmove et LYNEA ont aussi guidé l’emplacement de l’appel et les repères concrets pour préparer le trajet. Chaque guide répond à une démarche identifiable avec quatre sections et propose un lien vers la source officielle pertinente.
+
+Les quinze pages ont été contrôlées dans Chromium à 390 et 1440 pixels. Les contrôles couvrent la navigation, l’absence de débordement horizontal, les numéros d’appel, les titres, les URL canoniques et les directives noindex. Les cinq aperçus Workers ont été actualisés. Chaque nouveau guide répond avec HTTP 401 en visite anonyme et HTTP 200 après authentification, avec l’en-tête X-Robots-Tag noindex. Les audits et fichiers internes restent hors des aperçus.

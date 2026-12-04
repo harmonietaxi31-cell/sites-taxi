@@ -147,3 +147,22 @@ figcaption,footer{font-size:.92rem}
 .local-faq details { border-top: 1px solid color-mix(in srgb, var(--ink) 20%, white); }
 .local-faq summary { padding: .65rem 0; }
 .local-faq details p { margin: 0 0 .8rem; }
+
+.site-paths { gap: .45rem; }
+.site-paths a {
+  padding: .3rem .9rem;
+  border: 1px solid currentColor;
+  border-radius: .7rem;
+  text-decoration: none;
+}
+.site-paths a:hover { text-decoration: underline; }
+.site-paths [aria-current="page"] { color: white; background: var(--ink); }
+.guide-intro {
+  padding: clamp(1.25rem, 5vw, 3rem);
+  border-radius: 1.25rem;
+  background: var(--ink);
+  color: white;
+}
+.guide-intro p { margin-bottom: 0; }
+.guide-content { max-width: 57rem; }
+.guide-content .reservation-link { margin-top: 1rem; }
