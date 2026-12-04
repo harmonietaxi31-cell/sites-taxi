@@ -4,7 +4,7 @@ Exploitant : EURL Harmonie Taxi. Web Marketing est un alias commercial déclaré
 Site de référence proposé : https://harmonie-taxi.fr/.
 Zone de service : Toulouse 31200, sous réserve de validation des conditions de prise en charge.
 Téléphones fixes : vérifier le numéro et l’URL de chaque fiche Google éligible avant intégration.
-Siège social : [À CONFIRMER]. Bureaux annexes déclarés par le propriétaire dans chaque établissement, aux adresses des fiches Google. Dénomination affichée sur les sites : EURL HT (choix du propriétaire).
+Siège social affiché sur chaque site : adresse de sa fiche Google, à la demande du propriétaire (4 décembre 2026), informé que le siège légal est celui du Kbis. Capital : 10 000 €. Directeur de la publication : Holding Yadeon Studio Toulouse 1. RCS : [À CONFIRMER]. Dénomination affichée sur les sites : EURL HT (choix du propriétaire).
 SIREN, SIRET, capital, RCS, TVA, directeur de publication, contact professionnel, ADS, autorité, caisse de conventionnement, horaires, véhicule : [À CONFIRMER].
 Hébergeur indiqué : Cloudflare, Inc. (aperçus et hébergement prévu sur Workers), à confirmer au moment de la mise en ligne.
 SIRET affiché : 840 098 487 00027, repris des mentions légales de harmonie-taxi.fr avec l’accord du propriétaire (4 décembre 2026). Contact affiché : numéro de chaque site.
