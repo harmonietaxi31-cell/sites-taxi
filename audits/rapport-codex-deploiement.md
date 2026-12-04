@@ -474,3 +474,10 @@ Choix de l'exploitant : EURL HT (Web Marketing) reste l'éditeur des 5 sites ; l
 - Qui sommes-nous : « Nos chauffeurs et nos véhicules » (chauffeur et véhicule variables, la Lexus présentée comme l'un des véhicules), « Des taxis conventionnés indépendants », coordonnées sans « EURL HT · bureau ».
 - JSON-LD : `parentOrganization: EURL HT` retiré des fiches LocalBusiness.
 - Reste à trancher : la ligne « Siège social » des mentions légales (adresse de chaque fiche) alors qu'EURL HT n'a qu'un siège légal.
+
+## 2026-12-04 — Syndicats sur les pages « Devenir taxi »
+
+- Purpan, Rangueil, Clinique de l'Union : nouvelle section (texte différent sur chaque site) avec liens vérifiés vers le SAT 31 — Syndicat des Artisans Taxis de Toulouse et de la Haute-Garonne (annonces gratuites de licences à vendre ou à louer : sat31.fr/pages/licences-location-ventes.html ; page « Devenir taxi ») — et l'UNT — Union nationale des taxis (u-n-t.fr, rubrique formation). Source : `build/taxi_variants.py` ; ne pas relancer `pages.py` (il réécrirait les actualités).
+- L'UNT n'a ni antenne Haute-Garonne ni annonces de licences : présentée pour la formation et la représentation nationale.
+- Billet d'humour Oncopole : sigle « SAT » remplacé par « SADT » pour éviter toute confusion avec le vrai SAT 31.
+- Typographie : espaces insécables avant « € » et « % » (52 pages).
