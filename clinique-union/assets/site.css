@@ -758,3 +758,18 @@ footer > a { display: inline-flex; min-height: 44px; align-items: center; }
   .service-grid article:hover, .news-card:hover, .local-details article:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
   .ld-band a:hover, .useful-links a:hover { transform: translateY(-2px); }
 }
+
+/* Selon vos soins */
+.care-links > p { color: var(--muted); }
+.care-links ul { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .7rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.care-links a {
+  display: flex; flex-direction: column; gap: .3rem; height: 100%; padding: 1.1rem 1.2rem; border-radius: var(--radius);
+  background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--accent); text-decoration: none; color: inherit;
+}
+.care-links strong { color: var(--ink); font-size: 1.08rem; }
+.care-links strong::after { content: " →"; color: var(--accent); }
+.care-links span { color: #3b4651; font-size: .92rem; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .care-links a { transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s; }
+  .care-links a:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+}

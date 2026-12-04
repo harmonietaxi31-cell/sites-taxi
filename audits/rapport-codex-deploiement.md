@@ -285,3 +285,15 @@ Travail de Claude après la reprise de ChatGPT (1239a88), dont les logos, galeri
 - Données structurées des pages par secteur et longue distance restaurées (`TaxiService`, `FAQPage`).
 
 Contrôles : 106 pages, un H1 chacune, noindex, aucun formulaire, aucun lien interne cassé, JSON-LD valide, aucune erreur JavaScript.
+
+## Pages par type de soins, Pasteur, Larrey et « Qui sommes-nous » — 4 décembre 2026
+
+Choix du propriétaire : clinique Pasteur et hôpital Larrey oui, autres cliniques non ; pages neurologie, séries, chimiothérapie, radiothérapie, TEP, ambulatoire ; pas de dialyse.
+
+- Oncopole : radiothérapie, chimiothérapie, TEP scan, transports en série.
+- Purpan : neurologie à Pierre-Paul Riquet (hall B, 3e étage), chirurgie ambulatoire (hall D), clinique Pasteur (45 avenue de Lombez, Atrium, Ilot), TEP scan (Pierre-Paul Riquet et Pasteur).
+- Rangueil : hôpital Larrey (24 chemin de Pouvourville, pneumologie).
+- Clinique de l’Union : chirurgie ambulatoire, chimiothérapie.
+- Carcassonne : radiothérapie et chimiothérapie depuis l’Aude.
+- Section « Selon vos soins » sur chaque accueil ; sources officielles en bas de chaque page (IUCT, CHU, Santé.fr, ameli).
+- « Qui sommes-nous » sur les cinq sites, limitée aux faits vérifiés ; à enrichir avec la photo, l’ancienneté et le véhicule fournis par le propriétaire.
