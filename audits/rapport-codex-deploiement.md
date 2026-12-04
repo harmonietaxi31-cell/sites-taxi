@@ -206,3 +206,14 @@ Inspirés de la structure de harmonie-taxi.fr (services, déroulé en étapes) e
 - un lien « Laisser un avis » vers la fiche Google du site, sans note ni avis recopiés.
 
 Aucune promesse non vérifiée (horaires, véhicule, délais, remboursement) n’a été ajoutée.
+
+## Référencement — 4 décembre 2026
+
+- Titres (54 à 59 caractères) et descriptions (140 à 143 caractères) recentrés sur « taxi conventionné + établissement + ville » et le numéro du site ; Open Graph aligné, `og:site_name` ajouté.
+- Données structurées de chaque accueil en un seul graphe : `LocalBusiness` reprenant le nom, l’adresse, le téléphone, la carte (`hasMap`, `sameAs`) et les zones desservies de la fiche Google du site ; `TaxiService` ; `WebPage` ; `FAQPage` reprenant exactement les questions visibles. Pas d’`aggregateRating`. `BreadcrumbList` sur chaque guide.
+- Deux questions CPAM ajoutées à chaque FAQ (remboursement, documents), soit sept questions par site.
+- Section « Liens utiles » : pages officielles de l’établissement et de l’Assurance Maladie.
+- Pied de page de toutes les pages : adresse, téléphone et lien vers la fiche Google, identiques à la fiche.
+- Sitemaps avec `lastmod`. Noindex conservé.
+
+À faire à la mise en ligne : renseigner sur chaque fiche Google l’URL du domaine définitif et retirer « VSL » du nom des fiches, qui doit correspondre au nom réel du service.

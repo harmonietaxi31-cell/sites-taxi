@@ -558,3 +558,17 @@ footer > a { display: inline-flex; min-height: 44px; align-items: center; }
   .process-steps li::before { top: 0; }
   .process-steps li:not(:last-child)::after { left: 2.9rem; right: -1.3rem; top: calc(1.25rem - 1px); bottom: auto; width: auto; height: 2px; background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 25%, transparent)); }
 }
+
+/* Liens utiles */
+.useful-links > p { color: var(--muted); }
+.useful-links ul { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; gap: .6rem; }
+.useful-links a {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 54px; padding: .7rem 1.1rem;
+  border-radius: var(--radius-sm); background: var(--card); border: 1px solid var(--line);
+  color: var(--ink); font-weight: 600; text-decoration: none;
+}
+.useful-links a::after { content: "↗"; color: var(--accent); flex: none; }
+.useful-links a:hover { border-color: var(--accent); }
+@media (min-width: 760px) { .useful-links ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.footer-nap { margin: .3rem 0 .6rem; line-height: 1.7; }
