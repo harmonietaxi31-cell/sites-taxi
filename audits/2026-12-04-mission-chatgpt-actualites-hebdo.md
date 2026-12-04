@@ -61,6 +61,7 @@ En plus des actualités, un « billet d’humour » par mois au plus, sur un seu
 - Pas de partenariat sous-entendu avec un hôpital ou avec la CPAM, et pas de logo officiel.
 - Pas d’image générée par IA. Photo seulement si elle vient de l’exploitant ou de Wikimedia Commons, avec crédit, selon `audits/2026-12-04-mission-chatgpt-photos-secteurs.md`.
 - Pas de texte caché, pas de liste de mots-clés.
+- Ne pas écrire « Harmonie Taxi » dans les actualités ordinaires, ni ajouter de lien vers harmonie-taxi.fr : le nom et le lien n’apparaissent que dans les billets d’humour (et le lien discret déjà présent sur chaque accueil).
 - Garder le `noindex` tant que l’exploitant n’a pas décidé la mise en ligne.
 - 250 à 450 mots, trois sections `<h2>`, une section « À lire ensuite » avec 2 ou 3 liens internes.
 - Ne pas copier un même texte sur deux sites.

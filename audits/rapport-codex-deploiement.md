@@ -444,3 +444,11 @@ Technique :
 - 5 actualités de fin d'année, une par site (`build/fin_annee.py`, `build/news.py`).
 - Mission ChatGPT hebdomadaire : `audits/2026-12-04-mission-chatgpt-actualites-hebdo.md`.
 - Fiches Google : listes de services sans « VSL » prêtes (`services_sans_vsl.json` côté Claude), non envoyées : l'action d'écriture a été bloquée par le garde-fou de la session. Le nom des fiches ne peut pas être changé par Windsor : à faire dans le tableau de bord Google Business Profile.
+
+## 2026-12-04 — Harmonie Taxi plus discret
+
+Demande de l'exploitant : le nom « Harmonie Taxi » ne doit plus apparaître sur les sites, sauf dans les billets d'humour.
+- Accueils : le lien vers harmonie-taxi.fr est gardé, avec un texte sans le nom (« un taxi conventionné à Toulouse », « notre service de transport médical à Toulouse »…).
+- Guides : les 5 phrases avec lien vers Harmonie Taxi sont retirées (lien « pas tout le temps »).
+- Restent : les billets d'humour (lauréat Harmonie Taxi + lien) et le domaine harmonie-taxi.fr dans les mentions légales.
+- Ne pas relancer d'anciens scripts de Codex qui réinséreraient le lien Harmonie dans les guides.
