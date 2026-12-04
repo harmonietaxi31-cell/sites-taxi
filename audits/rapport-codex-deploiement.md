@@ -83,3 +83,9 @@ Les cinq sites ont reçu un titre de page, une introduction, une composition d�
 Les galeries ajoutent sept photos WebP, créditées sur les pages, et la photo principale de Rangueil est remplacée. Les photos principales de Purpan et de la clinique de l’Union ont été conservées. Les métadonnées des cinq sites ont été différenciées et les directives noindex maintenues.
 
 Les cinq pages ont été testées à 390 et 1440 pixels dans Chromium, notamment le défilement, l’appel, le chargement des photos, les volets interactifs, la checklist et les correspondances avec les fiches Google. Les URL restent des aperçus.
+
+## Parcours de réservation et FAQ par destination
+
+L’examen de ProxiSoins a relevé un parcours en étapes, des liens vers la réservation à des emplacements clés, des questions fréquentes et une organisation géographique. Le HTML public contient également des données structurées, une URL canonique et Google Tag Manager. Les positions dans Google et la contribution de ces éléments au classement n’ont pas été mesurées. [ProxiSoins](https://www.proxisoins.fr/)
+
+Les cinq sites proposent désormais trois étapes adaptées au trajet, un lien d’appel vers le numéro propre à la destination et trois questions fréquentes ciblées. Les réponses se déplient via des contrôles HTML natifs. Les photos gardent leur visionneuse et leurs attributions regroupées en pied de page. Les aperçus restent privés et en noindex.

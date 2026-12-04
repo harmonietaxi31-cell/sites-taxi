@@ -135,3 +135,14 @@ figcaption,footer{font-size:.92rem}
   @keyframes intro-in { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
   @keyframes photo-in { from { opacity: 0; transform: scale(.98); } to { opacity: 1; transform: none; } }
 }
+
+.reservation-steps { border: 1px solid color-mix(in srgb, var(--ink) 18%, white); }
+.reservation-steps ol { list-style: none; margin-block: 1rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .75rem; counter-reset: reservation-step; }
+.reservation-steps li { counter-increment: reservation-step; position: relative; border-radius: .75rem; padding: .9rem .9rem .9rem 3.25rem; background: var(--paper); }
+.reservation-steps li::before { content: counter(reservation-step); position: absolute; inset: .9rem auto auto .85rem; display: grid; place-items: center; width: 1.8rem; height: 1.8rem; color: var(--ink); background: var(--accent); border-radius: 50%; font-weight: 750; }
+.reservation-steps h3 { margin: 0 0 .45rem; font-size: 1.05rem; }
+.reservation-steps p { margin-block: 0; font-size: .94rem; }
+.reservation-link { display: inline-flex; align-items: center; min-height: 48px; border-radius: 2rem; padding-inline: 1rem; color: white; background: var(--ink); font-weight: 750; text-decoration: none; }
+.local-faq details { border-top: 1px solid color-mix(in srgb, var(--ink) 20%, white); }
+.local-faq summary { padding: .65rem 0; }
+.local-faq details p { margin: 0 0 .8rem; }
