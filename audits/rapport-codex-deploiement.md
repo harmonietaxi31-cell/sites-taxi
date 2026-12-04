@@ -182,3 +182,17 @@ Le nouveau relevé compare les pages publiques de LYNEA, Transmove, Taxi Convent
 Les cinq accueils utilisent un titre d’activité et de destination, un bloc de préparation à fond neutre et un développement sur les parcours locaux et régionaux. Les frises d’Oncopole et Carcassonne, les réponses de reprise à Rangueil et la checklist de l’Union ont été remplacées par des éléments de lecture directe. Le sélecteur de bâtiments de Purpan est conservé pour choisir le bon accès. Les guides de transport ont été enrichis sur les documents, les séries de soins, les sorties et les conditions de prise en charge. Des liens contextuels relient les quinze guides à leurs sujets associés.
 
 Chaque carte est visible dans l’accueil sans clic préalable, avec chargement lors de l’approche du bloc. Chaque URL intégrée utilise le CID de la fiche existante du site. Les cinq redirections vers les cartes intégrées ont été vérifiées auprès de Google Maps. Le guide de dépose à l’établissement reste un lien distinct sous la carte. Les titres, les sitemaps et le noindex sont conservés. Les fiches Google et les domaines définitifs ne sont pas modifiés.
+
+## Refonte graphique par Claude — 4 décembre 2026
+
+Nouveau système de design commun aux cinq sites, appliqué aux 30 pages (accueils, guides, mentions légales, 404). Les contenus, numéros, liens, données structurées et directives noindex sont inchangés.
+
+- Feuille de style réécrite : polices système uniquement, palette propre à chaque site (sapin et or pour l’Oncopole, bleu signalétique pour Purpan, marine et turquoise pour Rangueil, prune et rose pour l’Union, terre cuite pour Carcassonne), titres en serif pour l’Oncopole et l’Union.
+- En-tête fixe avec le numéro du site sur ordinateur ; barre d’appel flottante sur mobile ; navigation entre les pages en pastilles.
+- Accueils réordonnés : premier écran, repère propre au site en étapes numérotées, photos, « Ce qu’on vous demandera au téléphone » en bloc contrasté, organisation du trajet, FAQ, prise en charge, fiche Google, trajets non médicaux.
+- Apparitions douces au défilement, coupées par `prefers-reduced-motion` ; aucune animation au survol seul.
+- Mentions légales alignées sur les autres pages (en-tête, appel, pied de page). Les champs « [À CONFIRMER] » restent à compléter par le propriétaire.
+
+Contrôles : rendus Chromium à 390 × 844 et 1 366 × 900, sans débordement horizontal ni erreur JavaScript ; sélecteur de Purpan, bascule de Rangueil, outil d’accord préalable de Carcassonne et visionneuse testés ; un seul H1 par page, liens locaux valides, aucun « VSL », aucun formulaire, aucune police web. Aucun déploiement des aperçus ni des domaines.
+
+Point à valider : la photo d’accueil de Rangueil montre une plaque d’immatriculation lisible.
