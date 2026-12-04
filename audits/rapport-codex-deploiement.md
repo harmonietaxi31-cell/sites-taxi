@@ -138,3 +138,11 @@ Les licences ont été vérifiées sur les fiches Wikimedia Commons avant intég
 Les cinq accueils ont été contrôlés dans Chromium à 390 × 844 et 1 366 × 900. Au format mobile testé, ils mesurent environ 4,4 à 4,7 hauteurs d’écran avec les volets repliés. Les tests couvrent les images, la barre d’appel, les cinq outils, le clavier et le balayage simulé dans la visionneuse. Le zoom natif reste disponible via le navigateur. Aucun iPhone physique n’a été utilisé. Les 25 pages HTML ont été contrôlées pour la directive noindex, les liens locaux, l’absence de formulaire et la cohérence des numéros d’appel.
 
 Les modifications de cette revue concernent la branche refonte. Aucun déploiement des aperçus ou des domaines définitifs n’a été déclenché.
+
+## Quatrième page de contenu et navigation
+
+L’approche recommandée dans la revue de Claude a été conservée avec une seule nouvelle page répondant à un besoin propre à chaque site. Oncopole détaille les départs de Toulouse Nord. Purpan traite du trajet vers l’Hôpital des Enfants. Rangueil explique l’organisation de trajets de suivi ou de rééducation. La clinique de l’Union aide à distinguer la clinique du Marquisat. Carcassonne prépare un aller-retour dans la journée. Les nouvelles pages indiquent le numéro du site et renvoient à une source officielle pertinente.
+
+Les quatre pages de contenu de chaque site partagent un menu avec repère de page active, affiché sur deux colonnes sur mobile. Les nouvelles URL ont chacune un titre, une description, une URL canonique et une entrée de sitemap propres. Les cinq pages 404 donnent des repères locaux et proposent les quatre destinations du menu. Les cinq sites conservent leurs liens contextuels gare et aéroport sur l’accueil. Les 404 restent exclues des sitemaps.
+
+La navigation, les ressources et les liens ont été contrôlés à 390 et 1 366 pixels dans Chromium, y compris le retour depuis une adresse manquante servie en HTTP 404. Le contenu, les menus et le bouton d’appel fonctionnent sans extension. Aucun déploiement n’a été lancé et les directives noindex sont conservées.
