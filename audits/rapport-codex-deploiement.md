@@ -460,3 +460,9 @@ Demande de l'exploitant : le nom « Harmonie Taxi » ne doit plus apparaître su
 - Liens gare / aéroport (taxi-toulouse.fr, taxi-toulouse31.fr) gardés seulement sur Rangueil et Clinique de l'Union, dont les fiches Google proposent ce service ; textes naturels. Retirés d'Oncopole, Purpan et Carcassonne.
 - Mentions légales : les trois domaines restent cités (obligation de transparence), en texte simple, sans lien.
 - Billets d'humour : lien « Harmonie Taxi » (nom de marque) gardé.
+
+## 2026-12-04 — Correction : cinq sociétés distinctes
+
+L'exploitant précise que chaque site correspond à la société d'un collègue (qui répond au numéro du site) ; lui conçoit les sites (Web Marketing, EURL HT) et exploite Harmonie Taxi.
+- Corrigé : « l'autre service de notre entreprise », « notre autre service »… remplacés par « un confrère » (accueils, billets d'humour, mission ChatGPT).
+- À corriger dès réception des informations de chaque collègue : mentions légales (éditeur = société du collègue, SIRET, siège, directeur de publication ; « Conception : Web Marketing »), suppression de « Autres services de l'entreprise », pages « Qui sommes-nous » et photos (véhicule Lexus NX, « dix ans d'ambulancier », lumineux « Taxi L'Union » propres à l'exploitant d'Harmonie ?), JSON-LD (nom, adresse).

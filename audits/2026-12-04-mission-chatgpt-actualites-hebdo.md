@@ -45,7 +45,7 @@ Pas de « meilleur taxi » ni de plaisanterie dans la signature.
 
 En plus des actualités, un « billet d’humour » par mois au plus, sur un seul site à la fois, en tournant entre les sites. Modèles : `*/actualites/*meilleur-taxi*/` (déjà publiés : Lumineux d’or, Taximètre de platine, Volant d’or, Boussole de vermeil, Rétroviseur de cristal, Clignotant d’argent).
 
-- Un **nouveau prix imaginaire** à chaque fois (jamais deux fois le même), lauréat : Harmonie Taxi, « l’autre service de notre entreprise ».
+- Un **nouveau prix imaginaire** à chaque fois (jamais deux fois le même), lauréat : Harmonie Taxi, « un confrère toulousain ».
 - Un jury au nom **visiblement inventé et absurde**, qui ne ressemble à aucun vrai syndicat, ordre, fédération ou chambre (pas d’UNT, FNAT, CMA, CPAM…). Si un sigle est utilisé, l’écrire en entier.
 - Un court poème (2 strophes de 4 vers) puis « Le palmarès » puis « Avertissement au lecteur » en langage soutenu, qui dit clairement que le prix et le jury n’existent pas.
 - Titre commençant par « Meilleur taxi de Toulouse » ou « Meilleur taxi d’Europe ».
