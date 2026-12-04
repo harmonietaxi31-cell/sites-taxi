@@ -452,3 +452,11 @@ Demande de l'exploitant : le nom « Harmonie Taxi » ne doit plus apparaître su
 - Guides : les 5 phrases avec lien vers Harmonie Taxi sont retirées (lien « pas tout le temps »).
 - Restent : les billets d'humour (lauréat Harmonie Taxi + lien) et le domaine harmonie-taxi.fr dans les mentions légales.
 - Ne pas relancer d'anciens scripts de Codex qui réinséreraient le lien Harmonie dans les guides.
+
+## 2026-12-04 — Liens entre sites : profil propre
+
+- Les 5 sites ne se lient pas entre eux (vérifié).
+- Accueils : un lien vers harmonie-taxi.fr par site, phrase et texte de lien différents à chaque fois, sans mot-clé exact (« notre autre service à Toulouse »…).
+- Liens gare / aéroport (taxi-toulouse.fr, taxi-toulouse31.fr) gardés seulement sur Rangueil et Clinique de l'Union, dont les fiches Google proposent ce service ; textes naturels. Retirés d'Oncopole, Purpan et Carcassonne.
+- Mentions légales : les trois domaines restent cités (obligation de transparence), en texte simple, sans lien.
+- Billets d'humour : lien « Harmonie Taxi » (nom de marque) gardé.
