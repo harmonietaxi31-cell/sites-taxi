@@ -466,3 +466,11 @@ Demande de l'exploitant : le nom « Harmonie Taxi » ne doit plus apparaître su
 L'exploitant précise que chaque site correspond à la société d'un collègue (qui répond au numéro du site) ; lui conçoit les sites (Web Marketing, EURL HT) et exploite Harmonie Taxi.
 - Corrigé : « l'autre service de notre entreprise », « notre autre service »… remplacés par « un confrère » (accueils, billets d'humour, mission ChatGPT).
 - À corriger dès réception des informations de chaque collègue : mentions légales (éditeur = société du collègue, SIRET, siège, directeur de publication ; « Conception : Web Marketing »), suppression de « Autres services de l'entreprise », pages « Qui sommes-nous » et photos (véhicule Lexus NX, « dix ans d'ambulancier », lumineux « Taxi L'Union » propres à l'exploitant d'Harmonie ?), JSON-LD (nom, adresse).
+
+## 2026-12-04 — Taxis partenaires
+
+Choix de l'exploitant : EURL HT (Web Marketing) reste l'éditeur des 5 sites ; les trajets sont assurés par des taxis conventionnés partenaires qui s'échangent les courses.
+- Mentions légales : nouvelle section « Transport des patients » (partenaires indépendants, entreprise indiquée à la réservation) ; « Conception et édition du site : Web Marketing (EURL HT) ».
+- Qui sommes-nous : « Nos chauffeurs et nos véhicules » (chauffeur et véhicule variables, la Lexus présentée comme l'un des véhicules), « Des taxis conventionnés indépendants », coordonnées sans « EURL HT · bureau ».
+- JSON-LD : `parentOrganization: EURL HT` retiré des fiches LocalBusiness.
+- Reste à trancher : la ligne « Siège social » des mentions légales (adresse de chaque fiche) alors qu'EURL HT n'a qu'un siège légal.
