@@ -593,3 +593,12 @@ footer > a { display: inline-flex; min-height: 44px; align-items: center; }
 .career-cta .reservation-link { background: #fff; color: var(--ink); box-shadow: none; }
 .footer-more { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: .2rem 0 .6rem; }
 .footer-more a { min-height: 44px; display: inline-flex; align-items: center; }
+
+/* Repères locaux */
+.local-address { margin: 1.2rem 0 1.6rem; }
+.local-intro { font-size: 1.08rem; color: #2c3843; max-width: 46rem; }
+.address-line { padding: 1rem 1.2rem; border-radius: var(--radius-sm); background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); max-width: 46rem; }
+.cp-list { list-style: none; padding: 0; margin: .6rem 0 1.2rem; display: grid; gap: .5rem; }
+.cp-list li { padding: .7rem 1rem; border-radius: var(--radius-sm); background: var(--accent-soft); color: #23303b; }
+.cp-list strong { color: var(--ink); margin-right: .4rem; }
+@media (min-width: 760px) { .cp-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

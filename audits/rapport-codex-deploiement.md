@@ -223,3 +223,12 @@ Aucune promesse non vérifiée (horaires, véhicule, délais, remboursement) n�
 - `/actualites/` sur les cinq sites, avec un premier article daté propre à chaque site ; lien « Actualités » ajouté au menu et au pied de page de toutes les pages. Mode d’emploi : `commun/MODELE-ACTUALITE.md`.
 - `/devenir-taxi/` sur Purpan, Rangueil et la clinique de l’Union (choix du propriétaire, page identique sur les trois) : métier, conditions, examen T3P et carte professionnelle, formation chez Altius Formations, modes d’exercice, licence (liste d’attente, achat, location-gérance) et conventionnement Assurance Maladie, d’après service-public.fr (F1347, vérifié le 13 juillet 2026), le site d’Altius Formations et la démarche de conventionnement 2025-2029.
 - Sitemaps, données structurées (`BlogPosting`, `CollectionPage`, `Article`, `BreadcrumbList`) et noindex à jour.
+
+## Mots-clés locaux — 4 décembre 2026
+
+Inspiré de la page d'Elegance Drive (quartiers, codes postaux, établissements nommés) et de l'analyse d'ISM (aucun lieu précis : à ne pas reproduire).
+
+- Titres de sections reformulés sur les recherches réelles : « Taxi pour la radiothérapie », « Taxi pour une chirurgie ambulatoire à Purpan », « Taxi conventionné Rangueil depuis votre quartier », etc.
+- Nouveau bloc local sur chaque accueil : phrase d'introduction avec les mots-clés principaux, adresse officielle de l'établissement (déjà sourcée dans les guides), quartiers de Toulouse par code postal et communes desservies, d'après les zones déclarées sur la fiche Google.
+- Une question par site sur la différence entre taxi conventionné et VSL : le mot n'apparaît que dans cette explication, jamais pour désigner le service.
+- FAQ visibles et `FAQPage` synchronisées (8 questions par site).
