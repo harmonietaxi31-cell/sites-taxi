@@ -37,7 +37,7 @@ Sur un seul site à la fois, à tour de rôle. Déjà publiés : Lumineux d’or
 Lis `audits/2026-12-04-mission-chatgpt-photos-secteurs.md` et termine ce qui manque : photos Wikimedia Commons libres de droits, renommées avec les mots-clés, métadonnées EXIF et XMP, crédit et licence affichés, entrée `<image:image>` dans le sitemap. Jamais de plaque lisible.
 
 ## Tâche 4 — Fiches Google (avec mon accord, je te le donne ici)
-- Retirer des 5 fiches (Oncopole, Purpan, Rangueil, Clinique de l’Union, Harmonie Taxi) les services intitulés « VSL … (véhicule sanitaire léger) », et enlever « ou en VSL » / « ou VSL » des descriptions des autres services, sans rien changer d’autre.
+- Retirer des 4 fiches Oncopole, Purpan, Rangueil et Clinique de l’Union (ne jamais toucher à la fiche ni au site Harmonie Taxi) les services intitulés « VSL … (véhicule sanitaire léger) », et enlever « ou en VSL » / « ou VSL » des descriptions des autres services, sans rien changer d’autre.
 - Me donner la marche à suivre pour renommer les fiches sans « VSL » (je le ferai dans Google Business Profile) : « Taxi Hôpital Purpan », « Taxi Hôpital Rangueil », « Taxi Clinique de l’Union », « Taxi Carcassonne Toulouse ».
 - Ne pas changer le site web des fiches avant la mise en ligne, ni les horaires de Carcassonne sans me demander.
 
