@@ -20,4 +20,64 @@
 <section class="planning"><h2>Pour une série de soins</h2><p>Si votre départ se fait depuis Tarbes ou Saint-Gaudens, préparez un calendrier de séances et demandez à votre caisse si le trajet nécessite un accord préalable. La proximité de Téléo ne change pas le bâtiment indiqué sur votre convocation.</p></section>
 <section class="photo-guide" id="photos"><h2>Repères autour de l’Oncopole</h2><div class="photo-grid"><figure><img src="/assets/oncopole-station.webp" width="1200" height="900" alt="Cabines de Téléo dans le secteur de l’Oncopole" decoding="async" loading="lazy"></figure><figure><img src="/assets/oncopole-campus.webp" width="1200" height="900" alt="Vue du secteur Oncopole depuis une cabine de Téléo" decoding="async" loading="lazy"></figure></div></section>
 <section class="reviews" aria-labelledby="avis-google"><h2 id="avis-google">Avis Google</h2><p>5/5 · 13 avis au 3 décembre 2026. <a rel="external" href="https://maps.google.com/maps?cid=14768050919955717985">Consulter la fiche et les avis actuels sur Google Maps</a>.</p></section></main>
-<footer><p>Service indépendant, sans affiliation officielle avec les établissements de santé cités. Service exploité par l’entreprise identifiée dans les mentions légales.</p><p><a href="/mentions-legales/">Mentions légales</a></p><details class="photo-credits"><summary>Crédits photos</summary><ul><li>Institut universitaire du cancer de Toulouse – Oncopole · <a href="https://commons.wikimedia.org/wiki/File:Institut_universitaire_du_cancer_Toulouse_Oncopole.JPG">Paternel 1, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>Cabines de Téléo dans le secteur de l’Oncopole · <a href="https://commons.wikimedia.org/wiki/File:T%C3%A9l%C3%A9o_%40_Oncopole_01.jpg">Rémih, Wikimedia Commons</a> · <a href="//creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>Vue du secteur Oncopole depuis une cabine de Téléo · <a href="https://commons.wikimedia.org/wiki/File:Toulouse_-_T%C3%A9l%C3%A9o_03.jpg">Frédéric Neupont, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li></ul><p>Photographies redimensionnées et converties en WebP.</p></details></footer></body></html>
+<footer><p>Service indépendant, sans affiliation officielle avec les établissements de santé cités. Service exploité par l’entreprise identifiée dans les mentions légales.</p><p><a href="/mentions-legales/">Mentions légales</a></p><details class="photo-credits"><summary>Crédits photos</summary><ul><li>Institut universitaire du cancer de Toulouse – Oncopole · <a href="https://commons.wikimedia.org/wiki/File:Institut_universitaire_du_cancer_Toulouse_Oncopole.JPG">Paternel 1, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>Cabines de Téléo dans le secteur de l’Oncopole · <a href="https://commons.wikimedia.org/wiki/File:T%C3%A9l%C3%A9o_%40_Oncopole_01.jpg">Rémih, Wikimedia Commons</a> · <a href="//creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>Vue du secteur Oncopole depuis une cabine de Téléo · <a href="https://commons.wikimedia.org/wiki/File:Toulouse_-_T%C3%A9l%C3%A9o_03.jpg">Frédéric Neupont, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li></ul><p>Photographies redimensionnées et converties en WebP.</p></details></footer>
+<dialog class="photo-viewer" id="photo-viewer" aria-labelledby="photo-viewer-title">
+<h2 id="photo-viewer-title" aria-live="polite">Photo</h2>
+<div class="photo-viewer-controls">
+<button type="button" data-step="-1">Précédente</button>
+<button type="button" data-close autofocus>Fermer</button>
+<button type="button" data-step="1">Suivante</button>
+</div>
+</dialog>
+<script type="module">
+const galleryImages = [...document.querySelectorAll(".destination img, .photo-grid img")];
+const viewer = document.querySelector("#photo-viewer");
+const title = viewer.querySelector("h2");
+const fullPhoto = document.createElement("img");
+fullPhoto.decoding = "async";
+title.after(fullPhoto);
+let activeIndex = 0;
+let opener;
+
+function showPhoto(index) {
+  activeIndex = (index + galleryImages.length) % galleryImages.length;
+  const image = galleryImages[activeIndex];
+  title.textContent = image.alt;
+  fullPhoto.alt = image.alt;
+  fullPhoto.src = image.currentSrc || image.src;
+}
+
+galleryImages.forEach((image, index) => {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "photo-expand";
+  button.setAttribute("aria-label", `Agrandir : ${image.alt}`);
+  button.setAttribute("aria-haspopup", "dialog");
+  const icon = document.createElement("span");
+  icon.className = "photo-expand-icon";
+  icon.setAttribute("aria-hidden", "true");
+  icon.textContent = "+";
+  image.before(button);
+  button.append(image, icon);
+  button.addEventListener("click", () => {
+    opener = button;
+    showPhoto(index);
+    viewer.showModal();
+  });
+});
+
+for (const button of viewer.querySelectorAll("[data-step]")) {
+  button.addEventListener("click", () => showPhoto(activeIndex + Number(button.dataset.step)));
+}
+
+viewer.addEventListener("keydown", (event) => {
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    showPhoto(activeIndex + (event.key === "ArrowRight" ? 1 : -1));
+  }
+});
+
+viewer.addEventListener("close", () => opener?.focus());
+viewer.querySelector("[data-close]").addEventListener("click", () => viewer.close());
+</script>
+</body></html>

@@ -20,4 +20,64 @@
 <section class="planning"><h2>Consultation à Rangueil ou retour depuis Larrey</h2><p>Confirmez votre site et votre entrée avec le service. Depuis les Minimes ou Toulouse Est, distinguez le point de prise en charge du bâtiment de destination. Pour une consultation ou une sortie d’hospitalisation, indiquez séparément les horaires de l’aller et du retour.</p></section>
 <section class="photo-guide" id="photos"><h2>L’hôpital Rangueil et ses accès</h2><div class="photo-grid"><figure><img src="/assets/rangueil-facade.webp" width="1200" height="800" alt="Hôpital de Rangueil et téléphérique Téléo" decoding="async" loading="lazy"></figure></div></section>
 <section class="reviews" aria-labelledby="avis-google"><h2 id="avis-google">Avis Google</h2><p>5/5 · 3 avis au 3 décembre 2026. <a rel="external" href="https://maps.google.com/maps?cid=15527758238733953335">Consulter la fiche et les avis actuels sur Google Maps</a>.</p></section></main>
-<footer><p>Service indépendant, sans affiliation officielle avec les établissements de santé cités. Service exploité par l’entreprise identifiée dans les mentions légales.</p><p><a href="/mentions-legales/">Mentions légales</a></p><details class="photo-credits"><summary>Crédits photos</summary><ul><li>Vue d’ensemble du CHU de Rangueil · <a href="https://commons.wikimedia.org/wiki/File:CHU_de_Rangueil.jpg">Didier Descouens, Wikimedia Commons</a> · <a href="//creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>Hôpital de Rangueil et téléphérique Téléo · <a href="https://commons.wikimedia.org/wiki/File:Toulouse_-_H%C3%B4pital_de_Rangueil_-_20231005_%281%29.jpg">Olybrius, Wikimedia Commons</a> · <a href="//creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li></ul><p>Photographies redimensionnées et converties en WebP.</p></details></footer></body></html>
+<footer><p>Service indépendant, sans affiliation officielle avec les établissements de santé cités. Service exploité par l’entreprise identifiée dans les mentions légales.</p><p><a href="/mentions-legales/">Mentions légales</a></p><details class="photo-credits"><summary>Crédits photos</summary><ul><li>Vue d’ensemble du CHU de Rangueil · <a href="https://commons.wikimedia.org/wiki/File:CHU_de_Rangueil.jpg">Didier Descouens, Wikimedia Commons</a> · <a href="//creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>Hôpital de Rangueil et téléphérique Téléo · <a href="https://commons.wikimedia.org/wiki/File:Toulouse_-_H%C3%B4pital_de_Rangueil_-_20231005_%281%29.jpg">Olybrius, Wikimedia Commons</a> · <a href="//creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li></ul><p>Photographies redimensionnées et converties en WebP.</p></details></footer>
+<dialog class="photo-viewer" id="photo-viewer" aria-labelledby="photo-viewer-title">
+<h2 id="photo-viewer-title" aria-live="polite">Photo</h2>
+<div class="photo-viewer-controls">
+<button type="button" data-step="-1">Précédente</button>
+<button type="button" data-close autofocus>Fermer</button>
+<button type="button" data-step="1">Suivante</button>
+</div>
+</dialog>
+<script type="module">
+const galleryImages = [...document.querySelectorAll(".destination img, .photo-grid img")];
+const viewer = document.querySelector("#photo-viewer");
+const title = viewer.querySelector("h2");
+const fullPhoto = document.createElement("img");
+fullPhoto.decoding = "async";
+title.after(fullPhoto);
+let activeIndex = 0;
+let opener;
+
+function showPhoto(index) {
+  activeIndex = (index + galleryImages.length) % galleryImages.length;
+  const image = galleryImages[activeIndex];
+  title.textContent = image.alt;
+  fullPhoto.alt = image.alt;
+  fullPhoto.src = image.currentSrc || image.src;
+}
+
+galleryImages.forEach((image, index) => {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "photo-expand";
+  button.setAttribute("aria-label", `Agrandir : ${image.alt}`);
+  button.setAttribute("aria-haspopup", "dialog");
+  const icon = document.createElement("span");
+  icon.className = "photo-expand-icon";
+  icon.setAttribute("aria-hidden", "true");
+  icon.textContent = "+";
+  image.before(button);
+  button.append(image, icon);
+  button.addEventListener("click", () => {
+    opener = button;
+    showPhoto(index);
+    viewer.showModal();
+  });
+});
+
+for (const button of viewer.querySelectorAll("[data-step]")) {
+  button.addEventListener("click", () => showPhoto(activeIndex + Number(button.dataset.step)));
+}
+
+viewer.addEventListener("keydown", (event) => {
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    showPhoto(activeIndex + (event.key === "ArrowRight" ? 1 : -1));
+  }
+});
+
+viewer.addEventListener("close", () => opener?.focus());
+viewer.querySelector("[data-close]").addEventListener("click", () => viewer.close());
+</script>
+</body></html>

@@ -115,3 +115,25 @@ figcaption,footer{font-size:.92rem}
 .photo-credits { border-top: 1px solid currentColor; margin-top: 1rem; }
 .photo-credits summary { display: list-item; width: fit-content; font-size: .86rem; }
 .photo-credits li { margin-block: .35rem; }
+
+.photo-expand { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: .8rem; overflow: hidden; background: transparent; cursor: zoom-in; }
+.photo-expand:focus-visible, .photo-viewer button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.photo-expand-icon { position: absolute; inset: auto .65rem .65rem auto; display: grid; place-items: center; width: 2.45rem; height: 2.45rem; border-radius: 50%; background: white; color: var(--ink); font: 700 1.25rem/1 system-ui; box-shadow: 0 2px 8px #0003; }
+.photo-viewer { width: min(94vw, 58rem); max-height: 92dvh; padding: 1rem; border: 0; border-radius: 1rem; background: var(--paper); color: var(--ink); }
+.photo-viewer::backdrop { background: #10191ce8; }
+.photo-viewer h2 { margin: .35rem 0 .75rem; font-size: clamp(1.05rem, 3vw, 1.5rem); }
+.photo-viewer img { display: block; width: 100%; max-height: 65dvh; object-fit: contain; border-radius: .5rem; }
+.photo-viewer-controls { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: space-between; align-items: center; margin-top: .75rem; }
+.photo-viewer-controls form { margin: 0; }
+.photo-viewer button { font: inherit; font-size: .9rem; font-weight: 720; min-height: 44px; padding: .4rem .8rem; border-radius: .55rem; border: 1px solid currentColor; background: white; color: var(--ink); cursor: pointer; }
+.photo-viewer button:hover { background: var(--accent); }
+.patient-tools details[open] { box-shadow: inset 3px 0 var(--ink); }
+.checklist label:has(input:checked) { font-weight: 720; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-copy { animation: intro-in .38s ease-out both; }
+  .photo-expand img { transition: transform .24s ease; }
+  .photo-expand:hover img { transform: scale(1.035); }
+  .photo-viewer[open] { animation: photo-in .18s ease-out; }
+  @keyframes intro-in { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
+  @keyframes photo-in { from { opacity: 0; transform: scale(.98); } to { opacity: 1; transform: none; } }
+}

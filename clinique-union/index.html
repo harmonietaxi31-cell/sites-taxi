@@ -20,4 +20,64 @@
 <section class="planning"><h2>Départs vers Saint-Jean</h2><p>Le rendez-vous peut être à la clinique de l’Union ou au Marquisat. Depuis L’Union, Montrabé, Balma ou Castelmaurou, précisez le nom du site sur la convocation avant de réserver une dépose.</p></section>
 <section class="photo-guide" id="photos"><h2>Repères autour de la clinique</h2><div class="photo-grid"><figure><img src="/assets/union-boulevard.webp" width="1200" height="800" alt="La clinique de l’Union depuis le boulevard de Ratalens" decoding="async" loading="lazy"></figure></div></section>
 <section class="reviews" aria-labelledby="avis-google"><h2 id="avis-google">Avis Google</h2><p>5/5 · 1 avis au 3 décembre 2026. <a rel="external" href="https://maps.google.com/maps?cid=17115700597086707127">Consulter la fiche et les avis actuels sur Google Maps</a>.</p></section></main>
-<footer><p>Service indépendant, sans affiliation officielle avec les établissements de santé cités. Service exploité par l’entreprise identifiée dans les mentions légales.</p><p><a href="/mentions-legales/">Mentions légales</a></p><details class="photo-credits"><summary>Crédits photos</summary><ul><li>Entrée de la clinique de l’Union à Saint-Jean · <a href="https://commons.wikimedia.org/wiki/File:Clinique_de_l%27Union%2C_entr%C3%A9e%2C_boulevard_de_Ratalens_%28Saint-Jean%29.jpg">Abdoucondorcet, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>La clinique de l’Union depuis le boulevard de Ratalens · <a href="https://commons.wikimedia.org/wiki/File:Clinique_de_l%27Union%2C_boulevard_de_Ratalens_%28Saint-Jean%29.jpg">Abdoucondorcet, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li></ul><p>Photographies redimensionnées et converties en WebP.</p></details></footer></body></html>
+<footer><p>Service indépendant, sans affiliation officielle avec les établissements de santé cités. Service exploité par l’entreprise identifiée dans les mentions légales.</p><p><a href="/mentions-legales/">Mentions légales</a></p><details class="photo-credits"><summary>Crédits photos</summary><ul><li>Entrée de la clinique de l’Union à Saint-Jean · <a href="https://commons.wikimedia.org/wiki/File:Clinique_de_l%27Union%2C_entr%C3%A9e%2C_boulevard_de_Ratalens_%28Saint-Jean%29.jpg">Abdoucondorcet, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li><li>La clinique de l’Union depuis le boulevard de Ratalens · <a href="https://commons.wikimedia.org/wiki/File:Clinique_de_l%27Union%2C_boulevard_de_Ratalens_%28Saint-Jean%29.jpg">Abdoucondorcet, Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li></ul><p>Photographies redimensionnées et converties en WebP.</p></details></footer>
+<dialog class="photo-viewer" id="photo-viewer" aria-labelledby="photo-viewer-title">
+<h2 id="photo-viewer-title" aria-live="polite">Photo</h2>
+<div class="photo-viewer-controls">
+<button type="button" data-step="-1">Précédente</button>
+<button type="button" data-close autofocus>Fermer</button>
+<button type="button" data-step="1">Suivante</button>
+</div>
+</dialog>
+<script type="module">
+const galleryImages = [...document.querySelectorAll(".destination img, .photo-grid img")];
+const viewer = document.querySelector("#photo-viewer");
+const title = viewer.querySelector("h2");
+const fullPhoto = document.createElement("img");
+fullPhoto.decoding = "async";
+title.after(fullPhoto);
+let activeIndex = 0;
+let opener;
+
+function showPhoto(index) {
+  activeIndex = (index + galleryImages.length) % galleryImages.length;
+  const image = galleryImages[activeIndex];
+  title.textContent = image.alt;
+  fullPhoto.alt = image.alt;
+  fullPhoto.src = image.currentSrc || image.src;
+}
+
+galleryImages.forEach((image, index) => {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "photo-expand";
+  button.setAttribute("aria-label", `Agrandir : ${image.alt}`);
+  button.setAttribute("aria-haspopup", "dialog");
+  const icon = document.createElement("span");
+  icon.className = "photo-expand-icon";
+  icon.setAttribute("aria-hidden", "true");
+  icon.textContent = "+";
+  image.before(button);
+  button.append(image, icon);
+  button.addEventListener("click", () => {
+    opener = button;
+    showPhoto(index);
+    viewer.showModal();
+  });
+});
+
+for (const button of viewer.querySelectorAll("[data-step]")) {
+  button.addEventListener("click", () => showPhoto(activeIndex + Number(button.dataset.step)));
+}
+
+viewer.addEventListener("keydown", (event) => {
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    showPhoto(activeIndex + (event.key === "ArrowRight" ? 1 : -1));
+  }
+});
+
+viewer.addEventListener("close", () => opener?.focus());
+viewer.querySelector("[data-close]").addEventListener("click", () => viewer.close());
+</script>
+</body></html>
