@@ -52,6 +52,8 @@ En plus des actualités, un « billet d’humour » par mois au plus, sur un seu
 - Signature `Billet d’humour · …`, `"genre":"Humour"` dans le JSON-LD, carte placée **en bas** du fil d’actualité.
 - Jamais de nom de personne réelle (sportif, célébrité).
 - **Jamais sur les fiches Google** : ni post, ni description, ni service.
+- Si le mot « VSL » apparaît dans une blague, il reste dans le billet et ne doit jamais laisser croire que nous proposons ce service : le service est le taxi conventionné.
+- Sur la liste des actualités, la carte du billet porte la mention « Billet d’humour » à côté de la date.
 - **Jamais ailleurs que dans le billet lui-même** : pas d’humour sur l’accueil, la FAQ, les pages de service ou « Devenir taxi ». Le site reste sérieux ; le billet est une petite actualité, en bas du fil.
 
 ## Règles obligatoires

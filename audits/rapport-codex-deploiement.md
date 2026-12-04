@@ -494,3 +494,12 @@ Demande de l'exploitant, sur la base du commit Codex cd5146e : la question est g
 - Texte visible et FAQPage JSON-LD identiques (contrôlé sur les 5 accueils).
 - Exception unique au garde-fou « jamais VSL » : partout ailleurs (titres, boutons, meta, services, actualités), le service reste « taxi conventionné ». Nouveau script de contrôle : `build/garde_fous.py` (VSL autorisé seulement dans cette question, FAQ visible = JSON-LD, noindex, h1, liens).
 - Missions ChatGPT et modèle d'actualité mis à jour ; tâche « fiches Google » marquée faite par Codex (Purpan : affichage public à confirmer). Aucune fiche Google ni le site Harmonie Taxi modifiés.
+
+## 2026-12-04 — Vérification « humour seulement dans les billets »
+
+- Contrôle des 133 pages : les prix imaginaires n'apparaissent que dans les 5 billets `"genre":"Humour"` et, sous forme de cartes, sur la liste des actualités. Rien sur les accueils, FAQ, pages de service, « Devenir taxi ». Aucun « VSL » dans les billets.
+- Cartes des billets sur la liste des actualités : mention « Billet d'humour » ajoutée à côté de la date (5 sites ; `build/humour.py` le fait pour les prochains).
+- FAQ « VSL ou taxi conventionné pour aller à … ? » (correction Codex cd5146e, adaptée par destination) : conservée.
+- `build/garde_fous.py` : échoue si un terme d'humour sort des billets ; signale pour relecture tout « VSL » dans un billet.
+- Règle ajoutée aux missions ChatGPT : un « VSL » dans une blague reste dans le billet et ne laisse jamais croire que nous proposons ce service.
+- Aucune modification de main, des fiches Google ni du site Harmonie Taxi ; noindex conservé.
