@@ -6,7 +6,7 @@ Tu reprends l’entretien des 5 sites taxi du dépôt GitHub `harmonietaxi31-cel
 1. Travailler uniquement sur la branche `refonte`. Ne jamais toucher à `main`. Ne rien mettre en ligne.
 2. Garder le `noindex` partout (balises et fichiers `_headers`) tant que je n’ai pas décidé la mise en ligne.
 3. Avant chaque commit : `git fetch`, vérifier `HEAD..origin/refonte` (Claude pousse aussi), puis un seul `<h1>` par page, JSON-LD valide, liens internes existants.
-4. Jamais le mot « VSL ». Le service est un taxi conventionné, transport assis.
+4. Jamais le mot « VSL » dans les actualités, titres, boutons ou descriptions du service : le service est un taxi conventionné, transport assis. Seule exception : la question explicative de FAQ « VSL ou taxi conventionné pour aller à … ? » des accueils Oncopole, Purpan, Rangueil et Clinique de l’Union, qui explique que le VSL et le taxi conventionné sont deux modes distincts de transport assis professionnalisé et renvoie vers ameli.fr (texte visible et JSON-LD identiques).
 5. Uniquement des faits vérifiés, avec la source officielle en lien (établissement, ameli.fr, service-public.fr, mairie, Tisséo, Bison Futé, préfecture). Pas de source, pas de fait.
 6. Pas d’avis recopiés, pas de note, pas de promesse (délai, horaires, remboursement garanti), pas de partenariat sous-entendu avec un hôpital ou la CPAM, pas de logo officiel (ni Assurance Maladie, ni hôpital), pas d’image générée par IA, pas de texte caché, pas de nom de personne réelle.
 7. Ne pas copier un même texte sur deux sites.
@@ -36,10 +36,8 @@ Sur un seul site à la fois, à tour de rôle. Déjà publiés : Lumineux d’or
 ## Tâche 3 — Photos des 63 pages de secteur
 Lis `audits/2026-12-04-mission-chatgpt-photos-secteurs.md` et termine ce qui manque : photos Wikimedia Commons libres de droits, renommées avec les mots-clés, métadonnées EXIF et XMP, crédit et licence affichés, entrée `<image:image>` dans le sitemap. Jamais de plaque lisible.
 
-## Tâche 4 — Fiches Google (avec mon accord, je te le donne ici)
-- Retirer des 4 fiches Oncopole, Purpan, Rangueil et Clinique de l’Union (ne jamais toucher à la fiche ni au site Harmonie Taxi) les services intitulés « VSL … (véhicule sanitaire léger) », et enlever « ou en VSL » / « ou VSL » des descriptions des autres services, sans rien changer d’autre.
-- Me donner la marche à suivre pour renommer les fiches sans « VSL » (je le ferai dans Google Business Profile) : « Taxi Hôpital Purpan », « Taxi Hôpital Rangueil », « Taxi Clinique de l’Union », « Taxi Carcassonne Toulouse ».
-- Ne pas changer le site web des fiches avant la mise en ligne, ni les horaires de Carcassonne sans me demander.
+## Tâche 4 — Fiches Google : ne plus y toucher
+Codex a déjà retiré les services « VSL » des 4 fiches Oncopole, Purpan, Rangueil et Clinique de l’Union (4 décembre 2026). Pour Purpan, la mise à jour a été acceptée ; l’affichage public reste à confirmer. Ne modifie aucune fiche Google sans mon accord explicite, et jamais la fiche ni le site Harmonie Taxi.
 
 ## Le jour où je dis « on publie » (pas avant)
 Retirer le noindex (balises et `_headers`), faire pointer chaque fiche vers son domaine `.top`, déclarer les 5 sitemaps dans la Search Console.

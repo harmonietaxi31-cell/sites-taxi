@@ -485,3 +485,12 @@ Choix de l'exploitant : EURL HT (Web Marketing) reste l'éditeur des 5 sites ; l
 ## 2026-12-04 — Humour cantonné aux billets
 
 À la demande de l'exploitant (« on garde un site sérieux ») : la phrase sur les trophées imaginaires est retirée de la FAQ « Quel est le meilleur taxi conventionné pour … ? » des 5 accueils (texte visible et FAQPage). L'humour n'existe plus que dans les 5 billets d'actualité, placés en bas du fil. Consigne ajoutée aux missions ChatGPT.
+
+## 2026-12-04 — Question explicative « VSL ou taxi conventionné »
+
+Demande de l'exploitant, sur la base du commit Codex cd5146e : la question est gardée dans la FAQ des accueils Oncopole, Purpan, Rangueil et Clinique de l'Union, et adaptée à chaque destination (`build/faq_vsl.py`) :
+- « VSL ou taxi conventionné pour aller à l'IUCT-Oncopole ? » ; « … au CHU Purpan ? » ; « … à l'hôpital Rangueil ou à Larrey ? » ; « … à la clinique de l'Union ? ».
+- Réponse : VSL et taxi conventionné = deux modes distincts de transport assis professionnalisé ; c'est le médecin qui détermine le mode, à vérifier sur la prescription ; notre service est le taxi conventionné ; lien ameli.fr (« Frais de transport : prise en charge et remboursements »).
+- Texte visible et FAQPage JSON-LD identiques (contrôlé sur les 5 accueils).
+- Exception unique au garde-fou « jamais VSL » : partout ailleurs (titres, boutons, meta, services, actualités), le service reste « taxi conventionné ». Nouveau script de contrôle : `build/garde_fous.py` (VSL autorisé seulement dans cette question, FAQ visible = JSON-LD, noindex, h1, liens).
+- Missions ChatGPT et modèle d'actualité mis à jour ; tâche « fiches Google » marquée faite par Codex (Purpan : affichage public à confirmer). Aucune fiche Google ni le site Harmonie Taxi modifiés.

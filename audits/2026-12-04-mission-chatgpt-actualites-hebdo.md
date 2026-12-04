@@ -57,7 +57,7 @@ En plus des actualités, un « billet d’humour » par mois au plus, sur un seu
 ## Règles obligatoires
 
 - **Uniquement des faits vérifiés.** Chaque fait daté ou chiffré a une source officielle reliée dans l’article : site de l’établissement (chu-toulouse.fr, iuct-oncopole.fr, clinique), ameli.fr, service-public.fr, mairie, Tisséo, Bison Futé, préfecture. Pas de source, pas de fait : écrire un conseil pratique à la place.
-- Jamais le mot « VSL ». Le service est un **taxi conventionné**, transport assis.
+- Jamais le mot « VSL » dans les actualités, les titres, les boutons ou les descriptions du service. Le service est un **taxi conventionné**, transport assis. Seule exception : la question explicative de FAQ « VSL ou taxi conventionné pour aller à … ? » des accueils Oncopole, Purpan, Rangueil et Clinique de l’Union, qui explique que le VSL et le taxi conventionné sont deux modes distincts de transport assis professionnalisé et renvoie vers ameli.fr (texte visible et JSON-LD identiques).
 - Pas d’avis clients recopiés, pas de note, pas de faux prix ou trophée, pas de promesse (délai, remboursement garanti, horaires non confirmés).
 - Pas de partenariat sous-entendu avec un hôpital ou avec la CPAM, et pas de logo officiel.
 - Pas d’image générée par IA. Photo seulement si elle vient de l’exploitant ou de Wikimedia Commons, avec crédit, selon `audits/2026-12-04-mission-chatgpt-photos-secteurs.md`.

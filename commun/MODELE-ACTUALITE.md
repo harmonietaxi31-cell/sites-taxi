@@ -13,6 +13,6 @@ Règles de contenu :
 
 - Un sujet propre au site et à son établissement : changement d’accès, travaux, consignes de l’hôpital, rappel CPAM, conseils de saison.
 - Citer et relier la source officielle (site de l’établissement, ameli.fr).
-- Jamais « VSL », ni avis recopiés, ni promesse non vérifiée (horaires, délais, remboursement garanti).
+- Jamais « VSL » dans une actualité (le terme n’apparaît que dans la question explicative de FAQ des accueils), ni avis recopiés, ni promesse non vérifiée (horaires, délais, remboursement garanti).
 - Un même texte ne doit pas être copié sur plusieurs sites.
 - Rythme : un article par semaine et par site (voir `audits/2026-12-04-mission-chatgpt-actualites-hebdo.md`).
