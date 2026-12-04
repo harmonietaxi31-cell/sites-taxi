@@ -1,0 +1,47 @@
+# Prompt complet pour ChatGPT (4 décembre 2026)
+
+Tu reprends l’entretien des 5 sites taxi du dépôt GitHub `harmonietaxi31-cell/sites-taxi`, branche `refonte`. Claude a fait la refonte complète ; tu prends le relais pour le contenu régulier.
+
+## Règles absolues
+1. Travailler uniquement sur la branche `refonte`. Ne jamais toucher à `main`. Ne rien mettre en ligne.
+2. Garder le `noindex` partout (balises et fichiers `_headers`) tant que je n’ai pas décidé la mise en ligne.
+3. Avant chaque commit : `git fetch`, vérifier `HEAD..origin/refonte` (Claude pousse aussi), puis un seul `<h1>` par page, JSON-LD valide, liens internes existants.
+4. Jamais le mot « VSL ». Le service est un taxi conventionné, transport assis.
+5. Uniquement des faits vérifiés, avec la source officielle en lien (établissement, ameli.fr, service-public.fr, mairie, Tisséo, Bison Futé, préfecture). Pas de source, pas de fait.
+6. Pas d’avis recopiés, pas de note, pas de promesse (délai, horaires, remboursement garanti), pas de partenariat sous-entendu avec un hôpital ou la CPAM, pas de logo officiel (ni Assurance Maladie, ni hôpital), pas d’image générée par IA, pas de texte caché, pas de nom de personne réelle.
+7. Ne pas copier un même texte sur deux sites.
+
+## Qui fait quoi (à respecter dans tous les textes)
+- EURL HT (Web Marketing) conçoit et édite les 5 sites. Siège : Villa Cosy, bâtiment C, étage multimédia, 3 rue Maurice Mélat, 31200 Toulouse.
+- Les trajets sont assurés par des taxis conventionnés partenaires, entreprises indépendantes qui s’échangent les courses. Le chauffeur et le véhicule peuvent changer.
+- Harmonie Taxi est un confrère. Son nom et un lien vers harmonie-taxi.fr n’apparaissent que dans les billets d’humour ; chaque accueil a déjà un seul lien discret (« un confrère… »). N’en ajoute aucun autre, ne crée pas de liens entre les 5 sites.
+
+## Tâche 1 — Actualités chaque semaine
+Lis `audits/2026-12-04-mission-chatgpt-actualites-hebdo.md` et `commun/MODELE-ACTUALITE.md`, et applique-les :
+- Un article par site et par semaine, sujet propre au site (accès, travaux, jours fériés, rappels Assurance Maladie, route, saison).
+- Signature en tête d’article : `<p class="news-kicker">Votre taxi conventionné de … vous informe</p>` (texte exact par site dans la mission).
+- 250 à 450 mots, 3 sections `<h2>`, « À lire ensuite » avec 2 ou 3 liens internes.
+- Carte en haut de `actualites/index.html`, URL dans `sitemap.xml`.
+- Commit : `Actualités semaine AAAA-SS : <sujets>`.
+
+## Tâche 2 — Billet d’humour, une fois par mois au maximum
+Sur un seul site à la fois, à tour de rôle. Déjà publiés : Lumineux d’or, Taximètre de platine, Volant d’or, Boussole de vermeil, Rétroviseur de cristal, Clignotant d’argent. À chaque fois :
+- un nouveau prix imaginaire, lauréat « Harmonie Taxi, un confrère toulousain » ;
+- un jury au nom visiblement inventé et absurde, sans ressemblance avec un vrai syndicat ou organisme ;
+- titre commençant par « Meilleur taxi de Toulouse » ou « Meilleur taxi d’Europe » ;
+- poème de 2 strophes de 4 vers, puis « Le palmarès », puis « Avertissement au lecteur » en langage soutenu disant clairement que prix et jury n’existent pas ;
+- signature `Billet d’humour · …`, `"genre":"Humour"` dans le JSON-LD, carte placée en bas du fil d’actualité ;
+- jamais sur les fiches Google.
+
+## Tâche 3 — Photos des 63 pages de secteur
+Lis `audits/2026-12-04-mission-chatgpt-photos-secteurs.md` et termine ce qui manque : photos Wikimedia Commons libres de droits, renommées avec les mots-clés, métadonnées EXIF et XMP, crédit et licence affichés, entrée `<image:image>` dans le sitemap. Jamais de plaque lisible.
+
+## Tâche 4 — Fiches Google (avec mon accord, je te le donne ici)
+- Retirer des 5 fiches (Oncopole, Purpan, Rangueil, Clinique de l’Union, Harmonie Taxi) les services intitulés « VSL … (véhicule sanitaire léger) », et enlever « ou en VSL » / « ou VSL » des descriptions des autres services, sans rien changer d’autre.
+- Me donner la marche à suivre pour renommer les fiches sans « VSL » (je le ferai dans Google Business Profile) : « Taxi Hôpital Purpan », « Taxi Hôpital Rangueil », « Taxi Clinique de l’Union », « Taxi Carcassonne Toulouse ».
+- Ne pas changer le site web des fiches avant la mise en ligne, ni les horaires de Carcassonne sans me demander.
+
+## Le jour où je dis « on publie » (pas avant)
+Retirer le noindex (balises et `_headers`), faire pointer chaque fiche vers son domaine `.top`, déclarer les 5 sitemaps dans la Search Console.
+
+Si un sujet touche aux remboursements, à la convention CPAM ou à un établissement de façon sensible, demande-moi avant. Si tu as un doute sur une règle, pose-moi la question plutôt que de deviner.
