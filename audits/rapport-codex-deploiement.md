@@ -423,3 +423,17 @@ Autres corrections : élisions « à les / à le / de les » → « aux / au / d
 
 Ajout sur les 5 accueils (section « Prise en charge ») et les 5 pages « preparer-le-transport » d'un bandeau de 4 pictogrammes SVG dessinés pour le site : prescription de transport, carte Vitale ou attestation de droits, convocation, accord préalable (si requis). Script : `build/docs_strip.py` (idempotent), styles en fin de `site.css`.
 Choix volontaire : ni logo Assurance Maladie, ni visuel de la carte Vitale, ni macaron officiel (marques déposées, et risque de laisser croire à un partenariat avec la CPAM). Seule option envisagée pour le macaron : une photo du macaron réel collé sur le véhicule, fournie par l'exploitant.
+
+## 2026-12-04 — Audit avant publication : fiches Google, robots Google, technique
+
+Fiches (lecture Windsor) comparées au site :
+- Nouveau bloc « Nos services » sur les 5 accueils (`build/services_fiche.py`) reprenant les services déclarés sur chaque fiche, avec liens internes, et `hasOfferCatalog` dans le JSON-LD. Les services « VSL (véhicule sanitaire léger) » des fiches ne sont pas repris : un taxi conventionné n'est pas un VSL.
+- Téléphones, adresses et lien Maps (cid) identiques entre fiches et site.
+- Écarts à traiter côté fiches (non modifiées, en attente de l'accord de l'exploitant) : noms de fiche avec « VSL » / « Direction Toulouse Uniquement » (et « Carcassone » mal orthographié) ; services « VSL » ; site web des fiches = anciens domaines .fr, alors que le site est prévu sur les domaines .top ; horaires Carcassonne 9 h–17 h contre 24 h/24 ailleurs ; modifications en attente sur les fiches Purpan et Carcassonne.
+
+Technique :
+- 123 pages : canonical correct, toutes dans le sitemap, 0 lien interne cassé, JSON-LD valide, un H1, noindex, pas de formulaire ni « VSL ».
+- Ajouté : ligne `Sitemap:` dans les 5 robots.txt, meta description des mentions légales, descriptions distinctes pour les 3 pages `vers-*` de Carcassonne, titre trop long raccourci.
+- Mesures mobiles (CPU ×4, réseau lent simulé) : accueil 97 à 354 Ko, 3–4 requêtes, LCP ~0,55–0,66 s en local, CLS 0.
+
+À faire le jour de la publication : retirer le noindex (balises + `_headers`), faire pointer les fiches vers les domaines .top (ou rediriger les anciens .fr en 301), déclarer les 5 sitemaps dans la Search Console.

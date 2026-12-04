@@ -1,2 +1,4 @@
 User-agent: *
 Disallow:
+
+Sitemap: https://taxi-carcassonne-toulouse.top/sitemap.xml

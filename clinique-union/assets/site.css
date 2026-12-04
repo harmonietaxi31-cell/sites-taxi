@@ -791,3 +791,12 @@ footer > a { display: inline-flex; min-height: 44px; align-items: center; }
 .docs-strip li p { margin: 0.3rem 0 0; font-size: 0.92rem; color: var(--muted); line-height: 1.4; }
 @media (max-width: 760px) { .docs-strip ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 380px) { .docs-strip ul { grid-template-columns: 1fr; } }
+
+/* Bloc « Nos services » (services de la fiche Google) */
+.fiche-services .svc-chips { list-style: none; margin: 0.8rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.55rem; }
+.fiche-services .svc-chips li { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 0.5rem 0.95rem; line-height: 1.3; color: var(--ink); }
+.fiche-services .svc-chips a { color: var(--ink); text-decoration: none; font-weight: 600; }
+.fiche-services .svc-chips li:has(a) { border-color: var(--accent); }
+.fiche-services .svc-chips a::after { content: " →"; color: var(--accent); }
+.fiche-services .svc-chips a:hover, .fiche-services .svc-chips a:focus-visible { text-decoration: underline; }
+.fiche-services .svc-note { margin: 0.9rem 0 0; color: var(--muted); font-size: 0.95rem; }

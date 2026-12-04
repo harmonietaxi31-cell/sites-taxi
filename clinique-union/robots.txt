@@ -1,2 +1,4 @@
 User-agent: *
 Disallow:
+
+Sitemap: https://taxi-clinique-union.top/sitemap.xml
