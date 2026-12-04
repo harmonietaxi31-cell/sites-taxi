@@ -196,3 +196,13 @@ Nouveau système de design commun aux cinq sites, appliqué aux 30 pages (accuei
 Contrôles : rendus Chromium à 390 × 844 et 1 366 × 900, sans débordement horizontal ni erreur JavaScript ; sélecteur de Purpan, bascule de Rangueil, outil d’accord préalable de Carcassonne et visionneuse testés ; un seul H1 par page, liens locaux valides, aucun « VSL », aucun formulaire, aucune police web. Aucun déploiement des aperçus ni des domaines.
 
 Point à valider : la photo d’accueil de Rangueil montre une plaque d’immatriculation lisible.
+
+## Contenus ajoutés par Claude — 4 décembre 2026
+
+Inspirés de la structure de harmonie-taxi.fr (services, déroulé en étapes) et des pistes du benchmark du 3 décembre, sans reprise de texte. Chaque accueil gagne :
+
+- « Vos trajets vers… » : quatre types de trajets propres au lieu, chacun relié au guide correspondant ;
+- « Comment se passe votre transport » : quatre étapes adaptées au site (appel, prise en charge, dépose, retour et documents), avec le rappel « réservation uniquement par téléphone, pas de documents médicaux par message » ;
+- un lien « Laisser un avis » vers la fiche Google du site, sans note ni avis recopiés.
+
+Aucune promesse non vérifiée (horaires, véhicule, délais, remboursement) n’a été ajoutée.
