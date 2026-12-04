@@ -146,3 +146,11 @@ L’approche recommandée dans la revue de Claude a été conservée avec une se
 Les quatre pages de contenu de chaque site partagent un menu avec repère de page active, affiché sur deux colonnes sur mobile. Les nouvelles URL ont chacune un titre, une description, une URL canonique et une entrée de sitemap propres. Les cinq pages 404 donnent des repères locaux et proposent les quatre destinations du menu. Les cinq sites conservent leurs liens contextuels gare et aéroport sur l’accueil. Les 404 restent exclues des sitemaps.
 
 La navigation, les ressources et les liens ont été contrôlés à 390 et 1 366 pixels dans Chromium, y compris le retour depuis une adresse manquante servie en HTTP 404. Le contenu, les menus et le bouton d’appel fonctionnent sans extension. Aucun déploiement n’a été lancé et les directives noindex sont conservées.
+
+## Correction des repères photo et contenus des guides
+
+L’image « IUCT Oncopole 4 » montrant le centre de recherche a été remplacée par une photo du parvis de l’Institut universitaire du cancer. La photo de Paternel 1 a été recadrée et redressée. À Purpan, la façade historique a cédé la place à une vue des bâtiments de l’artère du campus, par Kuremu Sakura. La photo est créditée comme repère général du campus. Les deux fiches Commons ont été ouvertes avant intégration et les deux photos sont utilisées sous CC BY-SA 4.0. [IUCT-Oncopole](https://commons.wikimedia.org/wiki/File:Institut_universitaire_du_cancer_Toulouse_Oncopole.JPG) · [Purpan](https://commons.wikimedia.org/wiki/File:Art%C3%A8re_du_site_hospitalier_de_Purpan_2.jpg)
+
+La galerie d’établissements toulousains du site Carcassonne–Toulouse a été remplacée par un bloc qui aide à préparer la dépose selon l’établissement. Le site conserve sa vue aérienne de la Cité. Les photos de la clinique de l’Union et de Rangueil restent sur les sites correspondants.
+
+Les quinze guides ont été étoffés par destination. Les compléments traitent notamment des convocations, de l’admission et du retour, des points de prise en charge par secteur, du transport prescrit et de la préparation des trajets régionaux. Le contenu est réparti dans les guides pour garder les cinq accueils courts et les menus à quatre entrées. Aucun domaine définitif n’est déployé.
