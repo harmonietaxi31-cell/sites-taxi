@@ -12,9 +12,9 @@ Tu reprends l’entretien des 5 sites taxi du dépôt GitHub `harmonietaxi31-cel
 7. Ne pas copier un même texte sur deux sites.
 
 ## Qui fait quoi (à respecter dans tous les textes)
-- EURL HT (Web Marketing) conçoit et édite les 5 sites. Siège : Villa Cosy, bâtiment C, étage multimédia, 3 rue Maurice Mélat, 31200 Toulouse.
+- Web Marketing conçoit et édite les cinq sites. Pour la dénomination légale et l’adresse du siège, utiliser `commun/ENTREPRISE.md`.
 - Les trajets sont assurés par des taxis conventionnés partenaires, entreprises indépendantes qui s’échangent les courses. Le chauffeur et le véhicule peuvent changer.
-- Harmonie Taxi est un confrère. Son nom et un lien vers harmonie-taxi.fr n’apparaissent que dans les billets d’humour ; chaque accueil a déjà un seul lien discret (« un confrère… »). N’en ajoute aucun autre, ne crée pas de liens entre les 5 sites.
+- Les mentions légales et les données de publication des articles identifient l’éditeur. Pour les liens vers harmonie-taxi.fr, conserver les liens existants sur les accueils et dans les billets d’humour. N’en ajouter aucun et ne pas créer de liens entre les cinq sites.
 
 ## Tâche 1 — Actualités chaque semaine
 Lis `audits/2026-12-04-mission-chatgpt-actualites-hebdo.md` et `commun/MODELE-ACTUALITE.md`, et applique-les :
