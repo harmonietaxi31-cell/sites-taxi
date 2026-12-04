@@ -244,3 +244,15 @@ Dix-huit pages « Taxi conventionné [commune] → [établissement] », choisies
 - Carcassonne : vers l’Oncopole, vers Purpan, vers Rangueil et Larrey.
 
 Chaque page traite le trajet (axe routier, distance approximative), la prise en charge au départ, l’arrivée dans l’établissement, la règle CPAM qui s’applique selon la distance (proximité, seuil des 50 km pour les séries, seuil des 150 km pour Tarbes) et deux questions propres. Les passages réglementaires sont rédigés en plusieurs variantes ; la similarité maximale mesurée entre deux pages est de 59 %, menu exclu. Données structurées : `TaxiService` avec la zone desservie, `FAQPage`, `BreadcrumbList`. Un bloc « Votre trajet depuis votre commune » relie ces pages depuis chaque accueil. Distances indicatives à vérifier par l’exploitant.
+
+## Secteurs prioritaires du propriétaire — 4 décembre 2026
+
+Consigne du propriétaire : viser les secteurs situés à l’opposé de chaque établissement, pour des courses plus longues.
+
+- Rangueil (sud-est) : 31200 et 31500 en priorité.
+- Purpan (ouest) : 31400 et 31500, puis 31200.
+- Oncopole (sud-ouest) : tout Toulouse, surtout le nord (31200 et communes du nord).
+- Clinique de l’Union : tout Toulouse.
+- Carcassonne : toute l’Aude vers tous les hôpitaux toulousains.
+
+Dix-sept pages par secteur ajoutées (35 au total), blocs « quartiers » des accueils réordonnés et zones des données structurées alignées. Similarité maximale entre deux pages locales : 62 %, menu exclu. À reporter dans les zones desservies des fiches Google par le propriétaire.
