@@ -9,10 +9,10 @@ TVA intracommunautaire : FR54840098487. Contact de l’éditeur : contact@harmon
 Hébergeur indiqué : Cloudflare, Inc. (hébergement actuel des aperçus et prévu pour la production), à contrôler lors de la mise en ligne.
 ADS, autorité et caisse de conventionnement à vérifier pour chaque transporteur indépendant lorsque les informations s’appliquent à lui.
 Propriété de taxi-toulouse.fr et taxi-toulouse31.fr : confirmée par le propriétaire le 3 décembre 2026. Liens contextuels pour les trajets classiques vers la gare Matabiau et l’aéroport Toulouse-Blagnac.
-Carcassonne : confirmation écrite CPAM et conditions de desserte [À CONFIRMER] avant publication.
+Carcassonne : conventionnement CPAM confirmé par écrit par le propriétaire le 4 décembre 2026. La fiche Google déclare Carcassonne, l’Aude et Toulouse Métropole. Le site présente des trajets de l’Aude vers les établissements de soins toulousains, avec des départs et retours convenus par téléphone et une prise en charge soumise aux conditions de l’Assurance Maladie.
 Domaines commandés chez OVH : taxi-oncopole.top, taxi-purpan.top, taxi-rangueil.top, taxi-clinique-union.top, taxi-carcassonne-toulouse.top.
 Ne déposer aucun document privé dans ce dépôt public. Ne pas publier ni retirer noindex.
 
 Modèle retenu le 4 décembre 2026 : Web Marketing conçoit et édite les cinq sites. Les courses sont assurées par des taxis conventionnés indépendants qui s’échangent les trajets. Le nom légal de l’éditeur figure dans les mentions légales et les métadonnées éditoriales.
 
-Horaires : réservation par téléphone 24 h/24, 7 j/7 sur les 5 sites (confirmé par le propriétaire le 4 décembre 2026 : « 24/24 partout »). Fiche Carcassonne encore à 9 h–17 h : à aligner dans Google Business Profile (hors périmètre de Claude).
+Horaires : réservation par téléphone 24 h/24, 7 j/7 sur les 5 sites (confirmé par le propriétaire le 4 décembre 2026 : « 24/24 partout »). La fiche Carcassonne est réglée sur 24 h/24, 7 j/7, d’après la relecture des horaires dans Google Business Profile le 4 décembre 2026.
