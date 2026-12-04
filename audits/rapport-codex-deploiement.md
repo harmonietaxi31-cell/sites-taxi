@@ -507,3 +507,12 @@ Demande de l'exploitant, sur la base du commit Codex cd5146e : la question est g
 ## 2026-12-04 — 24 h/24 partout
 
 Demande de l'exploitant : « 24/24 partout ». Pied de page de toutes les pages (« Réservation par téléphone 24 h/24, 7 j/7 »), appel final des 5 accueils, et `openingHoursSpecification` 00:00–23:59 tous les jours dans le JSON-LD LocalBusiness des 5 accueils. Fiche Google Carcassonne (9 h–17 h) à aligner par l'exploitant ou Codex.
+
+## 2026-12-04 — Finition vitesse et prompt de mise en ligne
+
+- Carte Google des 5 accueils chargée seulement au clic (bouton « Afficher la carte Google ») : plus aucun script Google au chargement (vitesse et confidentialité).
+- Image principale de chaque accueil prioritaire (`fetchpriority="high"`, plus de chargement différé sur Purpan).
+- `_headers` : cache 7 jours sur `/assets/*` et préchargement (Early Hints) de la feuille de style et de l'image principale sur `/`.
+- Aucun plugin externe : site statique, polices système.
+- Mesures locales (mobile, CPU ×4) : affichage principal 0,50 à 0,60 s, aucun décalage de mise en page.
+- Prompt de mise en ligne : `audits/2026-12-04-prompt-mise-en-ligne.md`.

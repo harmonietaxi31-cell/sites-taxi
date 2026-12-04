@@ -60,7 +60,7 @@
 <a class="review-pill" href="https://maps.google.com/maps?cid=15527758238733953335">Voir les avis sur Google</a><a class="review-write" href="https://search.google.com/local/writereview?placeid=ChIJCR5foYu9rhIRN-nhOdmtfdc">Laisser un avis</a>
 </div>
 <div class="map-panel">
-<iframe src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!3m2!1m1!4s15527758238733953335" title="Fiche Google – Taxi Hôpital Rangueil" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>
+<button type="button" class="map-facade" data-src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!3m2!1m1!4s15527758238733953335" data-title="Fiche Google – Taxi Hôpital Rangueil"><span class="map-facade-label">Afficher la carte Google</span><span class="map-facade-note">La carte se charge seulement si vous la demandez.</span></button>
 <p class="map-caption"><a href="https://maps.google.com/maps?cid=15527758238733953335">Ouvrir la fiche du taxi dans Maps ↗</a></p>
 </div>
 <p>Pour la dépose à Hôpital Rangueil, consultez le <a href="/acces/#reperes-officiels">guide d’accès à l’établissement</a>.</p>
@@ -236,4 +236,5 @@ if (!reduceMotion.matches && "IntersectionObserver" in window) {
   counters.forEach(el => countObserver.observe(el));
 }
 </script>
+<script>document.addEventListener("click",function(e){var b=e.target.closest(".map-facade");if(!b)return;var f=document.createElement("iframe");f.src=b.dataset.src;f.title=b.dataset.title;f.loading="lazy";f.referrerPolicy="strict-origin-when-cross-origin";f.allowFullscreen=true;f.className="map-frame";b.replaceWith(f);});</script>
 </body></html>
