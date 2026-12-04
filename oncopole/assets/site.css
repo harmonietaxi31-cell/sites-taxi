@@ -54,7 +54,7 @@ figcaption,footer{font-size:.92rem}
 .quick-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr)); gap: .6rem; }
 .quick-nav a { background: white; border: 1px solid color-mix(in srgb, var(--ink) 18%, white); border-radius: .7rem; padding: .5rem .85rem; text-decoration: none; }
 .quick-nav a:hover, .quick-nav a:focus-visible { background: var(--accent); }
-.patient-tools { background: var(--accent); color: var(--ink); }
+.patient-tools { background: #fff; color: var(--ink); }
 .patient-tools h2, .photo-guide h2 { margin-top: 0; }
 .patient-tools details { background: white; border-radius: .65rem; margin-top: .55rem; padding-inline: .85rem; }
 .patient-tools details[open] { padding-bottom: .85rem; }
@@ -384,3 +384,18 @@ body:has(.photo-viewer[open]) { overflow: hidden; }
   border-radius: .55rem;
 }
 .local-pathway h3, .local-pathway p:first-of-type { margin: 0 0 .45rem; }
+
+.refined-home .patient-tools {
+  border-radius: .7rem;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  padding: clamp(1.05rem, 3.8vw, 2rem);
+}
+.patient-brief dl { margin: 0; }
+.patient-brief dl div { padding-block: .85rem; border-top: 1px solid color-mix(in srgb, currentColor 17%, transparent); }
+.patient-brief dt { font-weight: 750; margin-bottom: .28rem; }
+.patient-brief dd { margin: 0; max-width: 70ch; }
+.refined-home .building-tiles details { border: 1px solid color-mix(in srgb, currentColor 22%, transparent); }
+.refined-home .building-tiles summary { background: var(--paper); color: var(--ink); }
+.refined-home .area-tags li { border-radius: .4rem; }
+.map-caption { margin: 0; padding: .55rem .85rem; font-size: .9rem; }
+.map-caption a { display: inline-flex; min-height: 44px; align-items: center; }
