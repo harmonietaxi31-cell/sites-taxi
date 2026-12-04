@@ -217,3 +217,9 @@ Aucune promesse non vérifiée (horaires, véhicule, délais, remboursement) n�
 - Sitemaps avec `lastmod`. Noindex conservé.
 
 À faire à la mise en ligne : renseigner sur chaque fiche Google l’URL du domaine définitif et retirer « VSL » du nom des fiches, qui doit correspondre au nom réel du service.
+
+## Actualités et page « Devenir taxi » — 4 décembre 2026
+
+- `/actualites/` sur les cinq sites, avec un premier article daté propre à chaque site ; lien « Actualités » ajouté au menu et au pied de page de toutes les pages. Mode d’emploi : `commun/MODELE-ACTUALITE.md`.
+- `/devenir-taxi/` sur Purpan, Rangueil et la clinique de l’Union (choix du propriétaire, page identique sur les trois) : métier, conditions, examen T3P et carte professionnelle, formation chez Altius Formations, modes d’exercice, licence (liste d’attente, achat, location-gérance) et conventionnement Assurance Maladie, d’après service-public.fr (F1347, vérifié le 13 juillet 2026), le site d’Altius Formations et la démarche de conventionnement 2025-2029.
+- Sitemaps, données structurées (`BlogPosting`, `CollectionPage`, `Article`, `BreadcrumbList`) et noindex à jour.
