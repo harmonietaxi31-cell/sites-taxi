@@ -773,3 +773,10 @@ footer > a { display: inline-flex; min-height: 44px; align-items: center; }
   .care-links a { transition: transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .25s; }
   .care-links a:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
 }
+
+/* Photos du véhicule */
+.about-photos { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); padding: 0 !important; background: none !important; border: 0 !important; }
+.about-photos figure, .page-photo { margin: 0; }
+.about-photos img, .page-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }
+.about-photos figcaption, .page-photo figcaption { font-size: .85rem; color: var(--muted); margin-top: .4rem; }
+.destination img { object-position: center 60%; }

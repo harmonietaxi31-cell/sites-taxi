@@ -297,3 +297,10 @@ Choix du propriétaire : clinique Pasteur et hôpital Larrey oui, autres cliniqu
 - Carcassonne : radiothérapie et chimiothérapie depuis l’Aude.
 - Section « Selon vos soins » sur chaque accueil ; sources officielles en bas de chaque page (IUCT, CHU, Santé.fr, ameli).
 - « Qui sommes-nous » sur les cinq sites, limitée aux faits vérifiés ; à enrichir avec la photo, l’ancienneté et le véhicule fournis par le propriétaire.
+
+## Photos du propriétaire et « Qui sommes-nous » complété — 4 décembre 2026
+
+- Huit photos réelles du véhicule ajoutées (Oncopole, Pierre-Paul Riquet entrée et hall B, clinique de l’Union, parking hospitalier, intérieur) : plaque floutée, noms de fichiers avec mots-clés, métadonnées EXIF/XMP, `ImageObject`, sitemaps images.
+- Photos d’accueil remplacées par le véhicule sur l’Oncopole, Purpan, la clinique de l’Union et Rangueil.
+- **Retirée** : l’image de Rangueil générée par IA (fausse signalétique). Non utilisées : la seconde image IA (« Taxi VSL Clinique de l’Union »), le visuel « Agréé par la CPAM » (formulation inexacte), les photos montrant d’autres taxis ou une ambulance d’une autre entreprise, la vidéo de l’aéroport (hors transport médical, utile pour taxi-toulouse.fr).
+- « Qui sommes-nous » : plus de dix ans auprès des patients, d’abord comme ambulancier ; Lexus NX 350h hybride, climatisée, sièges cuir, jusqu’à quatre passagers ; sans nom du chauffeur, à la demande du propriétaire.
