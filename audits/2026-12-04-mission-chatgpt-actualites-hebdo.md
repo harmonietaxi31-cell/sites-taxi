@@ -27,6 +27,16 @@ Suivre `commun/MODELE-ACTUALITE.md` à la lettre :
 
 Le script `build/news.py` du dépôt de Claude fait ces quatre étapes ; ChatGPT peut les faire à la main.
 
+## Signature
+
+Chaque article commence, juste au-dessus de la date, par la ligne :
+
+```html
+<p class="news-kicker">Le meilleur taxi de Toulouse (de l’avis de son chauffeur) vous informe.</p>
+```
+
+Garder la parenthèse : elle fait de la phrase une plaisanterie assumée et non une affirmation publicitaire. Ne pas la répéter ailleurs dans l’article.
+
 ## Règles obligatoires
 
 - **Uniquement des faits vérifiés.** Chaque fait daté ou chiffré a une source officielle reliée dans l’article : site de l’établissement (chu-toulouse.fr, iuct-oncopole.fr, clinique), ameli.fr, service-public.fr, mairie, Tisséo, Bison Futé, préfecture. Pas de source, pas de fait : écrire un conseil pratique à la place.

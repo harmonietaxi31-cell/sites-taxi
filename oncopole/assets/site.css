@@ -800,3 +800,6 @@ footer > a { display: inline-flex; min-height: 44px; align-items: center; }
 .fiche-services .svc-chips a::after { content: " →"; color: var(--accent); }
 .fiche-services .svc-chips a:hover, .fiche-services .svc-chips a:focus-visible { text-decoration: underline; }
 .fiche-services .svc-note { margin: 0.9rem 0 0; color: var(--muted); font-size: 0.95rem; }
+
+/* Signature des actualités */
+.news-kicker { margin: 0 0 0.3rem; font-size: 0.9rem; font-weight: 700; letter-spacing: 0.02em; color: var(--accent); }
