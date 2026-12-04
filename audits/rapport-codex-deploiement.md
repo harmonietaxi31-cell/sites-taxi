@@ -516,3 +516,33 @@ Demande de l'exploitant : « 24/24 partout ». Pied de page de toutes les pages 
 - Aucun plugin externe : site statique, polices système.
 - Mesures locales (mobile, CPU ×4) : affichage principal 0,50 à 0,60 s, aucun décalage de mise en page.
 - Prompt de mise en ligne : `audits/2026-12-04-prompt-mise-en-ligne.md`.
+
+
+## 2026-12-04 — Contrôles de mise en ligne et corrections finales
+
+Le propriétaire a donné son accord pour publier lorsque les vérifications seront passées et les accès confirmés. La vérification a commencé sur le commit `860699b` de `refonte`. Le `noindex` reste actif et la mise en ligne attend la résolution des points ci-dessous.
+
+- Les cinq pages 404 affichent les horaires de réservation et le numéro du site. Elles restent hors des sitemaps et sans canonique.
+- L’accueil de Rangueil sert une variante WebP de 768 px sur mobile. Le fichier utilisé par Lighthouse pèse 132 ko, contre 267 ko pour la version de 1080 px disponible sur les écrans plus larges. Les métadonnées de la photo sont conservées.
+- Les 133 pages HTML ont été contrôlées. Un H1 par page, JSON-LD valide, accord entre FAQ visibles et données structurées, numéros dédiés, liens internes, ressources, 128 URL canoniques et sitemaps concordants. Les cinq `_headers` et toutes les balises `noindex` ont été contrôlés. Les 97 liens externes distincts ont répondu en HTTP 200, dont le plan d’accès Ramsay de la clinique de l’Union.
+- Les quatre FAQ explicatives sur le VSL sont conservées. Le plan de mise en ligne a été précisé pour que leur réponse soit incluse dans l’exception demandée par le propriétaire.
+- Les cinq cartes Google sont configurées pour se charger au clic. Les cinq accueils ont été contrôlés sur mobile avec Lighthouse en local.
+
+| Site | Performance sur 100 | LCP local | CLS |
+| --- | ---: | ---: | ---: |
+| Oncopole | 99 | 2,18 s | 0 |
+| Purpan | 98 | 2,33 s | 0 |
+| Rangueil | 98 | 2,26 s | 0 |
+| Clinique de l’Union | 98 | 2,40 s | 0 |
+| Carcassonne | 97 | 2,48 s | 0 |
+
+Le LCP mobile simulé de Rangueil était de 2,85 s avant la correction. PageSpeed Insights, les métriques terrain dont l’INP et les contrôles de production attendent la mise en ligne. Google a retiré l’affichage des résultats enrichis FAQ. La présence d’un balisage synchronisé ne garantit aucun affichage spécifique. [Documentation Google](https://developers.google.com/search/docs/appearance/structured-data/faqpage)
+
+### Accès et vérifications à lever
+
+- **OVH.** Session administrateur confirmée dans le navigateur partagé et les cinq domaines sont visibles dans le gestionnaire. Ils utilisent les serveurs DNS OVH. Les relevés publics montrent des enregistrements e-mail OVH et un enregistrement DS pour Oncopole. Avant toute bascule vers Cloudflare, comparer l’intégralité des zones, conserver les enregistrements e-mail et coordonner le changement DNSSEC d’Oncopole. Aucune modification OVH effectuée.
+- **Cloudflare.** L’accès API actuel lit les cinq Workers d’aperçu existants. L’API Pages renvoie 403 et l’API de liste des zones ne montre aucun des cinq domaines avec cet accès. Il faut un accès à Pages et à l’administration des cinq zones sur le compte Cloudflare avant la bascule. Aucun projet ni déploiement créé lors de ces contrôles.
+- **Mentions légales.** Les cinq sites reprennent le libellé transmis par le propriétaire et le SIRET 840 098 487 00027. Le registre public associe le même SIRET à HARMONIE TAXI et indique « RES.VILLA COSI BAT3 APT 304 », au 3 rue Maurice Mélat, 31200 Toulouse. Confirmer la dénomination et le complément de siège à publier à partir d’un justificatif à jour. [Registre public des entreprises](https://recherche-entreprises.api.gouv.fr/search?q=840098487)
+- **Carcassonne.** `commun/ENTREPRISE.md` demande une confirmation écrite du conventionnement CPAM et des conditions de desserte. Elle reste à fournir avant publication. La mise à jour des horaires de la seule fiche Google Carcassonne (24 h/24, 7 j/7) a été acceptée par l’outil d’écriture. La relecture du connecteur renvoie encore 9 h–17 h et l’adresse du site web historique. L’affichage des nouveaux horaires reste à vérifier. Aucun lien de fiche Google n’a été modifié.
+
+La branche `main`, le site Harmonie Taxi et sa fiche Google n’ont fait l’objet d’aucune modification. Les contrôles de production, le rattachement des domaines, Search Console et l’éventuel remplacement des sites web des fiches Google restent en attente.

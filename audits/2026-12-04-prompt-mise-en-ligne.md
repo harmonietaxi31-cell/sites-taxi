@@ -6,7 +6,7 @@ Règles : ne fusionne rien dans `main`. Ne touche jamais au site ni à la fiche 
 
 ## Phase A — Vérification finale (ne rien modifier)
 1. `git fetch`, se placer sur `refonte`, vérifier `HEAD..origin/refonte`.
-2. Sur chaque page : un seul `<h1>` ; JSON-LD valide ; FAQ visible identique au JSON-LD FAQPage ; « VSL » seulement dans la question « VSL ou taxi conventionné pour aller à … ? » des 4 accueils concernés ; humour seulement dans les billets `"genre":"Humour"` (et leurs cartes « Billet d’humour ») ; liens et images internes existants ; adresse canonique = adresse de la page ; page présente dans `sitemap.xml` ; numéro de téléphone du site partout.
+2. Sur chaque page : un seul `<h1>` ; JSON-LD valide ; FAQ visible identique au JSON-LD FAQPage ; « VSL » seulement dans la question explicative « VSL ou taxi conventionné pour aller … ? » et sa réponse sur les 4 accueils concernés ; humour seulement dans les billets `"genre":"Humour"` (et leurs cartes « Billet d’humour ») ; liens et images internes existants ; adresse canonique = adresse de la page ; page présente dans `sitemap.xml` ; numéro de téléphone du site partout. Les cinq pages 404 n’ont ni canonique ni entrée dans le sitemap.
 3. Mentions légales des 5 sites : éditeur EURL HT, siège « Villa Cosy, bâtiment C, étage multimédia, 3 rue Maurice Mélat, 31200 Toulouse », SIRET 840 098 487 00027, section « Transport des patients », hébergeur.
 4. Pied de page : « Réservation par téléphone 24 h/24, 7 j/7 ».
 5. Liens externes : chaque lien répond (200). Signaler le lien « plan d’accès » de la clinique de l’Union (ramsaysante.fr) s’il est toujours en erreur.
