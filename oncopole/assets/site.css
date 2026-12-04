@@ -290,3 +290,11 @@ body:has(.photo-viewer[open]) { overflow: hidden; }
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.refined-home .arrival-link { margin: .45rem 0 0; }
+.refined-home .arrival-link a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 720;
+}

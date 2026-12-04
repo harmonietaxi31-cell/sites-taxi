@@ -292,3 +292,21 @@ body:has(.photo-viewer[open]) { overflow: hidden; }
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.refined-home .arrival-link { margin: .45rem 0 0; }
+.refined-home .arrival-link a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 720;
+}
+
+.theme-purpan .refined-home .intro .purpan-access {
+  align-self: stretch;
+  background: #e6f3ff;
+  color: var(--ink);
+  grid-column: auto;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.purpan-access h2 { margin-top: 0; }
+.purpan-access a { display: inline-flex; align-items: center; min-height: 44px; }
