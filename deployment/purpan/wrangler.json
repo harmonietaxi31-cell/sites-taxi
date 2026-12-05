@@ -1,0 +1,27 @@
+{
+  "name": "taxi-purpan-production",
+  "main": "../site-worker.mjs",
+  "compatibility_date": "2026-12-05",
+  "workers_dev": false,
+  "preview_urls": false,
+  "vars": {
+    "SITE_HOST": "taxi-purpan.top"
+  },
+  "assets": {
+    "directory": "../../purpan",
+    "binding": "ASSETS",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "routes": [
+    {
+      "pattern": "taxi-purpan.top",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.taxi-purpan.top",
+      "custom_domain": true
+    }
+  ]
+}
