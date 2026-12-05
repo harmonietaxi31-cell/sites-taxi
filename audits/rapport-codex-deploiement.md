@@ -567,3 +567,19 @@ La branche `main`, le site Harmonie Taxi et sa fiche Google n’ont fait l’obj
 - Cloudflare a de nouveau confirmé que le jeton est actif et peut lire les cinq Workers. L’API Pages répond 403 et la liste des zones accessible au jeton ne contient aucun des cinq domaines. Le tableau de bord Cloudflare du navigateur partagé affiche la page de connexion. Les cinq domaines sont toujours administrés chez OVH. Le contrôle HTTPS des domaines a renvoyé 503 depuis l’environnement de vérification. La mise en ligne attend une session Cloudflare qui permet de gérer les projets et les zones.
 - L’onglet MX Plan d’OVH présente un service de messagerie pour chacun des cinq domaines. Le détail de Carcassonne indique une offre `redirect` active avec 0 redirection sur 1 000. OVH permet des redirections gratuites vers une même boîte, y compris vers une adresse externe. Après publication et choix de la destination par le propriétaire, créer une règle `contact@` par domaine et vérifier la réception dans la boîte centrale. La boîte `contact@harmonie-taxi.fr`, déjà utilisée dans les mentions légales, est une destination possible. Une règle de redirection gère uniquement la réception. [Documentation OVH](https://docs.ovhcloud.com/fr/guides/web-cloud/email-and-collaborative-solutions/common-email-features/feature-redirections)
 - Les cinq domaines répondent publiquement avec les MX d’OVH et `v=spf1 include:mx.ovh.com -all`, malgré les indicateurs MX/SPF non validés dans la liste OVH. Le contrôle doit inclure une livraison réelle une fois les règles créées. Préserver les enregistrements e-mail lors de la bascule et coordonner le DNSSEC d’Oncopole, dont le DS est encore publié. Aucun achat ni changement de DNS, de messagerie ou de fiche Google effectué.
+
+## 2026-12-05 — Cinq redirections e-mail créées chez OVH
+
+Le propriétaire a confirmé le transfert vers la boîte existante `contact@harmonie-taxi.fr`. Les cinq règles ci-dessous ont été créées et relues dans la console OVH.
+
+| Adresse de réception | Boîte de destination |
+| --- | --- |
+| `contact@taxi-oncopole.top` | `contact@harmonie-taxi.fr` |
+| `contact@taxi-purpan.top` | `contact@harmonie-taxi.fr` |
+| `contact@taxi-rangueil.top` | `contact@harmonie-taxi.fr` |
+| `contact@taxi-clinique-union.top` | `contact@harmonie-taxi.fr` |
+| `contact@taxi-carcassonne-toulouse.top` | `contact@harmonie-taxi.fr` |
+
+Le service est en redirection simple, sans copie locale et sans abonnement ajouté. OVH indique que l’activation peut prendre quelques minutes. Les cinq règles sont visibles dans la console. La livraison de bout en bout n’a pas été vérifiée dans la boîte de destination.
+
+Aucun enregistrement DNS ni site n’a été modifié. La console Cloudflare affiche toujours sa page de connexion. Le déploiement des cinq domaines reste en attente de cet accès.
