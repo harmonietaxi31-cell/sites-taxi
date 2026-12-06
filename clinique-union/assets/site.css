@@ -815,3 +815,19 @@ footer > a { display: inline-flex; min-height: 44px; align-items: center; }
 .map-facade-label { font-weight: 700; font-size: 1.05rem; padding: .7rem 1.2rem; border-radius: 999px; background: var(--accent); color: #fff; }
 .map-facade-note { font-size: .9rem; color: var(--muted); text-align: center; }
 .map-facade:hover .map-facade-label, .map-facade:focus-visible .map-facade-label { filter: brightness(1.08); }
+
+.patient-brief label:has(input:not([hidden])) {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 44px;
+  cursor: pointer;
+}
+.patient-brief input[type="checkbox"] {
+  flex: 0 0 auto;
+  width: 1.35rem;
+  height: 1.35rem;
+  margin: 0;
+  accent-color: var(--ink);
+}
+.patient-brief .checklist-status:empty { display: none; }
