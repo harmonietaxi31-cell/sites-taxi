@@ -85,3 +85,7 @@ Conserver les deux pages et remplacer leur passage ambulatoire commun par un con
 - **Saint-Gaudens** : « Vous venez du Comminges via l’A64 ? Si vous rentrez à Saint-Gaudens le jour de votre intervention, indiquez dès l’aller que l’heure de sortie reste à confirmer. Si le retour se termine à Montréjeau ou à Salies-du-Salat, précisez aussi l’adresse d’arrivée. »
 
 Les axes et communes sont déjà documentés dans les deux pages de départ. Le bâtiment de dépose reste celui indiqué sur la convocation. À faire relire par l’exploitant avant d’appliquer. [Albi → Purpan](../purpan/depuis-albi/index.html) · [Saint-Gaudens → Purpan](../purpan/depuis-saint-gaudens/index.html) · [Accès au CHU Purpan](https://www.chu-toulouse.fr/sites-hospitaliers)
+
+## Repère de dépose à Pierre-Paul Riquet
+
+Le chauffeur a confirmé la dépose en taxi au niveau 3 devant le hall A, B, C ou D selon le service. Le repère figure sur l’accueil et le guide d’accès de Purpan. Il s’agit du point de dépose du taxi. Le livret ambulatoire du CHU indique séparément que l’unité est au hall A, au premier étage. Les anciens renvois systématiques au hall D ont été retirés. [Livret officiel du CHU](https://www.chu-toulouse.fr/IMG/pdf/403325_livret_ambulatoire_ppr_web.pdf)
