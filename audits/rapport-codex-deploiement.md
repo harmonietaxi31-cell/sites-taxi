@@ -607,3 +607,17 @@ Les quatre domaines dont l’activation HTTPS a été vérifiée ont été rendu
 Vérifiés sur les quatre domaines : HTTPS 200, redirection `www` en 301 vers le domaine canonique, `robots.txt`, sitemap XML, CSS en cache sept jours, véritable réponse 404 et dossier audits inaccessible. Chaque carte Google s’insère au clic, le numéro de réservation correspond au site et aucun débordement horizontal n’a été observé à 390 px. Accessibilité Lighthouse 100/100 pour les quatre. PageSpeed Insights a renvoyé un quota épuisé. Les scores du tableau viennent d’un test Lighthouse sur les domaines en ligne. L’INP terrain reste à mesurer.
 
 Le registre et les résolveurs publics confirment les nouveaux serveurs pour ces quatre domaines. Les cinq domaines publient toujours les MX et le SPF d’OVH. Oncopole a son Worker et sa zone Cloudflare prêts, avec les deux noms d’hôtes rattachés. Le contrôle automatique demande une confirmation explicite pour suspendre temporairement DNSSEC chez OVH avant d’effectuer sa bascule. Les liens des fiches Google, les propriétés Search Console et l’intégration GitHub automatique restent à configurer séparément.
+
+## 2026-12-06 — Google Search Console et migration d’Oncopole
+
+Google a validé quatre propriétés de domaine. Les sitemaps ci-dessous ont le statut « Opération effectuée ». Les quatre demandes d’indexation des pages d’accueil ont été acceptées et sont en attente de traitement par Google.
+
+| Domaine | URL découvertes dans le sitemap |
+| --- | ---: |
+| `taxi-carcassonne-toulouse.top` | 18 |
+| `taxi-purpan.top` | 33 |
+| `taxi-rangueil.top` | 25 |
+| `taxi-clinique-union.top` | 22 |
+| **Total** | **98** |
+
+Après accord explicite du propriétaire, la désactivation temporaire du DNSSEC de `taxi-oncopole.top` a été confirmée dans OVH. Le tableau de bord affiche « Disabling... » et OVH indique un délai d’environ 24 heures. Le registre publie encore l’ancien DS OVH, observé aussi dans Google DNS avec un TTL de 3 600 secondes. La délégation reste chez OVH. Avant de changer les serveurs de noms, vérifier le retrait du DS au registre et l’expiration de l’ancien cache. Après la bascule, vérifier la résolution publique, remettre DNSSEC avec la clé Cloudflare, contrôler HTTPS et les MX, puis ouvrir l’indexation et soumettre le sitemap. Le TXT de validation Search Console est déjà configuré dans la zone Cloudflare en attente d’activation.
