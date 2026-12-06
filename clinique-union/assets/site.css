@@ -120,7 +120,7 @@ ul, ol { padding-left: 1.2em; }
 }
 .site-paths::-webkit-scrollbar { display: none; }
 .site-paths a {
-  flex: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 1rem;
+  flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem;
   border-radius: 999px; border: 1px solid var(--line); background: var(--card);
   color: var(--ink); font-size: .92rem; font-weight: 550; text-decoration: none;
 }
