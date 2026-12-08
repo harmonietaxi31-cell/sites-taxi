@@ -1,0 +1,67 @@
+# Claude Code GitHub Actions : répond aux mentions @claude.
+#
+# Dépôt public : seul le compte harmonietaxi31-cell peut déclencher Claude.
+# Les commentaires des autres comptes ne sont pas transmis à Claude.
+# Aucun robot (bot) n'est autorisé à le déclencher.
+#
+# Secret attendu (un seul suffit) :
+#   CLAUDE_CODE_OAUTH_TOKEN  (abonnement Claude, généré par `claude setup-token`)
+#   ANTHROPIC_API_KEY        (clé API de la Claude Console)
+# Prérequis : application GitHub « Claude » installée sur ce dépôt.
+
+name: Claude Code (@claude)
+
+on:
+  issue_comment:
+    types: [created]
+  pull_request_review_comment:
+    types: [created]
+  pull_request_review:
+    types: [submitted]
+  issues:
+    types: [opened]
+
+concurrency:
+  group: claude-${{ github.event.issue.number || github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  claude:
+    if: >-
+      (github.event_name == 'issue_comment'
+        && github.event.comment.user.login == 'harmonietaxi31-cell'
+        && contains(github.event.comment.body, '@claude'))
+      || (github.event_name == 'pull_request_review_comment'
+        && github.event.comment.user.login == 'harmonietaxi31-cell'
+        && contains(github.event.comment.body, '@claude'))
+      || (github.event_name == 'pull_request_review'
+        && github.event.review.user.login == 'harmonietaxi31-cell'
+        && contains(github.event.review.body, '@claude'))
+      || (github.event_name == 'issues'
+        && github.event.issue.user.login == 'harmonietaxi31-cell'
+        && (contains(github.event.issue.body, '@claude') || contains(github.event.issue.title, '@claude')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      id-token: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Les nouvelles branches de Claude partent de refonte, jamais de main.
+          base_branch: refonte
+          # Seuls les commentaires du propriétaire (et de Claude) sont lus.
+          include_comments_by_actor: harmonietaxi31-cell,claude[bot]
+          claude_args: |
+            --max-turns 40
+            --disallowedTools "Bash(wrangler:*),Bash(npx wrangler:*),Bash(git push origin main:*),Bash(git merge:*)"
+            --append-system-prompt "Dépôt des cinq sites de taxi (oncopole, purpan, rangueil, clinique-union, carcassonne). Règles : travaille à partir de la branche refonte et propose tes changements vers refonte uniquement ; ne fusionne jamais refonte dans main et ne pousse jamais sur main ; ne modifie que le dossier du site visé par la mission ; n'utilise jamais le terme VSL sur les sites satellites ; n'invente ni avis, ni récompense, ni certification, ni information ; ne déploie rien sur Cloudflare ; réponds en français."
