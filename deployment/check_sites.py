@@ -1,0 +1,136 @@
+"""Publication guards for the four authorized sites; never deploy Purpan here."""
+import argparse
+import concurrent.futures
+import json
+import re
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parents[1]
+SITES = {
+    'carcassonne': ('taxi-carcassonne-toulouse.top', '+33448230367'),
+    'oncopole': ('taxi-oncopole.top', '+33582951857'),
+    'rangueil': ('taxi-rangueil.top', '+33582951885'),
+    'clinique-union': ('taxi-clinique-union.top', '+33582951872'),
+}
+BING = '788B7946F4E35B71C7D0623A93683F59'
+NS = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
+
+
+def get(url):
+    request = urllib.request.Request(url, headers={'User-Agent': 'Taxi-publication-verification/1.0'})
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            return response.status, response.read().decode('utf-8'), dict(response.headers)
+    except urllib.error.HTTPError as error:
+        return error.code, error.read().decode('utf-8', errors='replace'), dict(error.headers)
+
+
+def clean(body):
+    return re.sub(r'<script[^>]+(?:cloudflareinsights|beacon\.min\.js)[^>]*>.*?</script>', '', body, flags=re.S).strip()
+
+
+def tree(value):
+    if isinstance(value, dict):
+        yield value
+        for item in value.values():
+            yield from tree(item)
+    elif isinstance(value, list):
+        for item in value:
+            yield from tree(item)
+
+
+def verify(slug, public=False):
+    host, phone = SITES[slug]
+    folder = ROOT / slug
+    origin = 'https://' + host
+    config = json.loads((ROOT / 'deployment' / slug / 'wrangler.json').read_text())
+    assert config['vars']['SITE_HOST'] == host
+    assert {route['pattern'] for route in config['routes']} == {host, 'www.' + host}
+    assert (ROOT / 'deployment' / slug / config['assets']['directory']).resolve() == folder
+    sitemap = (folder / 'sitemap.xml').read_text()
+    urls = [x.text for x in ET.fromstring(sitemap).findall('s:url/s:loc', NS)]
+    assert urls and len(urls) == len(set(urls)), 'Empty/duplicate sitemap'
+    if public:
+        status, body, _ = get(origin + '/sitemap.xml')
+        assert status == 200 and body.strip() == sitemap.strip(), 'Public sitemap mismatch'
+        status, body, _ = get(origin + '/robots.txt')
+        assert status == 200 and body.strip() == (folder / 'robots.txt').read_text().strip()
+    indexed = set(urls)
+    expected = set()
+    for file in folder.rglob('*.html'):
+        path = '/' + file.relative_to(folder).as_posix().removesuffix('index.html')
+        local = file.read_text()
+        soup = BeautifulSoup(local, 'html.parser')
+        meta = soup.select_one('meta[name="robots"]')
+        blocked = meta is not None and 'noindex' in meta.get('content', '').lower()
+        assert len(soup.select('h1')) == 1, str(file) + ': H1'
+        if file.name != '404.html':
+            assert soup.title and soup.select_one('meta[name="description"]'), str(file) + ': metadata'
+        if slug == 'carcassonne':
+            assert not re.search(r'\bvsl\b|véhicule sanitaire léger|\bambulances?\b', local, flags=re.I), str(file) + ': forbidden term'
+        for link in soup.select('a[href^="tel:"]'):
+            assert link['href'] == 'tel:' + phone, str(file) + ': phone changed'
+        for script in soup.select('script[type="application/ld+json"]'):
+            for item in tree(json.loads(script.get_text())):
+                if item.get('@type') == 'Question':
+                    summary = next((s for s in soup.select('summary') if s.get_text(' ', strip=True) == item['name']), None)
+                    assert summary is not None, str(file) + ': FAQ question mismatch'
+                    normalize = lambda value: re.sub(r'[^\w]', '', value.lower())
+                    visible = ' '.join(p.get_text(' ', strip=True) for p in summary.parent.select('p'))
+                    assert normalize(visible) == normalize(item['acceptedAnswer']['text']), str(file) + ': FAQ answer mismatch'
+        for tag in soup.select('[href], [src]'):
+            value = tag.get('href') or tag.get('src')
+            ref = urllib.parse.urlparse(urllib.parse.urljoin(origin + path, value))
+            if ref.netloc != host:
+                continue
+            target = folder / urllib.parse.unquote(ref.path).lstrip('/')
+            if ref.path.endswith('/'):
+                target /= 'index.html'
+            assert target.is_file(), str(file) + ': missing ' + str(target)
+            if ref.fragment and target.suffix == '.html':
+                assert BeautifulSoup(target.read_text(), 'html.parser').find(id=urllib.parse.unquote(ref.fragment)), str(file) + ': missing anchor'
+        if file.name == '404.html':
+            assert blocked, '404 must remain noindex'
+            continue
+        canonical = soup.select_one('link[rel="canonical"]')
+        assert canonical and canonical['href'] == origin + path, str(file) + ': canonical'
+        if not blocked:
+            expected.add(origin + path)
+    assert indexed == expected, f'{slug}: sitemap and indexable pages differ'
+    homepage = BeautifulSoup((folder / 'index.html').read_text(), 'html.parser')
+    assert homepage.select_one('meta[name="msvalidate.01"]')['content'] == BING
+    key = json.loads((ROOT / 'deployment' / 'indexnow.json').read_text())[slug]
+    assert (folder / (key + '.txt')).read_text().strip() == key
+    if public:
+        def verify_url(url):
+            status, body, headers = get(url)
+            local = (folder / urllib.parse.urlparse(url).path.lstrip('/') / 'index.html').read_text()
+            assert status == 200 and clean(body) == clean(local), 'Public HTML mismatch: ' + url
+            assert not any('noindex' in value.lower() for name, value in headers.items() if name.lower() == 'x-robots-tag'), 'Public noindex: ' + url
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
+            list(executor.map(verify_url, urls))
+        status, body, _ = get(origin + '/' + key + '.txt')
+        assert status == 200 and body.strip() == key, 'Public IndexNow key mismatch'
+        status, _, _ = get(origin + '/__publication_missing__/')
+        assert status == 404
+    return {'site': slug, 'mode': 'public' if public else 'local', 'pages': len(urls), 'status': 'verified'}
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--sites', nargs='+', choices=SITES, default=list(SITES))
+    parser.add_argument('--public', action='store_true')
+    args = parser.parse_args()
+    try:
+        for slug in args.sites:
+            print(json.dumps(verify(slug, args.public), ensure_ascii=False), flush=True)
+    except Exception as error:
+        print(str(error), file=sys.stderr)
+        sys.exit(1)
