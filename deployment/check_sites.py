@@ -112,7 +112,19 @@ def verify(slug, public=False):
         def verify_url(url):
             status, body, headers = get(url)
             local = (folder / urllib.parse.urlparse(url).path.lstrip('/') / 'index.html').read_text()
-            assert status == 200 and clean(body) == clean(local), 'Public HTML mismatch: ' + url
+            remote_html, local_html = clean(body), clean(local)
+            if status != 200 or remote_html != local_html:
+                difference = next((i for i, (a, b) in enumerate(zip(local_html, remote_html)) if a != b), min(len(local_html), len(remote_html)))
+                start = max(0, difference - 80)
+                detail = {
+                    'url': url, 'status': status,
+                    'expected_length': len(local_html), 'received_length': len(remote_html),
+                    'first_difference': difference,
+                    'expected': local_html[start:difference + 160],
+                    'received': remote_html[start:difference + 160],
+                    'cache': {name: value for name, value in headers.items() if name.lower() in {'cf-cache-status', 'age', 'cf-mitigated', 'content-type'}},
+                }
+                raise AssertionError('Public HTML mismatch: ' + json.dumps(detail, ensure_ascii=False))
             assert not any('noindex' in value.lower() for name, value in headers.items() if name.lower() == 'x-robots-tag'), 'Public noindex: ' + url
         with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
             list(executor.map(verify_url, urls))
