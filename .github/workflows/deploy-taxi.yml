@@ -1,4 +1,4 @@
-name: Publier les quatre sites taxi autorisés
+name: Publier les cinq sites taxi autorisés
 
 on:
   push:
@@ -6,6 +6,7 @@ on:
     paths:
       - 'carcassonne/**'
       - 'oncopole/**'
+      - 'purpan/**'
       - 'rangueil/**'
       - 'clinique-union/**'
       - 'deployment/**'
@@ -23,7 +24,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        site: [carcassonne, oncopole, rangueil, clinique-union]
+        site: [carcassonne, oncopole, rangueil, clinique-union, purpan]
     concurrency:
       group: taxi-production-${{ matrix.site }}
       cancel-in-progress: false

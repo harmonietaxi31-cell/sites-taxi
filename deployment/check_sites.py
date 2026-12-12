@@ -1,4 +1,4 @@
-"""Publication guards for the four authorized sites; never deploy Purpan here."""
+"""Publication guards for the five authorized sites."""
 import argparse
 import concurrent.futures
 import json
@@ -14,6 +14,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
 SITES = {
+    'purpan': ('taxi-purpan.top', '+33582951886'),
     'carcassonne': ('taxi-carcassonne-toulouse.top', '+33448230367'),
     'oncopole': ('taxi-oncopole.top', '+33582951857'),
     'rangueil': ('taxi-rangueil.top', '+33582951885'),
