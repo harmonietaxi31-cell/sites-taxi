@@ -33,7 +33,10 @@ def get(url):
 
 
 def clean(body):
-    return re.sub(r'<script[^>]+(?:cloudflareinsights|beacon\.min\.js)[^>]*>.*?</script>', '', body, flags=re.S).strip()
+    body = re.sub(r'<script[^>]+(?:cloudflareinsights|beacon\.min\.js)[^>]*>.*?</script>', '', body, flags=re.S).strip()
+    # Cloudflare delivery can leave an extra blank line before the closing body.
+    # Normalize only that boundary; keep all content and in-page whitespace exact.
+    return re.sub(r'\n(?:[ \t]*\n)+(?=</body>)', '\n', body)
 
 
 def tree(value):
