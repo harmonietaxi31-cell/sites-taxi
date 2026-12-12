@@ -28,6 +28,12 @@ La lecture Search Console fonctionne pour les cinq domaines. Le sitemap Oncopole
 
 La fiche Union reste inactive dans Windsor. La fiche Carcassonne signale des modifications en attente, sans attribution possible à un champ précis. Aucun champ de fiche n’est modifié dans cette intervention. DNSSEC reste à terminer avec les accès Cloudflare et OVH nécessaires.
 
+## Rectification après confirmation du propriétaire
+
+Le propriétaire précise ensuite avoir supprimé la fiche Google de la Clinique de l’Union. La trace inactive dans Windsor ne doit donc plus être traitée comme un accès à réparer. Retirer la reconnexion de cette fiche des actions à réaliser. Ne pas recréer la fiche. Conserver le site Internet de la Clinique de l’Union. Cette suppression est rapportée par le propriétaire, sans conclusion supplémentaire sur l’affichage public résiduel d’une éventuelle fiche Maps.
+
+Le suivi restant concerne le résultat de la validation noindex Oncopole, son favicon dans Google, le signal global de modification en attente de Carcassonne et DNSSEC. Windsor permet la lecture des valeurs de la fiche Carcassonne et du signal global pending edits, mais les actions et options disponibles ne donnent pas ici le détail du champ en cours de validation. Ne pas modifier un champ pour tenter de faire disparaître ce signal. Bing reste facultatif et hors des priorités, conformément au choix du propriétaire.
+
 ## Contrôle après publication et favicon
 
 Les 22 ImageObject publics des cinq accueils ont été relus après publication, sans champ license ou acquireLicensePage manquant. Les avertissements Search Console peuvent subsister jusqu’à une nouvelle exploration.
