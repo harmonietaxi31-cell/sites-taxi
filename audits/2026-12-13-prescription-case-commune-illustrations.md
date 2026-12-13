@@ -33,3 +33,7 @@ Les nouveaux paragraphes explicatifs des cinq blocs ont été comparés entre eu
 Les contrôles locaux habituels des 129 URL ont réussi : H1, canoniques, titres/descriptions, JSON-LD, FAQ, téléphones, ressources, liens internes, absence des termes interdits à Carcassonne et cohérence des sitemaps. La date de modification des cinq guides a été mise à jour dans leurs sitemaps. Les illustrations ne sont pas ajoutées aux accueils et aucune nouvelle bibliothèque ou police distante n’est introduite.
 
 Les scores PageSpeed précédents du 13 décembre restent des résultats datés de la version mesurée : ils ne sont pas présentés comme une nouvelle mesure après ajout des illustrations.
+
+## Publication vérifiée
+
+Commit de contenu `79f35d15fdd9bcb81c54311c2eaa30110a3e936b`, workflow GitHub Actions `49053647865`, terminé avec succès. Les cinq pages publiques ont été relues : nouveau bloc présent et contenu de chaque illustration publique identique au fichier local. La page comparative Oncopole a été publiée dans le même déploiement.
