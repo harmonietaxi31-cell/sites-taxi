@@ -22,6 +22,17 @@ Après rechargement du Manager, seule l’ancienne clé 1366, algorithme 5, rest
 
 ## Blocage restant
 
-Le message d’OVH ne permet pas de conclure à lui seul si la restriction est propre au registre .top ou à la configuration OVH. Une vérification par OVH est nécessaire pour préciser la procédure compatible avec Cloudflare. Un message est préparé pour accord du propriétaire avant contact, en recherchant d’abord un ticket existant et sans ouvrir de second ticket.
+Le message d’OVH ne permet pas de conclure à lui seul si la restriction est propre au registre .top ou à la configuration OVH. Une vérification par OVH est nécessaire pour préciser la procédure compatible avec Cloudflare. Le propriétaire a ensuite donné son accord explicite au contact du support pour ce refus. Le ticket a été envoyé et sa création confirmée le 13 décembre 2026 ; voir le suivi ci-dessous.
 
 Les paramètres des quatre autres domaines n’ont pas été modifiés dans cette intervention. Les modifications de sites, de messagerie, de serveurs de noms et de fiche Google sont hors de cette intervention. DNSSEC reste marqué incomplet.
+
+## Support OVH — envoi confirmé le 13 décembre 2026
+
+- Accord explicite du propriétaire confirmé dans la conversation avant envoi.
+- Recherche préalable dans la liste complète des sept dossiers existants : aucun ticket Oncopole/DNSSEC. Le dossier « Informations sur vos services » a été consulté et ne concerne pas ce problème.
+- Un seul ticket technique créé : **CS17369096**, produit **Nom de domaine**, intitulé automatique **Domaine - Configuration**, état observé **Nouveau**.
+- Confirmation affichée : « Votre ticket CS17369096 a bien été créé. » Date affichée par le portail : **13.12.2026 01:54:54** (fuseau non indiqué dans cet affichage).
+- Le texte intégral a été relu dans l’historique après création. Il contient l’objet « taxi-oncopole.top — refus de la clé DNSSEC Cloudflare, algorithme 13 », le refus API daté, les paramètres publics de la clé, le DS calculé et la demande de préserver NS, MX et SPF. Aucun identifiant d’authentification ni secret transmis.
+- [Ticket OVH CS17369096](https://help.ovhcloud.com/csm?id=csm_ticket&table=sn_customerservice_case&sys_id=c9900636794d5b501e11ddfdd39e975a&requestSubmitted=true) (connexion propriétaire nécessaire).
+
+**À poursuivre dans ce même ticket**, sans créer de doublon : lire la réponse OVH, appliquer la procédure compatible si elle reste dans le périmètre autorisé, puis vérifier le DS public et la chaîne DNSSEC. La création du ticket ne constitue pas une résolution : DNSSEC reste incomplet à ce stade.
