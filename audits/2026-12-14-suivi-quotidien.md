@@ -34,7 +34,7 @@ Totaux demandés directement à Windsor par propriété, sans dimension page/req
 | Purpan | 14 | 3 | 21,43 % | 11,07 |
 | **Total des propriétés** | **171** | **11** | — | — |
 
-Le connecteur renvoie maintenant la journée du 12 décembre : 25 impressions et 5 clics sur les cinq propriétés, mais aucune ligne du 13. Pour cette requête de journées récentes, Windsor précise utiliser le cache, l’offre actuelle ne permettant pas de rafraîchissement à la demande ; il ne fournit pas son âge. Ces résultats ne sont donc pas présentés comme une mesure Google en temps réel et ne justifient aucun changement d’abonnement.
+Le 12 décembre, les cinq sites ont enregistré 25 impressions et 4 clics. Purpan en a reçu 2, Carcassonne et Oncopole 1 chacun. Le connecteur ne renvoie aucune ligne pour le 13. Windsor indique que ces données proviennent du cache, sans préciser son âge. L’offre actuelle ne permet pas de rafraîchissement à la demande.
 
 La requête du 28 novembre au 4 décembre ne renvoie aucune ligne. Une absence de données n’est pas assimilée à zéro et aucun pourcentage de croissance n’est calculé. Les chiffres de référence fournis par le propriétaire le 10 décembre n’ont toujours pas de fenêtre exacte confirmée. Aucune comparaison de périodes différentes n’est fabriquée.
 
