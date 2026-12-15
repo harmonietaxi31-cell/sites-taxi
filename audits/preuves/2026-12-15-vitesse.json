@@ -1,0 +1,434 @@
+{
+  "refonte_avant": "ae3539eec35774d2dea76c32cccc92d05cda3b94",
+  "refonte_apres": "e4ca6185ef7023a2e4e8c525e8aa49fd28ba0dfd",
+  "execution": "https://github.com/harmonietaxi31-cell/sites-taxi/actions/runs/49657557961",
+  "unites": {
+    "total": "octets transférés au chargement initial",
+    "scores": "sur 100",
+    "metrics": "ms sauf cumulative-layout-shift (sans unité)",
+    "photos": "nom et taille du fichier en octets",
+    "gain_initial": "diminution en pourcentage entre les premiers essais"
+  },
+  "sites": [
+    {
+      "host": "taxi-carcassonne-toulouse.top",
+      "avant": {
+        "date": "2026-12-15T21:53:01.518Z",
+        "photos": [
+          [
+            "taxi-conventionne-carcassonne-vue-aerienne.webp",
+            182562
+          ]
+        ],
+        "total": 208433,
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2110.287,
+          "first-contentful-paint": 988.287,
+          "total-blocking-time": 16,
+          "cumulative-layout-shift": 0,
+          "speed-index": 1892.169
+        }
+      },
+      "apres": {
+        "date": "2026-12-15T21:59:09.574Z",
+        "photos": [
+          [
+            "taxi-conventionne-carcassonne-vue-aerienne-720.webp",
+            77276
+          ]
+        ],
+        "total": 103214,
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1576.983,
+          "first-contentful-paint": 1118.983,
+          "total-blocking-time": 52,
+          "cumulative-layout-shift": 0,
+          "speed-index": 1362.111
+        }
+      },
+      "gain_initial": 50.5,
+      "pages_du_sitemap_controlees": 18,
+      "nom_site": "Taxi Carcassonne → Toulouse",
+      "fichiers_verifies": {
+        "/assets/logo.svg": {
+          "sha256": "817203eac270c34c5e6d531a93092b91f06a2147a6f69f07b3e307d0de8c4dd9",
+          "bytes": 455
+        },
+        "/assets/taxi-conventionne-carcassonne-vue-aerienne-480.webp": {
+          "sha256": "b74db1ac4278a15a1d6954c8a2eb3c3e83dcb8c97aa4005f09429f315cafe9fb",
+          "bytes": 41192
+        },
+        "/assets/taxi-conventionne-carcassonne-vue-aerienne-720.webp": {
+          "sha256": "fd71e808125749db874591ebdab4cc31bebea31a25e7e96d549fffcd9cc750a4",
+          "bytes": 77276
+        },
+        "/assets/taxi-conventionne-carcassonne-vue-aerienne.webp": {
+          "sha256": "79435567af6f130ce25fccf8071ef6a093a0cfdcbbaef94fc816c912db6e902c",
+          "bytes": 182562
+        }
+      }
+    },
+    {
+      "host": "taxi-clinique-union.top",
+      "avant": {
+        "date": "2026-12-15T21:53:14.584Z",
+        "photos": [
+          [
+            "taxi-conventionne-clinique-de-l-union-entree-ramsay.webp",
+            163090
+          ]
+        ],
+        "total": 190271,
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 2089.67,
+          "first-contentful-paint": 1039.67,
+          "total-blocking-time": 80,
+          "cumulative-layout-shift": 0,
+          "speed-index": 1459.935
+        }
+      },
+      "apres": {
+        "date": "2026-12-15T21:59:22.894Z",
+        "photos": [
+          [
+            "taxi-conventionne-clinique-de-l-union-entree-ramsay-720.webp",
+            62422
+          ]
+        ],
+        "total": 89120,
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1511.688,
+          "first-contentful-paint": 1024.688,
+          "total-blocking-time": 5,
+          "cumulative-layout-shift": 0,
+          "speed-index": 1292.8
+        }
+      },
+      "gain_initial": 53.2,
+      "pages_du_sitemap_controlees": 22,
+      "nom_site": "Taxi Clinique de l’Union",
+      "fichiers_verifies": {
+        "/assets/logo.svg": {
+          "sha256": "4d0ea8998671e3ecf23ec34f12b8b5959d22e0df9e7c30b25f42352059881546",
+          "bytes": 437
+        },
+        "/assets/taxi-conventionne-clinique-de-l-union-entree-ramsay-1080.webp": {
+          "sha256": "4877d528956084e8f395c9ee0561264f4629edd485b0c43944cad2967786312a",
+          "bytes": 108678
+        },
+        "/assets/taxi-conventionne-clinique-de-l-union-entree-ramsay-480.webp": {
+          "sha256": "ed8dd66adc509fda32edb9eac4afb49c66266953ed0a77e08fe24c5421120a51",
+          "bytes": 32094
+        },
+        "/assets/taxi-conventionne-clinique-de-l-union-entree-ramsay-720.webp": {
+          "sha256": "13c7f828c251f68cdb174f10aa179531816e9d18bda0a410e950161ddce515d1",
+          "bytes": 62422
+        },
+        "/assets/taxi-conventionne-clinique-de-l-union-entree-ramsay.webp": {
+          "sha256": "477a0fb616e2d0149dcc63a54b489cdf7f85668edce6d1897ec73243f9576dc2",
+          "bytes": 163090
+        }
+      }
+    },
+    {
+      "host": "taxi-oncopole.top",
+      "avant": {
+        "date": "2026-12-15T21:53:27.996Z",
+        "photos": [
+          [
+            "taxi-conventionne-oncopole-toulouse-vehicule.webp",
+            133488
+          ]
+        ],
+        "total": 162211,
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1262.431,
+          "first-contentful-paint": 1245.431,
+          "total-blocking-time": 32.5,
+          "cumulative-layout-shift": 0,
+          "speed-index": 1664.688
+        }
+      },
+      "apres": {
+        "date": "2026-12-15T21:59:35.931Z",
+        "photos": [
+          [
+            "taxi-conventionne-oncopole-toulouse-vehicule-720.webp",
+            72784
+          ]
+        ],
+        "total": 101534,
+        "scores": {
+          "performance": 89,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1578.224,
+          "first-contentful-paint": 1341.224,
+          "total-blocking-time": 439.0,
+          "cumulative-layout-shift": 0,
+          "speed-index": 1733.998
+        }
+      },
+      "gain_initial": 37.4,
+      "apres_complements": [
+        {
+          "date": "2026-12-15T22:00:28.856Z",
+          "photos": [
+            [
+              "taxi-conventionne-oncopole-toulouse-vehicule-720.webp",
+              72784
+            ]
+          ],
+          "total": 101525,
+          "scores": {
+            "performance": 98,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "largest-contentful-paint": 1573.846,
+            "first-contentful-paint": 1193.846,
+            "total-blocking-time": 158,
+            "cumulative-layout-shift": 0,
+            "speed-index": 1366.495
+          }
+        },
+        {
+          "date": "2026-12-15T22:00:45.310Z",
+          "photos": [
+            [
+              "taxi-conventionne-oncopole-toulouse-vehicule-720.webp",
+              72784
+            ]
+          ],
+          "total": 101521,
+          "scores": {
+            "performance": 100,
+            "accessibility": 100,
+            "best-practices": 100,
+            "seo": 100
+          },
+          "metrics": {
+            "largest-contentful-paint": 1565.454,
+            "first-contentful-paint": 1157.454,
+            "total-blocking-time": 3,
+            "cumulative-layout-shift": 0,
+            "speed-index": 1220.766
+          }
+        }
+      ],
+      "pages_du_sitemap_controlees": 30,
+      "nom_site": "Taxi IUCT Oncopole",
+      "fichiers_verifies": {
+        "/assets/logo.svg": {
+          "sha256": "fa5ae30375978e22307c34fbce12205a3406ab5bd4e8520b6167e81e52fcf1d4",
+          "bytes": 445
+        },
+        "/assets/taxi-conventionne-oncopole-toulouse-vehicule-480.webp": {
+          "sha256": "b4c06fb92640de9cad015e73f2cd5e9c2bc9c5adcc73d3b599f3d392c5b942b5",
+          "bytes": 38126
+        },
+        "/assets/taxi-conventionne-oncopole-toulouse-vehicule-720.webp": {
+          "sha256": "6236bdd6b5fab9d95ab64315973eff7bfd7430f3cb179af60980c0297126a7c9",
+          "bytes": 72784
+        },
+        "/assets/taxi-conventionne-oncopole-toulouse-vehicule.webp": {
+          "sha256": "39fef4fcd619ff85dd89d10192ad01630b75d210cb1e503fc6630018931b227f",
+          "bytes": 133488
+        }
+      }
+    },
+    {
+      "host": "taxi-purpan.top",
+      "avant": {
+        "date": "2026-12-15T21:52:34.998Z",
+        "photos": [
+          [
+            "taxi-conventionne-purpan-pierre-paul-riquet.webp",
+            157184
+          ]
+        ],
+        "total": 186136,
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1336.72,
+          "first-contentful-paint": 1320.22,
+          "total-blocking-time": 63.5,
+          "cumulative-layout-shift": 0,
+          "speed-index": 1472.354
+        }
+      },
+      "apres": {
+        "date": "2026-12-15T21:58:41.991Z",
+        "photos": [],
+        "total": 28459,
+        "scores": {
+          "performance": 100,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1287.438,
+          "first-contentful-paint": 1270.938,
+          "total-blocking-time": 12.5,
+          "cumulative-layout-shift": 0,
+          "speed-index": 1312.436
+        }
+      },
+      "gain_initial": 84.7,
+      "pages_du_sitemap_controlees": 33,
+      "nom_site": "Taxi Hôpital Purpan",
+      "fichiers_verifies": {
+        "/assets/logo.svg": {
+          "sha256": "100f6ac4a271558097007092aece0bb543b56d8f19b8388ce9496f8a151da860",
+          "bytes": 445
+        },
+        "/assets/taxi-conventionne-purpan-pierre-paul-riquet-480.webp": {
+          "sha256": "3c6493bcf78488bd8bb8f468cfb4291c53a7f0232e917e250b4f8f3ee83e9081",
+          "bytes": 42310
+        },
+        "/assets/taxi-conventionne-purpan-pierre-paul-riquet-720.webp": {
+          "sha256": "23efb24b386c6e3569a20d47f1d72c507f39342a9053b3415092415b8b6d7939",
+          "bytes": 83296
+        },
+        "/assets/taxi-conventionne-purpan-pierre-paul-riquet.webp": {
+          "sha256": "f134a0cc2955635622b444434c0d2cd3513b43b117b1c7d5f877bb119509c213",
+          "bytes": 157184
+        }
+      }
+    },
+    {
+      "host": "taxi-rangueil.top",
+      "avant": {
+        "date": "2026-12-15T21:52:48.197Z",
+        "photos": [
+          [
+            "taxi-conventionne-toulouse-parking-hopital-768.webp",
+            131582
+          ]
+        ],
+        "total": 159981,
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1965.076,
+          "first-contentful-paint": 1349.076,
+          "total-blocking-time": 19,
+          "cumulative-layout-shift": 0,
+          "speed-index": 1558.291
+        }
+      },
+      "apres": {
+        "date": "2026-12-15T21:58:55.905Z",
+        "photos": [
+          [
+            "taxi-conventionne-toulouse-parking-hopital-672.webp",
+            112134
+          ]
+        ],
+        "total": 140552,
+        "scores": {
+          "performance": 99,
+          "accessibility": 100,
+          "best-practices": 100,
+          "seo": 100
+        },
+        "metrics": {
+          "largest-contentful-paint": 1798.671,
+          "first-contentful-paint": 1220.671,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "speed-index": 1220.671
+        }
+      },
+      "gain_initial": 12.1,
+      "pages_du_sitemap_controlees": 26,
+      "nom_site": "Taxi Hôpital Rangueil",
+      "fichiers_verifies": {
+        "/assets/logo.svg": {
+          "sha256": "d72d317500ca68afd79f11f9a8a7e585aa9e4fc8302d9c318eec46880c0cec35",
+          "bytes": 424
+        },
+        "/assets/taxi-conventionne-toulouse-parking-hopital-480.webp": {
+          "sha256": "24717ff50d6b6f48ab7d59925a179a6b8164618aed7b6b7e30ec94fe41ea2204",
+          "bytes": 63092
+        },
+        "/assets/taxi-conventionne-toulouse-parking-hopital-672.webp": {
+          "sha256": "f32c14b468a9583d177ebd5f12de210047d1b4e294217d29f26d0b45aa39df8d",
+          "bytes": 112134
+        },
+        "/assets/taxi-conventionne-toulouse-parking-hopital-768.webp": {
+          "sha256": "02b8c438ea465e38b9339f283d599987c739a007409b5fa14ef809c57041db3d",
+          "bytes": 131582
+        },
+        "/assets/taxi-conventionne-toulouse-parking-hopital.webp": {
+          "sha256": "1fe17a2a35958b58f31bc6b0b5c6a65b568880c6d2b1a83ae49e9a3a75b1c3d7",
+          "bytes": 267294
+        }
+      }
+    }
+  ],
+  "simulation": {
+    "lighthouse": "12.8.2",
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "throttlingMethod": "simulate",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    }
+  }
+}
