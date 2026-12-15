@@ -50,6 +50,25 @@ def tree(value):
             yield from tree(item)
 
 
+def check_homepage(homepage, origin, folder):
+    nodes = [node for script in homepage.select('script[type="application/ld+json"]')
+             for node in tree(json.loads(script.get_text()))]
+    sites = [node for node in nodes if node.get('@type') == 'WebSite']
+    assert len(sites) == 1 and sites[0]['url'] == origin + '/', f'{origin}: site URL'
+    og_name = homepage.select_one('meta[property="og:site_name"]')['content']
+    display_name = homepage.select_one('header strong').get_text(strip=True)
+    assert sites[0]['name'] == og_name == display_name, f'{origin}: site name'
+    assert any(node.get('@type') == 'WebPage' and node.get('isPartOf', {}).get('@id') == sites[0]['@id']
+               for node in nodes), f'{origin}: missing WebPage link to WebSite'
+    assert homepage.select_one('.intro img[srcset], .photo-grid img[srcset]'), f'{origin}: missing responsive image'
+    for img in homepage.select('img[srcset]'):
+        assert img.get('sizes'), f'{origin}: missing sizes'
+        for candidate in img['srcset'].split(','):
+            path, width = candidate.strip().split()
+            assert re.fullmatch(r'[1-9]\d*w', width), f'{origin}: invalid size {width}'
+            assert path.startswith('/assets/') and (folder / path[1:]).is_file(), f'{origin}: missing {path}'
+
+
 def verify(slug, public=False):
     host, phone = SITES[slug]
     folder = ROOT / slug
@@ -79,6 +98,9 @@ def verify(slug, public=False):
             assert soup.title and soup.select_one('meta[name="description"]'), str(file) + ': metadata'
         if slug == 'carcassonne':
             assert not re.search(r'\bvsl\b|véhicule sanitaire léger|\bambulances?\b', local, flags=re.I), str(file) + ': forbidden term'
+        if slug == 'clinique-union':
+            retired_ids = ('17115700597086707127', 'ChIJBcoW4nejrhIRt11LmwIvh-0')
+            assert not any(key in local for key in retired_ids), str(file) + ': retired Google listing'
         for link in soup.select('a[href^="tel:"]'):
             assert link['href'] == 'tel:' + phone, str(file) + ': phone changed'
         for script in soup.select('script[type="application/ld+json"]'):
@@ -109,6 +131,7 @@ def verify(slug, public=False):
             expected.add(origin + path)
     assert indexed == expected, f'{slug}: sitemap and indexable pages differ'
     homepage = BeautifulSoup((folder / 'index.html').read_text(), 'html.parser')
+    check_homepage(homepage, origin, folder)
     assert homepage.select_one('meta[name="msvalidate.01"]')['content'] == BING
     key = json.loads((ROOT / 'deployment' / 'indexnow.json').read_text())[slug]
     assert (folder / (key + '.txt')).read_text().strip() == key
