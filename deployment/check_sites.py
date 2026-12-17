@@ -50,7 +50,13 @@ def tree(value):
             yield from tree(item)
 
 
-def check_homepage(homepage, origin, folder):
+def check_homepage(homepage, origin, folder, phone):
+    # Keep both paths to a call available, including the native anchor without JS.
+    for selector in ('.header-call', '.callbar-home a', '.hero-copy > a', '#reservation a'):
+        assert homepage.select_one(f'{selector}[href="tel:{phone}"]'), f'{origin}: missing phone in {selector}'
+    assert homepage.select_one('.callbar-home a[href="#reservation"]'), f'{origin}: missing booking link'
+    assert len(homepage.select('#reservation')) == 1, f'{origin}: ambiguous booking target'
+
     nodes = [node for script in homepage.select('script[type="application/ld+json"]')
              for node in tree(json.loads(script.get_text()))]
     sites = [node for node in nodes if node.get('@type') == 'WebSite']
@@ -103,6 +109,8 @@ def verify(slug, public=False):
             assert not any(key in local for key in retired_ids), str(file) + ': retired Google listing'
         for link in soup.select('a[href^="tel:"]'):
             assert link['href'] == 'tel:' + phone, str(file) + ': phone changed'
+            digits = re.sub(r'\D', '', link.get_text())
+            assert digits in ('0' + phone[3:], phone[1:]), str(file) + ': displayed phone mismatch'
         for script in soup.select('script[type="application/ld+json"]'):
             for item in tree(json.loads(script.get_text())):
                 if item.get('@type') == 'Question':
@@ -131,7 +139,7 @@ def verify(slug, public=False):
             expected.add(origin + path)
     assert indexed == expected, f'{slug}: sitemap and indexable pages differ'
     homepage = BeautifulSoup((folder / 'index.html').read_text(), 'html.parser')
-    check_homepage(homepage, origin, folder)
+    check_homepage(homepage, origin, folder, phone)
     assert homepage.select_one('meta[name="msvalidate.01"]')['content'] == BING
     key = json.loads((ROOT / 'deployment' / 'indexnow.json').read_text())[slug]
     assert (folder / (key + '.txt')).read_text().strip() == key
