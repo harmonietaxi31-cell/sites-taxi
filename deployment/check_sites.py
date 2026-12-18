@@ -96,6 +96,7 @@ def verify(slug, public=False):
     for file in folder.rglob('*.html'):
         path = '/' + file.relative_to(folder).as_posix().removesuffix('index.html')
         local = file.read_text()
+        assert not re.search(r'\((\d{5})\)\s*\(\1\)', local), f'{file}: repeated postal code'
         soup = BeautifulSoup(local, 'html.parser')
         meta = soup.select_one('meta[name="robots"]')
         blocked = meta is not None and 'noindex' in meta.get('content', '').lower()
