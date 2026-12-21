@@ -82,6 +82,24 @@ def verify(slug, public=False):
     config = json.loads((ROOT / 'deployment' / slug / 'wrangler.json').read_text())
     assert config['vars']['SITE_HOST'] == host
     assert {route['pattern'] for route in config['routes']} == {host, 'www.' + host}
+    if slug == 'clinique-union':
+        assert config['main'] == './offline.mjs' and 'assets' not in config
+        assert config['workers_dev'] is False and config['preview_urls'] is False
+        assert (ROOT / 'deployment' / slug / 'offline.mjs').is_file()
+        urls = [x.text for x in ET.parse(folder / 'sitemap.xml').findall('s:url/s:loc', NS)]
+        assert urls and all(url.startswith(origin + '/') for url in urls)
+        paths = {urllib.parse.urlsplit(url).path for url in urls}
+        paths.update(['/', '/robots.txt', '/sitemap.xml', '/assets/macaron-taxi-conventionne.webp'])
+        if public:
+            def check_removed(url):
+                status, body, headers = get(url)
+                tags = {k.lower(): val.lower() for k, val in headers.items()}
+                assert status == 410 and not body and 'noindex' in tags.get('x-robots-tag', ''), (url, status)
+            with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+                list(pool.map(check_removed, ['https://' + prefix + host + path
+                                              for prefix in ('', 'www.') for path in sorted(paths)]))
+        return {'site': slug, 'mode': 'public' if public else 'local',
+                'status': 'removed', 'checked_urls': 2 * len(paths) if public else 0}
     assert (ROOT / 'deployment' / slug / config['assets']['directory']).resolve() == folder
     sitemap = (folder / 'sitemap.xml').read_text()
     urls = [x.text for x in ET.fromstring(sitemap).findall('s:url/s:loc', NS)]

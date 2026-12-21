@@ -1,4 +1,4 @@
-name: Publier les cinq sites taxi autorisés
+name: Publier les sites taxi autorisés
 
 on:
   push:
@@ -8,7 +8,6 @@ on:
       - 'oncopole/**'
       - 'purpan/**'
       - 'rangueil/**'
-      - 'clinique-union/**'
       - 'deployment/**'
       - '.github/workflows/deploy-taxi.yml'
   workflow_dispatch:
@@ -24,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        site: [carcassonne, oncopole, rangueil, clinique-union, purpan]
+        site: ${{ fromJSON(startsWith(github.event.head_commit.message, '[retrait-union]') && '["clinique-union"]' || '["carcassonne","oncopole","rangueil","purpan"]') }}
     concurrency:
       group: taxi-production-${{ matrix.site }}
       cancel-in-progress: false
@@ -59,5 +58,6 @@ jobs:
           done
           exit 1
       - name: Notifier IndexNow après vérification
+        if: matrix.site != 'clinique-union'
         continue-on-error: true
         run: python deployment/submit_indexnow.py --sites '${{ matrix.site }}'

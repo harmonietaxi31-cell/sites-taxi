@@ -11,6 +11,8 @@ parser.add_argument('--sites', nargs='+', choices=SITES, default=list(SITES))
 args = parser.parse_args()
 keys = json.loads((ROOT / 'deployment' / 'indexnow.json').read_text())
 for slug in args.sites:
+    if slug == 'clinique-union':
+        continue
     verify(slug, public=True)
     host = SITES[slug][0]
     urls = [x.text for x in ET.parse(ROOT / slug / 'sitemap.xml').findall('s:url/s:loc', NS)]
