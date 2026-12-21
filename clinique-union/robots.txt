@@ -1,8 +1,0 @@
-# Accès des robots de recherche (Google, Bing et ChatGPT).
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: *
-Disallow:
-
-Sitemap: https://taxi-clinique-union.top/sitemap.xml

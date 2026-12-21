@@ -86,10 +86,9 @@ def verify(slug, public=False):
         assert config['main'] == './offline.mjs' and 'assets' not in config
         assert config['workers_dev'] is False and config['preview_urls'] is False
         assert (ROOT / 'deployment' / slug / 'offline.mjs').is_file()
-        urls = [x.text for x in ET.parse(folder / 'sitemap.xml').findall('s:url/s:loc', NS)]
-        assert urls and all(url.startswith(origin + '/') for url in urls)
-        paths = {urllib.parse.urlsplit(url).path for url in urls}
-        paths.update(['/', '/robots.txt', '/sitemap.xml', '/assets/macaron-taxi-conventionne.webp'])
+        assert not folder.exists(), 'Le dossier du site retiré doit rester absent'
+        paths = {'/', '/acces/', '/mentions-legales/', '/robots.txt', '/sitemap.xml',
+                 '/assets/macaron-taxi-conventionne.webp'}
         if public:
             def check_removed(url):
                 status, body, headers = get(url)
